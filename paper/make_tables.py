@@ -280,8 +280,9 @@ for c, cname in (("clean", "Clean"), ("reverb_noise", "Reverb + noise")):
     for _, _, short in ORDER:
         rs = [sens[(v, c, short)] for v in ("as_scored", "quiet_removed", "strict_+10")]
         cells = [neg(f"{float(r['mean_d']):.2f}") for r in rs]
-        cells += [neg(f"{float(r['d_conf']):.2f}" + ("" if v == "quiet_removed" else f" [{float(r['d_conf_ci_lo']):.2f}, {float(r['d_conf_ci_hi']):.2f}]")) for v, r in zip(("as_scored", "quiet_removed", "strict_+10"), rs)]
+        cells += [neg(f"{float(r['d_conf']):.2f}") for r in rs]
         lines.append(f"{short} & " + " & ".join(cells) + " \\\\")
+        lines.append(" & & & & " + " & ".join(neg(f"[{float(r['d_conf_ci_lo']):.2f}, {float(r['d_conf_ci_hi']):.2f}]") for r in rs) + " \\\\")
 lines.append(r"\botrule")
 (OUT / "simref.tex").write_text("\n".join(lines) + "\n")
 
@@ -340,3 +341,20 @@ for c, cname, *_ in CONDS:
         lines.append(f" & {wide(a)} & {wide(x)} & " + neg(f"{float(n['ci95_lo_min_over_sets']):.2f} / {float(n['ci99.17_lo_min_over_sets']):.2f}") + " \\\\")
 lines.append(r"\botrule")
 (OUT / "subsets.tex").write_text("\n".join(lines) + "\n")
+
+# exploratory, added at revision (tab:clustered): the twin gap with English speaker reuse in the uncertainty,
+# from results/posthoc_twin_clustered.csv (scripts/posthoc_twin_clustered.py)
+cl = {(r["condition"], r["component"], r["subset"], r["config"]): r for r in read_csv(RES / "posthoc_twin_clustered.csv")}
+for comp in ("der", "conf"):
+    lines = []
+    for c, cname, *_ in CONDS:
+        for sub, subname in (("all", "all 30"), ("sex_exact", "sex-matched 17")):
+            lines.append(rf"\multicolumn{{5}}{{@{{}}l}}{{\emph{{{cname}, {subname}}}}} \\")
+            for _, _, short in ORDER:
+                r = cl.get((c, comp, sub, short))
+                cells = [neg(f"{float(r['mean_d_pts']):.2f} [{float(r['twoway_ci95_lo']):.2f}, {float(r['twoway_ci95_hi']):.2f}]"), pval(r["twoway_p_holm"]),
+                         neg(f"{float(r['mm_mu_pts']):.2f} [{float(r['mm_ci95_lo']):.2f}, {float(r['mm_ci95_hi']):.2f}]"), pval(r["mm_p_holm"])] if r else [TODO] * 4
+                lines.append(f"{short} & " + " & ".join(cells) + " \\\\")
+            lines.append(r"\addlinespace")
+    lines[-1] = r"\botrule"
+    (OUT / f"clustered_{comp}.tex").write_text("\n".join(lines) + "\n")

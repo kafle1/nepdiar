@@ -225,6 +225,11 @@ scripts/score_english_sim.sh                # results/summary_english_sim.csv, r
 .venv/bin/python scripts/sim_twin_stats.py  # results/sim_twin_stats.csv, how close the two sets are
 ```
 
+Every table at once, from the released per-file scores and RTTMs, with no audio:
+`scripts/rebuild_tables.sh` (add `--rescore` to rescore every set from the RTTMs first). It also runs
+`scripts/posthoc_twin_clustered.py`, the exploratory twin check that allows for reused English speakers,
+and `scripts/real_nepali/sync_from_rttm.py`, which rebuilds the call sync numbers into `results/iv_sync.csv`.
+
 ## Layout
 
 System RTTMs are in `results/raw/<dataset>/<system>_rttm/`, with per-recording scores and run times

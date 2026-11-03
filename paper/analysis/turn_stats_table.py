@@ -68,7 +68,7 @@ def measure(key, label, rd, ud, lst, channel):
         keep = {u.strip() for u in open(lst) if u.strip()}
         files = [f for f in files if os.path.basename(f)[:-5] in keep]
         assert len(files) == len(keep), f"{key}: {len(files)} rttms for {len(keep)} listed files"
-    segs, turns, changes, speech, ov, audio, labels, counts = [], [], 0, 0.0, 0.0, 0.0, set(), []
+    segs, turns, changes, speech, spk, ov, audio, labels, counts = [], [], 0, 0.0, 0.0, 0.0, 0.0, set(), []
     uris = set()
     for f in files:
         u = os.path.basename(f)[:-5]
@@ -98,6 +98,7 @@ def measure(key, label, rd, ud, lst, channel):
         if cur:
             turns.append(cur[1] - cur[0])
         speech += union([(s, e) for s, e, _ in S])
+        spk += sum(union([(s, e) for s, e, y in S if y == x]) for x in {x for _, _, x in S})
         ov += overlap(S)
     lo, hi = min(counts), max(counts)
     return {
@@ -107,6 +108,9 @@ def measure(key, label, rd, ud, lst, channel):
         "speech_pct": f"{100 * speech / audio:.1f}", "overlap_pct": f"{100 * ov / speech:.1f}",
         "median_segment_s": f"{st.median(segs):.2f}", "segments_under_1s_pct": f"{100 * sum(d < 1 for d in segs) / len(segs):.1f}",
         "median_turn_s": f"{st.median(turns):.2f}", "changes_per_speech_min": f"{changes / (speech / 60):.1f}",
+        # speaker time a one-speaker-per-frame system can never cover, quoted in the AMI text
+        "speaker_time_s": f"{spk:.0f}", "second_voice_s": f"{spk - speech:.0f}",
+        "second_voice_pct": f"{100 * (spk - speech) / spk:.2f}",
     }
 
 

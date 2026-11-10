@@ -16,7 +16,8 @@ ours and keep their source's licence. No audio from any corpus is redistributed 
    doi:10.1007/11677482_3
 
 2. OpenSLR 54, Large Nepali ASR training data set
-   Used for: data/nepali_sim/ (NepDiar-Sim manifests, references, checksums), results/raw/nepali_sim*/
+   Used for: data/nepali_sim/ (NepDiar-Sim manifests, references, checksums), results/raw/nepali_sim*/,
+   results/raw/rev_exp/e2/ (per-trial scores of the verification check)
    Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
    Source: https://www.openslr.org/54/
    NepDiar-Sim is built from this speech, so every NepDiar-Sim file in this repo, and any audio
@@ -27,7 +28,7 @@ ours and keep their source's licence. No audio from any corpus is redistributed 
 
 3. DEMAND, Diverse Environments Multichannel Acoustic Noise Database
    Used for: the noise in the reverb + noise condition of NepDiar-Sim and the English twin
-   (data/nepali_sim/manifest_rn.tsv, data/english_sim/manifest_rn.tsv)
+   (data/nepali_sim/manifest_rn.tsv, data/english_sim/manifest_rn.tsv, data/english_sim_rev/*/manifest_rn.tsv)
    Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
    Source: https://zenodo.org/records/1227121 (doi:10.5281/zenodo.1227121)
    Cite: J. Thiemann, N. Ito and E. Vincent, "The Diverse Environments Multi-channel Acoustic
@@ -53,8 +54,11 @@ ours and keep their source's licence. No audio from any corpus is redistributed 
    Cite: T. Javed et al., "IndicVoices: Towards building an Inclusive Multilingual Speech Dataset
    for Indian Languages," in Findings of ACL 2024, pp. 10740-10782. doi:10.18653/v1/2024.findings-acl.639
 
-6. LibriSpeech (dev-clean and test-clean)
-   Used for: data/english_sim/ (English twin manifests, references, checksums), results/raw/english_sim*/
+6. LibriSpeech (dev-clean, test-clean, and for the revision twins train-clean-100, dev-other, test-other
+   and train-other-500)
+   Used for: data/english_sim/ (English twin manifests, references, checksums), results/raw/english_sim*/,
+   data/english_sim_rev/ and results/raw/rev_exp/ (revision twins and verification trial scores)
+   Copy read: the Hugging Face parquet copy openslr/librispeech_asr, same files as OpenSLR 12
    Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
    Source: https://www.openslr.org/12/
    Cite: V. Panayotov, G. Chen, D. Povey and S. Khudanpur, "LibriSpeech: an ASR corpus based on

@@ -39,6 +39,7 @@ data/nepali_real/indicvoices/calls_all.txt
 # the release folders rebuild from these, so they ship
 !data/nepali_sim/release/rirs.npz
 !data/english_sim/release/rirs.npz
+!data/english_sim_rev/*/rirs.npz
 *.npy
 *.pt
 *.pth

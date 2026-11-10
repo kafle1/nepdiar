@@ -13,6 +13,8 @@ test set, then run unchanged on:
 - English twin: the same 30 conversation plans (turn order, pauses, overlaps, rooms, noise, SNR) with
   LibriSpeech voices instead of Nepali ones. Comparing each Nepali conversation with its twin holds
   the recording setup fixed.
+- Two more English twins, added at revision for exploratory checks: one with no LibriSpeech speaker
+  used twice, and one built from LibriSpeech's "other" partitions (`data/english_sim_rev/`).
 
 Scoring is DER and JER from `pyannote.metrics` (no collar and 0.25 s collar, overlap scored, inside
 each set's UEM). The main test, fixed in `ANALYSIS_PLAN.md` (commit ea7664f) before any simulated set
@@ -32,6 +34,11 @@ DER, no collar, lower is better.
 - Post hoc, most of that gap is missed speech near the edges of the simulated reference's speech,
   and its size depends on how those edges are drawn (`results/sim_reference_sensitivity.csv`). It
   does not show that Nepali speech is harder to diarize.
+- Exploratory checks added at revision, not in the analysis plan: a twin with no English speaker used
+  twice and a twin from LibriSpeech's "other" partitions give the same clean-audio readings for all six
+  configurations (`results/rev_e1_pair_test.csv`, `results/rev_e3_*.csv`). With no reuse, S1 under reverb
+  + noise moves from inconclusive to a difference. A speaker verification test puts each embedder's EER
+  1.6 to 2.0 points higher on Nepali, but every interval includes zero (`results/rev_e2_eer.csv`).
 - Real Nepali sets (descriptive only): every configuration confuses speakers more on Indic
   DiarBench than on AMI test (`results/corpus_der_nepali_real.txt`).
 
@@ -165,6 +172,11 @@ the design.
 4. Compare `data/english_sim/wav/SHA256SUMS` and `wav_rn/SHA256SUMS` with the lists in
    `data/english_sim/release/wav_sha256/`.
 
+## Rebuild the two revision twins
+
+`data/english_sim_rev/README.md` fetches only the LibriSpeech speakers they use and renders both conditions
+with `scripts/rev_twin.py`, which runs `make_english_sim.py` unchanged on another speaker pool.
+
 ## Rerun and score
 
 Runners skip any recording whose RTTM already exists, so delete the matching
@@ -236,10 +248,13 @@ scripts/score_english_sim.sh                # results/summary_english_sim.csv, r
 ```
 
 Most tables at once, from the released per-file scores and RTTMs, with no audio: `scripts/rebuild_tables.sh`.
+It runs in the `.venv` built from `requirements.txt` as in Setup, and stops if that `.venv` is missing.
 It took 21 seconds in our run and ends by checking every table against `paper/tables/SHA256SUMS`. It reruns
 the statistics behind the twin, subset, reuse, IndicVoices paired, miss location and true-count tables, and
 `scripts/real_nepali/sync_from_rttm.py` for `results/iv_sync.csv`. The chars, pausediag, simref and sexmix
-tables come from their result files as shipped, because their scripts need the source audio. `--rescore`
+tables come from their result files as shipped, because their scripts need the source audio. The revision
+tables (`revtwin`, `reveer`) are rebuilt from `results/raw/rev_exp/`, which holds the RTTMs and scores of
+the two revision twins and the per-trial scores of the verification check. `--rescore`
 first rescores every set from the RTTMs; for the IndicVoices calls it needs the prep output above.
 
 ## Layout
@@ -259,8 +274,9 @@ with citations in `DATA-LICENSES.txt`:
 - Indic DiarBench references: CC BY 4.0.
 - IndicVoices call references (`data/indicvoices_ne_calls/`): CC BY 4.0.
 - NepDiar-Sim manifests, references and checksums: CC BY-SA 4.0 (derived from OpenSLR 54).
-- English twin manifests, references and checksums: CC BY-SA 4.0 (LibriSpeech is CC BY 4.0, the
-  rooms, noise plan and timing are NepDiar-Sim's).
+- English twin manifests, references and checksums, including the two revision twins in
+  `data/english_sim_rev/`: CC BY-SA 4.0 (LibriSpeech is CC BY 4.0, the rooms, noise plan and timing
+  are NepDiar-Sim's).
 - System outputs and scores follow the licence of the set they were run on.
 
 The audio is not redistributed. Get it from the sources above under their terms.

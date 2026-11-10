@@ -18,6 +18,7 @@ keywords:
   - less-resourced languages
   - benchmark
   - simulated conversations
+abstract: "Benchmark code, system outputs and scores for six open-source diarization configurations on AMI and Nepali sets, with the build files for NepDiar-Sim (30 simulated Nepali conversations) and three English twins of it: the original, one with no LibriSpeech speaker reused and one built from LibriSpeech's other partitions. Version 1.0.2 adds the two later twins and a speaker verification check, all exploratory and added at revision."
 version: "1.0.2"
 doi: "10.5281/zenodo.23412010"
 identifiers:

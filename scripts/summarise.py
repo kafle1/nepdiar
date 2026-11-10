@@ -76,6 +76,8 @@ def main():
     for metric in METRICS:
         fieldnames += [f"{metric}_mean", f"{metric}_ci95_lo", f"{metric}_ci95_hi"]
 
+    if not rows:
+        raise SystemExit(f"no rows, {args.out} left as it was")
     args.out.parent.mkdir(parents=True, exist_ok=True)
     with open(args.out, "w", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=fieldnames)

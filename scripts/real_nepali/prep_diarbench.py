@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Indic DiarBench, Nepali config, to wav (16 kHz mono) + RTTM + UEM (whole clip) + a sanity report.
+Input is the Nepali parquet at Hugging Face revision 92877bad8aab6e598167d91c6ee02aa8ca6ede09 (see README).
 
 run: uv run --no-project --with pyarrow --with numpy --with soundfile python -I scripts/real_nepali/prep_diarbench.py
 uri = sample_id. Writes data/nepali_real/diarbench/{wav,rttm,uem}, clips.txt, stats.csv, check.txt.

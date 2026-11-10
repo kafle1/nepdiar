@@ -3,6 +3,7 @@
 # digit is rounded away. a result file that does not exist yet gives red \todo cells.
 import csv
 import re
+from itertools import permutations
 from decimal import Decimal
 from pathlib import Path
 
@@ -206,13 +207,13 @@ if pair and {c for c, _ in pair} != {c for c, *_ in CONDS}:
     raise SystemExit(f"unexpected conditions in sim_pair_test.csv: {sorted({c for c, _ in pair})}")
 lines = []
 for c, title, _, _ in CONDS:
-    lines.append(rf"\multicolumn{{6}}{{@{{}}l}}{{\emph{{{title}}}}} \\")
+    lines.append(rf"\multicolumn{{7}}{{@{{}}l}}{{\emph{{{title}}}}} \\")
     for key, _, short in ORDER:
         t = pair.get((c, key))
         if not t:
-            lines.append(f"{short} & " + " & ".join([TODO] * 5) + " \\\\")
+            lines.append(f"{short} & " + " & ".join([TODO] * 6) + " \\\\")
             continue
-        cells = [neg(f"{pct(t['mean_diff'])} [{pct(t['ci_lo'])}, {pct(t['ci_hi'])}]"), pval(t["p_holm"]),
+        cells = [neg(f"{pct(t['mean_diff'])} [{pct(t['ci_lo'])}, {pct(t['ci_hi'])}]"), neg(f"[{pct(t['ci99.17_lo'])}, {pct(t['ci99.17_hi'])}]"), pval(t["p_holm"]),
                  READING[t["reading_2pt"]], neg(f"[{pct(t['group_ci_lo'])}, {pct(t['group_ci_hi'])}]"), pval(t["signflip_p"])]
         lines.append(f"{short} & " + " & ".join(cells) + " \\\\")
     lines.append(r"\addlinespace")
@@ -342,19 +343,95 @@ for c, cname, *_ in CONDS:
 lines.append(r"\botrule")
 (OUT / "subsets.tex").write_text("\n".join(lines) + "\n")
 
-# exploratory, added at revision (tab:clustered): the twin gap with English speaker reuse in the uncertainty,
+# exploratory (tab:clustered, tab:clusteredconf): the twin gap with English speaker reuse in the uncertainty,
 # from results/posthoc_twin_clustered.csv (scripts/posthoc_twin_clustered.py)
 cl = {(r["condition"], r["component"], r["subset"], r["config"]): r for r in read_csv(RES / "posthoc_twin_clustered.csv")}
 for comp in ("der", "conf"):
     lines = []
     for c, cname, *_ in CONDS:
         for sub, subname in (("all", "all 30"), ("sex_exact", "sex-matched 17")):
-            lines.append(rf"\multicolumn{{5}}{{@{{}}l}}{{\emph{{{cname}, {subname}}}}} \\")
+            lines.append(rf"\multicolumn{{6}}{{@{{}}l}}{{\emph{{{cname}, {subname}}}}} \\")
             for _, _, short in ORDER:
                 r = cl.get((c, comp, sub, short))
+                # dagger: REML put the English-speaker variance at 0, so the mixed model is the independent-pairs fit
+                dag = r"$^\dagger$" if r and float(r["mm_var_eng_speaker"]) == 0 else ""
                 cells = [neg(f"{float(r['mean_d_pts']):.2f} [{float(r['twoway_ci95_lo']):.2f}, {float(r['twoway_ci95_hi']):.2f}]"), pval(r["twoway_p_holm"]),
-                         neg(f"{float(r['mm_mu_pts']):.2f} [{float(r['mm_ci95_lo']):.2f}, {float(r['mm_ci95_hi']):.2f}]"), pval(r["mm_p_holm"])] if r else [TODO] * 4
+                         neg(f"{float(r['mm_mu_pts']):.2f} [{float(r['mm_ci95_lo']):.2f}, {float(r['mm_ci95_hi']):.2f}]") + dag, pval(r["mm_p_holm"]),
+                         neg(f"[{float(r['group_ci95_lo']):.2f}, {float(r['group_ci95_hi']):.2f}]")] if r else [TODO] * 5
                 lines.append(f"{short} & " + " & ".join(cells) + " \\\\")
             lines.append(r"\addlinespace")
     lines[-1] = r"\botrule"
     (OUT / f"clustered_{comp}.tex").write_text("\n".join(lines) + "\n")
+
+# where the clean miss sits, Nepali and English, from results/posthoc_sim_miss_location.csv
+ml = {(r["config"], r["lang"]): r for r in read_csv(RES / "posthoc_sim_miss_location.csv") if r["part"] == "location" and r["condition"] == "clean"}
+lines = []
+for cfg in ("S3", "S4"):
+    for lang, name in (("nepali", "Nepali"), ("english", "English")):
+        r = ml[(cfg, lang)]
+        head = rf"\multirow{{2}}{{*}}{{{cfg}}}" if lang == "nepali" else ""
+        lines.append(f"{head} & {name} & {r['pooled_miss_pct']} & {round(100 * float(r['miss_edge_share']))}\\% & {r['miss_rate_edge_pct']} & {r['miss_rate_deep_pct']} & {round(100 * float(r['ref_edge_share']))}\\% \\\\")
+lines.append(r"\botrule")
+(OUT / "missloc.tex").write_text("\n".join(lines) + "\n")
+
+# how often the estimated count is right on the simulated sets, from the by-count files
+lines = []
+for key, _, short in ORDER:
+    cells = []
+    for src, dss in ((sim, ("nepali_sim", "nepali_sim_rn")), (eng, ("english_sim", "english_sim_rn"))):
+        cells += [src[(ds, "all", key)]["speaker_count_right"] for ds in dss]
+    lines.append(f"{short} & " + " & ".join(cells) + " \\\\")
+lines.append(r"\botrule")
+(OUT / "simcount.tex").write_text("\n".join(lines) + "\n")
+
+# ranks by pooled DER, simulated against real; Spearman's rho with its exact two-sided p over all 720 orders
+RDS = (("nepali_sim", sim), ("nepali_sim_rn", sim), ("indic_diarbench_ne", real), ("indicvoices_ne_calls", real))
+rank = {}
+for ds, src in RDS:
+    d = {short: Decimal(src[(ds, "all", key)]["pooled_der_no_collar"]) for key, _, short in ORDER}
+    if len(set(d.values())) < len(d):
+        raise SystemExit(f"tied pooled DER on {ds}, the rank table needs a tie rule")
+    rank[ds] = {k: sorted(d.values()).index(v) + 1 for k, v in d.items()}
+lines = [f"{short} & " + " & ".join(f"{rank[ds][short]} ({pct(src[(ds, 'all', key)]['pooled_der_no_collar'])})" for ds, src in RDS) + " \\\\"
+         for key, _, short in ORDER]
+
+
+def spearman(a, b):
+    return 1 - 6 * sum((a[k] - b[k]) ** 2 for k in a) / (len(a) * (len(a) ** 2 - 1))
+
+
+rho = {}
+for a in ("nepali_sim", "nepali_sim_rn"):
+    for b in ("indic_diarbench_ne", "indicvoices_ne_calls"):
+        r = spearman(rank[a], rank[b])
+        null = [spearman(dict(zip(rank[a], order)), rank[b]) for order in permutations(range(1, len(rank[a]) + 1))]
+        rho[(a, b)] = (r, sum(abs(x) >= abs(r) - 1e-9 for x in null) / len(null))
+lines.append(r"\addlinespace")
+for a, name in (("nepali_sim", "clean"), ("nepali_sim_rn", "reverb")):
+    lines.append(rf"$\rho$ with {name} & & & " + " & ".join(f"{rho[(a, b)][0]:.2f}" for b in ("indic_diarbench_ne", "indicvoices_ne_calls")) + " \\\\")
+for a, name in (("nepali_sim", "clean"), ("nepali_sim_rn", "reverb")):
+    lines.append(rf"$p$ with {name} & & & " + " & ".join(f"{rho[(a, b)][1]:.3f}" for b in ("indic_diarbench_ne", "indicvoices_ne_calls")) + " \\\\")
+lines.append(r"\botrule")
+(OUT / "rankagree.tex").write_text("\n".join(lines) + "\n")
+
+# post hoc paired comparisons on the calls with Holm p, from results/posthoc_iv_paired.csv
+ivh = {(r["reference"], r["kind"], r["a"], r["b"]): r for r in read_csv(RES / "posthoc_iv_paired.csv")}
+lines = []
+for kind in ("pair", "oracle_minus_estimated"):
+    for _, k, a, b in [x for x in ivh if x[0] == "default" and x[1] == kind]:
+        cells = []
+        for rf in ("default", "tight"):
+            r = ivh[(rf, k, a, b)]
+            cells += [neg(f"{float(r['diff_a_minus_b_pts']):.2f} [{float(r['ci95_lo']):.2f}, {float(r['ci95_hi']):.2f}]"), pval(r["p_holm"])]
+        lines.append(f"{a} $-$ {b} & " + " & ".join(cells) + " \\\\")
+    lines.append(r"\addlinespace")
+lines[-1] = r"\botrule"
+(OUT / "ivpaired.tex").write_text("\n".join(lines) + "\n")
+
+# oracle runs that reach the true count, from paper/analysis/oracle_k_reached.csv
+ok = {(r["set"], r["config"]): r for r in read_csv(HERE / "analysis/oracle_k_reached.csv")}
+KSETS = ("ami", "indic_diarbench_ne", "indicvoices_ne_calls", "nepali_sim", "nepali_sim_rn", "english_sim", "english_sim_rn")
+lines = [f"{short} & " + " & ".join(f"{ok[(ds, short)]['reached_k']}/{ok[(ds, short)]['recordings']}" for ds in KSETS) + " \\\\"
+         for _, _, short in ORDER]
+lines.append(r"\botrule")
+(OUT / "oraclek.tex").write_text("\n".join(lines) + "\n")

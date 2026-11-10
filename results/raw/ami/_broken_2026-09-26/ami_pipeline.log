@@ -1,0 +1,37 @@
+=== sherpa-onnx AMI run started Fri 25 Sep 2026 22:26:43 +0545 ===
+EN2002a: dur=2142.7s proc=4209.0s rtf=1.964 speakers=202 peak_rss=823MB
+EN2002b: dur=1786.8s proc=1004.7s rtf=0.562 speakers=143 peak_rss=891MB
+EN2002c: dur=2972.3s proc=2617.9s rtf=0.881 speakers=204 peak_rss=891MB
+EN2002d: dur=2209.9s proc=1615.7s rtf=0.731 speakers=215 peak_rss=891MB
+ES2004a: dur=1049.4s proc=603.9s rtf=0.576 speakers=67 peak_rss=891MB
+ES2004b: dur=2345.5s proc=1487.0s rtf=0.634 speakers=91 peak_rss=2089MB
+ES2004c: dur=2334.4s proc=1468.7s rtf=0.629 speakers=108 peak_rss=2089MB
+ES2004d: dur=2222.3s proc=1216.5s rtf=0.547 speakers=145 peak_rss=2089MB
+IS1009a: dur=838.8s proc=423.9s rtf=0.505 speakers=16 peak_rss=2089MB
+IS1009b: dur=2052.3s proc=1345.2s rtf=0.655 speakers=21 peak_rss=2089MB
+IS1009c: dur=1820.8s proc=27971.3s rtf=15.362 speakers=15 peak_rss=2089MB
+IS1009d: dur=1944.5s proc=778.3s rtf=0.400 speakers=19 peak_rss=2089MB
+TS3003a: dur=1505.6s proc=558.9s rtf=0.371 speakers=78 peak_rss=2089MB
+TS3003b: dur=2210.3s proc=1211.7s rtf=0.548 speakers=90 peak_rss=2089MB
+TS3003c: dur=2570.0s proc=1524.7s rtf=0.593 speakers=75 peak_rss=2089MB
+TS3003d: dur=2618.2s proc=2151.0s rtf=0.822 speakers=127 peak_rss=2089MB
+=== sherpa-onnx AMI run finished Sat 26 Sep 2026 12:23:20 +0545, exit=0 ===
+=== wespeaker+spectral AMI run started Sat 26 Sep 2026 12:23:20 +0545 ===
+EN2002a: dur=2142.7s proc=392.7s rtf=0.183 speakers=1 peak_rss=476MB
+EN2002b: dur=1786.8s proc=325.3s rtf=0.182 speakers=1 peak_rss=492MB
+EN2002c: dur=2972.3s proc=469.3s rtf=0.158 speakers=1 peak_rss=745MB
+EN2002d: dur=2209.9s proc=366.4s rtf=0.166 speakers=1 peak_rss=745MB
+ES2004a: dur=1049.4s proc=143.8s rtf=0.137 speakers=1 peak_rss=745MB
+ES2004b: dur=2345.5s proc=336.0s rtf=0.143 speakers=1 peak_rss=745MB
+ES2004c: dur=2334.4s proc=318.1s rtf=0.136 speakers=1 peak_rss=745MB
+ES2004d: dur=2222.3s proc=239.9s rtf=0.108 speakers=1 peak_rss=745MB
+IS1009a: dur=838.8s proc=73.8s rtf=0.088 speakers=1 peak_rss=745MB
+IS1009b: dur=2052.3s proc=211.4s rtf=0.103 speakers=1 peak_rss=745MB
+IS1009c: dur=1820.8s proc=175.5s rtf=0.096 speakers=1 peak_rss=745MB
+IS1009d: dur=1944.5s proc=181.8s rtf=0.093 speakers=1 peak_rss=745MB
+TS3003a: dur=1505.6s proc=113.6s rtf=0.075 speakers=1 peak_rss=745MB
+TS3003b: dur=2210.3s proc=192.3s rtf=0.087 speakers=1 peak_rss=745MB
+TS3003c: dur=2570.0s proc=230.4s rtf=0.090 speakers=1 peak_rss=821MB
+TS3003d: dur=2618.2s proc=214.8s rtf=0.082 speakers=1 peak_rss=973MB
+=== wespeaker+spectral AMI run finished Sat 26 Sep 2026 13:29:47 +0545, exit=0 ===
+=== ALL DONE Sat 26 Sep 2026 13:29:47 +0545 ===

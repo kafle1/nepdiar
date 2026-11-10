@@ -66,3 +66,44 @@ def ref_num_speakers(ref_dir, uri):
     if n == 0:
         raise ValueError(f"no speakers in reference rttm for {uri}")
     return n
+
+
+def holm(ps):
+    """Holm step-down adjusted p values, in the order given."""
+    order = sorted(range(len(ps)), key=lambda i: ps[i])
+    adj, run = [0.0] * len(ps), 0.0
+    for rank, i in enumerate(order):
+        run = max(run, min(1.0, (len(ps) - rank) * ps[i]))
+        adj[i] = run
+    return adj
+
+
+def group_ci(d, groups, n_boot=10000):
+    """95% percentile interval of mean d, resampling whole groups with default_rng(0)."""
+    members = [np.where(groups == g)[0] for g in range(groups.max() + 1)]
+    rng = np.random.default_rng(0)
+    means = np.empty(n_boot)
+    for b in range(n_boot):
+        pick = rng.integers(0, len(members), size=len(members))
+        means[b] = d[np.concatenate([members[g] for g in pick])].mean()
+    return np.percentile(means, [2.5, 97.5])
+
+
+def groups_of(spk_lists):
+    """union-find: conversations linked by any shared speaker get one group index"""
+    parent = list(range(len(spk_lists)))
+
+    def find(i):
+        while parent[i] != i:
+            parent[i] = parent[parent[i]]
+            i = parent[i]
+        return i
+    first = {}
+    for i, spks in enumerate(spk_lists):
+        for s in spks:
+            if s in first:
+                parent[find(i)] = find(first[s])
+            else:
+                first[s] = i
+    roots = sorted({find(i) for i in range(len(spk_lists))})
+    return np.array([roots.index(find(i)) for i in range(len(spk_lists))])

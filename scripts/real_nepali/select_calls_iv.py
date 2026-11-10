@@ -21,6 +21,8 @@ def main():
             continue
         used |= ids
         pick.append(r["uri"])
+    if not pick:
+        raise SystemExit("no calls picked, calls.txt left as it was")
     (D / "calls_all.txt").write_text("".join(r["uri"] + "\n" for r in sorted(rows, key=lambda r: r["uri"])))
     (D / "calls.txt").write_text("".join(u + "\n" for u in pick))
     hours = sum(float(r["duration_s"]) for r in rows if r["uri"] in set(pick)) / 3600

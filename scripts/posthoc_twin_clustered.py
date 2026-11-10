@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exploratory, added at revision, not in the analysis plan: the paired Nepali minus English gap with the
+"""Exploratory, not in the analysis plan: the paired Nepali minus English gap with the
 reuse of English speakers built into the uncertainty, as a check on the primary test of sim_pair_test.py.
 Per configuration, condition, component (der, conf; no collar, from the score CSVs) and subset (all 30,
 and the 17 conversations whose sex mix matches exactly):
@@ -10,6 +10,7 @@ and the 17 conversations whose sex mix matches exactly):
   primary test; Holm across the 6 configurations within condition, component and subset.
 - mixed model: d_i = mu + mean of u_s over the English speakers s of conversation i + e_i, REML; the Nepali
   set effect is not separable from e_i. Wald 95% CI and p for mu, Holm as above.
+- group bootstrap: the pre-specified sensitivity check of sim_pair_test.py (whole English groups resampled).
 Groups are recomputed inside each subset. Values are DER points. Writes results/posthoc_twin_clustered.csv.
 Usage: posthoc_twin_clustered.py [DATA_DIR], DATA_DIR holding nepali_sim/ and english_sim/ (default ROOT/data)."""
 import csv
@@ -19,6 +20,8 @@ from pathlib import Path
 import numpy as np
 from scipy.optimize import minimize_scalar
 from scipy.stats import norm
+
+from common import group_ci, groups_of, holm
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "data"
@@ -37,35 +40,6 @@ def reading(lo, hi):
     if hi <= -BOUND or lo >= BOUND:
         return "outside"
     return "crosses"
-
-
-def holm(ps):
-    order = sorted(range(len(ps)), key=lambda i: ps[i])
-    adj, run = [0.0] * len(ps), 0.0
-    for rank, i in enumerate(order):
-        run = max(run, min(1.0, (len(ps) - rank) * ps[i]))
-        adj[i] = run
-    return adj
-
-
-def groups_of(spk_lists):
-    """union-find: conversations linked by any shared speaker get one group index"""
-    parent = list(range(len(spk_lists)))
-
-    def find(i):
-        while parent[i] != i:
-            parent[i] = parent[parent[i]]
-            i = parent[i]
-        return i
-    first = {}
-    for i, spks in enumerate(spk_lists):
-        for s in spks:
-            if s in first:
-                parent[find(i)] = find(first[s])
-            else:
-                first[s] = i
-    roots = sorted({find(i) for i in range(len(spk_lists))})
-    return np.array([roots.index(find(i)) for i in range(len(spk_lists))])
 
 
 def twoway_boot(d, ge, gn):
@@ -136,6 +110,7 @@ for cond, (nds, eds) in CONDITIONS.items():
                 n, e = sc[s]
                 d = 100 * np.array([float(n[u][f"{comp}_no_collar"]) - float(e[u.replace("nepsim_", "engsim_")][f"{comp}_no_collar"]) for u in us])
                 blo, bhi, bp, red = twoway_boot(d, ge, gn)
+                glo, ghi = group_ci(d, ge)
                 mu, mlo, mhi, mp, vu, ve = mixed(d, [eng[u] for u in us])
                 fam.append({"condition": cond, "config": LABEL[s], "system": s, "subset": sub, "component": comp, "n": len(d),
                             "n_eng_groups": int(ge.max() + 1), "largest_eng_group": int(np.bincount(ge).max()),
@@ -145,7 +120,8 @@ for cond, (nds, eds) in CONDITIONS.items():
                             "twoway_p": round(float(bp), 4), "twoway_reading_2pt": reading(blo, bhi), "twoway_redrawn": red,
                             "mm_mu_pts": round(mu, 2), "mm_ci95_lo": round(mlo, 2), "mm_ci95_hi": round(mhi, 2),
                             "mm_p": round(mp, 4), "mm_reading_2pt": reading(mlo, mhi),
-                            "mm_var_eng_speaker": round(vu, 3), "mm_var_residual": round(ve, 3)})
+                            "mm_var_eng_speaker": round(vu, 3), "mm_var_residual": round(ve, 3),
+                            "group_ci95_lo": round(float(glo), 2), "group_ci95_hi": round(float(ghi), 2)})
             for key in ("twoway", "mm"):
                 for r, a in zip(fam, holm([r[f"{key}_p"] for r in fam])):
                     r[f"{key}_p_holm"] = round(a, 4)

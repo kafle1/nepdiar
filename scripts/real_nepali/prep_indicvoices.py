@@ -9,7 +9,8 @@ speech energy (lag of best match between segment mask and energy, in-vs-out ener
 loud the other side leaks in.
 
 run: ./.venv/bin/python -I scripts/real_nepali/prep_indicvoices.py RAW_DIR [RAW_DIR ...]
-Writes data/nepali_real/indicvoices/{wav,rttm,uem}, calls.txt, stats.csv, check.txt.
+Writes data/nepali_real/indicvoices/{wav,rttm,uem}, calls_all.txt, stats.csv, check.txt. It never touches
+calls.txt, the 92 scored calls that select_calls_iv.py picks from this full list.
 """
 import ast
 import csv
@@ -172,7 +173,7 @@ def main():
         row["source"] = files[uri]["0"].parent.name
         stats.append(row)
         kept.append(uri)
-    (D / "calls.txt").write_text("\n".join(kept) + "\n")
+    (D / "calls_all.txt").write_text("\n".join(kept) + "\n")
     keys = list(dict.fromkeys(k for r in stats for k in r))
     with open(D / "stats.csv", "w", newline="") as f:
         w = csv.DictWriter(f, keys)

@@ -48,6 +48,8 @@ def main():
             r[f"sil_share_rel{int(REL)}"] = round(float((db[sp] < p95 - REL).mean()), 4)
             r["digital_zero_share"] = round(float((rms[sp] == 0).mean()), 4)
             rows.append(r)
+    if not rows:
+        raise SystemExit("no rows, ref_quality.csv left as it was")
     with open(D / "ref_quality.csv", "w", newline="") as f:
         w = csv.DictWriter(f, list(rows[0]))
         w.writeheader()

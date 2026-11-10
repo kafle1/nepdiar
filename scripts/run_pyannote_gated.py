@@ -25,6 +25,12 @@ MODELS = {
     "3.1": "pyannote/speaker-diarization-3.1",
     "community-1": "pyannote/speaker-diarization-community-1",
 }
+# the pipeline commits the published runs used. 3.1's config loads segmentation-3.0 and wespeaker-voxceleb-resnet34-LM
+# by name, so this script does not pin them; the runs read e66f3d3b and 837717dd from the local cache
+REVISIONS = {
+    "3.1": "84fd25912480287da0247647c3d2b4853cb3ee5d",
+    "community-1": "3533c8cf8e369892e6b79ff1bf80f7b0286a54ee",
+}
 
 
 def find_token(cli_token=None):
@@ -131,8 +137,13 @@ def main():
 
     # pyannote.audio 3.x calls it use_auth_token, 4.x calls it token
     import inspect
-    kw = "token" if "token" in inspect.signature(Pipeline.from_pretrained).parameters else "use_auth_token"
-    pipeline = Pipeline.from_pretrained(MODELS[args.model], **{kw: token})
+    params = inspect.signature(Pipeline.from_pretrained).parameters
+    kw = "token" if "token" in params else "use_auth_token"
+    # 4.x takes revision=, 3.x reads it from name@revision
+    if "revision" in params:
+        pipeline = Pipeline.from_pretrained(MODELS[args.model], revision=REVISIONS[args.model], **{kw: token})
+    else:
+        pipeline = Pipeline.from_pretrained(f"{MODELS[args.model]}@{REVISIONS[args.model]}", **{kw: token})
     if pipeline is None:
         sys.exit(f"could not load {MODELS[args.model]}: accept its terms on huggingface.co with this account")
     pipeline.to(torch.device(args.device))

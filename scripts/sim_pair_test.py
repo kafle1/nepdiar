@@ -15,7 +15,7 @@ from pathlib import Path
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import ROOT
+from common import ROOT, group_ci, groups_of, holm
 
 SYSTEMS = ["sherpa_onnx", "wespeaker_spectral", "wespeaker_spectral_silero", "pyannote_style", "pyannote31", "community1"]
 LABEL = {"sherpa_onnx": "S1", "wespeaker_spectral": "S2", "wespeaker_spectral_silero": "S2b",
@@ -34,34 +34,9 @@ def reading(lo, hi):
 
 
 def twin_groups(uris):
-    """Group index per conversation: twins linked through a shared LibriSpeech speaker, by union-find."""
+    """Group index per conversation: twins linked through a shared LibriSpeech speaker."""
     conv = {r["nepali_twin"]: r["speakers"].split() for r in csv.DictReader(open(ROOT / "data/english_sim/conversations.tsv"), delimiter="\t")}
-    parent = list(range(len(uris)))
-
-    def find(i):
-        while parent[i] != i:
-            parent[i] = parent[parent[i]]
-            i = parent[i]
-        return i
-    first = {}
-    for i, u in enumerate(uris):
-        for spk in conv[u]:
-            if spk in first:
-                parent[find(i)] = find(first[spk])
-            else:
-                first[spk] = i
-    roots = sorted({find(i) for i in range(len(uris))})
-    return np.array([roots.index(find(i)) for i in range(len(uris))])
-
-
-def group_ci(d, groups):
-    members = [np.where(groups == g)[0] for g in range(groups.max() + 1)]
-    rng = np.random.default_rng(0)
-    means = np.empty(N_BOOT)
-    for b in range(N_BOOT):
-        pick = rng.integers(0, len(members), size=len(members))
-        means[b] = d[np.concatenate([members[g] for g in pick])].mean()
-    return np.percentile(means, [2.5, 97.5])
+    return groups_of([conv[u] for u in uris])
 
 
 def signflip_p(d):
@@ -93,15 +68,6 @@ def der(sys_, ds):
     return {r["uri"]: float(r["der_no_collar"]) for r in csv.DictReader(open(p))}
 
 
-def holm(ps):
-    order = sorted(range(len(ps)), key=lambda i: ps[i])
-    adj, run = [0.0] * len(ps), 0.0
-    for rank, i in enumerate(order):
-        run = max(run, min(1.0, (len(ps) - rank) * ps[i]))
-        adj[i] = run
-    return adj
-
-
 uris = [u.strip() for u in (ROOT / "data/nepali_sim/conversations.txt").read_text().splitlines() if u.strip()]
 groups = twin_groups(uris)
 print(f"{len(uris)} twin pairs form {groups.max() + 1} groups linked by shared English speakers", file=sys.stderr)
@@ -121,6 +87,7 @@ for cond, (nds, eds, family) in CONDITIONS.items():
         idx = np.random.default_rng(0).integers(0, len(d), size=(N_BOOT, len(d)))
         means = d[idx].mean(axis=1)
         lo, hi = np.percentile(means, [2.5, 97.5])
+        lo99, hi99 = np.percentile(means, [5 / 12, 100 - 5 / 12])  # 99.17%, Bonferroni over the 6 tests
         p = min(1.0, 2 * min(np.mean(means <= 0), np.mean(means >= 0)))
         glo, ghi = group_ci(d, groups)
         fam.append({"system": s, "config": LABEL[s], "condition": cond, "family": family, "n_pairs": len(d),
@@ -130,7 +97,8 @@ for cond, (nds, eds, family) in CONDITIONS.items():
                     "p_raw": round(float(p), 4), "reading_2pt": reading(lo, hi),
                     "group_ci_lo": round(float(glo), 4), "group_ci_hi": round(float(ghi), 4),
                     "n_groups": int(groups.max() + 1), "group_reading_2pt": reading(glo, ghi),
-                    "signflip_p": round(float(signflip_p(d)), 4)})
+                    "signflip_p": round(float(signflip_p(d)), 4),
+                    "ci99.17_lo": round(float(lo99), 4), "ci99.17_hi": round(float(hi99), 4)})
     for r, a in zip(fam, holm([r["p_raw"] for r in fam])):
         r["p_holm"] = round(a, 4)
         r["holm_family_size"] = len(fam)

@@ -67,6 +67,8 @@ for sysname, lab in LABEL.items():
                                                           for i, r in enumerate(rk)), 3),
                          "overlap_matrix_s": " | ".join(f"{r}: " + " ".join(f"{x:.0f}" for x in ov[i]) for i, r in enumerate(rk))})
 
+if not rows:
+    raise SystemExit("no rows, results/posthoc_ami_oracle_merge.csv left as it was")
 with open(ROOT / "results/posthoc_ami_oracle_merge.csv", "w", newline="") as f:
     w = csv.DictWriter(f, list(rows[0]))
     w.writeheader()

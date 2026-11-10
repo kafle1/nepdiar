@@ -1,0 +1,13 @@
+system,config,condition,family,n_pairs,mean_der_nepali,mean_der_english,mean_diff,ci_lo,ci_hi,p_raw,reading_2pt,group_ci_lo,group_ci_hi,n_groups,group_reading_2pt,signflip_p,ci99.17_lo,ci99.17_hi,p_holm,holm_family_size
+sherpa_onnx,S1,clean,primary,30,0.2978,0.2288,0.069,0.0369,0.1026,0.0,outside,0.0369,0.1026,30,outside,0.0007,0.0251,0.114,0.0,6
+wespeaker_spectral,S2,clean,primary,30,0.3512,0.348,0.0032,-0.0266,0.038,0.8802,crosses,-0.0266,0.038,30,crosses,0.8518,-0.0366,0.0509,1.0,6
+wespeaker_spectral_silero,S2b,clean,primary,30,0.3355,0.3364,-0.0009,-0.0285,0.0298,0.935,crosses,-0.0285,0.0298,30,crosses,0.9629,-0.0374,0.041,1.0,6
+pyannote_style,S3,clean,primary,30,0.3075,0.1914,0.1161,0.0768,0.1608,0.0,outside,0.0768,0.1608,30,outside,0.0001,0.0656,0.1796,0.0,6
+pyannote31,S4,clean,primary,30,0.3123,0.1804,0.132,0.0955,0.1737,0.0,outside,0.0955,0.1737,30,outside,0.0001,0.085,0.1913,0.0,6
+community1,S5,clean,primary,30,0.2736,0.1751,0.0985,0.0752,0.1229,0.0,outside,0.0752,0.1229,30,outside,0.0001,0.069,0.132,0.0,6
+sherpa_onnx,S1,reverb_noise,secondary,30,0.3363,0.279,0.0573,0.0299,0.0864,0.0,outside,0.0299,0.0864,30,outside,0.0009,0.021,0.0964,0.0,6
+wespeaker_spectral,S2,reverb_noise,secondary,30,0.3962,0.3978,-0.0016,-0.0193,0.0193,0.833,inside,-0.0193,0.0193,30,inside,0.8822,-0.0251,0.0289,0.833,6
+wespeaker_spectral_silero,S2b,reverb_noise,secondary,30,0.3559,0.3875,-0.0316,-0.0507,-0.0131,0.0006,crosses,-0.0507,-0.0131,30,crosses,0.0028,-0.0574,-0.0072,0.0012,6
+pyannote_style,S3,reverb_noise,secondary,30,0.4067,0.2785,0.1281,0.0692,0.1885,0.0004,outside,0.0692,0.1885,30,outside,0.0007,0.0472,0.2098,0.0012,6
+pyannote31,S4,reverb_noise,secondary,30,0.3477,0.2429,0.1049,0.0636,0.1483,0.0,outside,0.0636,0.1483,30,outside,0.0001,0.049,0.1624,0.0,6
+community1,S5,reverb_noise,secondary,30,0.2902,0.2166,0.0736,0.0515,0.0971,0.0,outside,0.0515,0.0971,30,outside,0.0001,0.0444,0.1071,0.0,6

@@ -1,0 +1,13 @@
+model,lang,eer,ci_lo,ci_hi,eer_same_sex_nontargets
+onnx,nepali,0.0518,0.0303,0.0773,0.0661
+onnx,english,0.0357,0.0198,0.0527,0.0478
+onnx,nepali_minus_english,0.0161,-0.0114,0.0463,0.0183
+sherpa,nepali,0.0518,0.0315,0.0754,0.0661
+sherpa,english,0.0321,0.0168,0.0487,0.0357
+sherpa,nepali_minus_english,0.0196,-0.0077,0.0489,0.0304
+pyannote31,nepali,0.0536,0.0302,0.0774,0.0638
+pyannote31,english,0.0339,0.0183,0.0516,0.0487
+pyannote31,nepali_minus_english,0.0196,-0.0107,0.048,0.0152
+community1,nepali,0.0536,0.0302,0.0774,0.0638
+community1,english,0.0339,0.0183,0.0516,0.0487
+community1,nepali_minus_english,0.0196,-0.0107,0.048,0.0152

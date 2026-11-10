@@ -1,0 +1,5762 @@
+[
+{
+"key": "nepali/62ba7/0",
+"lang": "nepali",
+"speaker": "62ba7",
+"spk_idx": 0,
+"pos": 0,
+"file": "19f3911f25.flac",
+"sec": 1.4495625
+},
+{
+"key": "nepali/62ba7/1",
+"lang": "nepali",
+"speaker": "62ba7",
+"spk_idx": 0,
+"pos": 1,
+"file": "0f2defdcf4.flac",
+"sec": 1.704375
+},
+{
+"key": "nepali/62ba7/2",
+"lang": "nepali",
+"speaker": "62ba7",
+"spk_idx": 0,
+"pos": 2,
+"file": "1e8e9b36c0.flac",
+"sec": 1.922125
+},
+{
+"key": "nepali/62ba7/3",
+"lang": "nepali",
+"speaker": "62ba7",
+"spk_idx": 0,
+"pos": 3,
+"file": "2a8e087f8e.flac",
+"sec": 1.5694375
+},
+{
+"key": "nepali/62ba7/4",
+"lang": "nepali",
+"speaker": "62ba7",
+"spk_idx": 0,
+"pos": 4,
+"file": "10a4ca429c.flac",
+"sec": 1.8733125
+},
+{
+"key": "nepali/62ba7/5",
+"lang": "nepali",
+"speaker": "62ba7",
+"spk_idx": 0,
+"pos": 5,
+"file": "2639dd765d.flac",
+"sec": 1.6465
+},
+{
+"key": "nepali/62ba7/6",
+"lang": "nepali",
+"speaker": "62ba7",
+"spk_idx": 0,
+"pos": 6,
+"file": "25d2112d45.flac",
+"sec": 1.03275
+},
+{
+"key": "nepali/62ba7/7",
+"lang": "nepali",
+"speaker": "62ba7",
+"spk_idx": 0,
+"pos": 7,
+"file": "3784e5cb56.flac",
+"sec": 1.555125
+},
+{
+"key": "nepali/737fb/0",
+"lang": "nepali",
+"speaker": "737fb",
+"spk_idx": 1,
+"pos": 0,
+"file": "38d1cbed1a.flac",
+"sec": 1.8513125
+},
+{
+"key": "nepali/737fb/1",
+"lang": "nepali",
+"speaker": "737fb",
+"spk_idx": 1,
+"pos": 1,
+"file": "05d093cb11.flac",
+"sec": 1.78375
+},
+{
+"key": "nepali/737fb/2",
+"lang": "nepali",
+"speaker": "737fb",
+"spk_idx": 1,
+"pos": 2,
+"file": "1743832d7f.flac",
+"sec": 1.975375
+},
+{
+"key": "nepali/737fb/3",
+"lang": "nepali",
+"speaker": "737fb",
+"spk_idx": 1,
+"pos": 3,
+"file": "06d7b46dab.flac",
+"sec": 1.0311875
+},
+{
+"key": "nepali/737fb/4",
+"lang": "nepali",
+"speaker": "737fb",
+"spk_idx": 1,
+"pos": 4,
+"file": "2ebe730271.flac",
+"sec": 1.81825
+},
+{
+"key": "nepali/737fb/5",
+"lang": "nepali",
+"speaker": "737fb",
+"spk_idx": 1,
+"pos": 5,
+"file": "24e31cd572.flac",
+"sec": 1.8968125
+},
+{
+"key": "nepali/737fb/6",
+"lang": "nepali",
+"speaker": "737fb",
+"spk_idx": 1,
+"pos": 6,
+"file": "24990e667b.flac",
+"sec": 1.5064375
+},
+{
+"key": "nepali/737fb/7",
+"lang": "nepali",
+"speaker": "737fb",
+"spk_idx": 1,
+"pos": 7,
+"file": "33512b3e29.flac",
+"sec": 1.7758125
+},
+{
+"key": "nepali/363a2/0",
+"lang": "nepali",
+"speaker": "363a2",
+"spk_idx": 2,
+"pos": 0,
+"file": "3bcf221e96.flac",
+"sec": 1.832
+},
+{
+"key": "nepali/363a2/1",
+"lang": "nepali",
+"speaker": "363a2",
+"spk_idx": 2,
+"pos": 1,
+"file": "018ae59b92.flac",
+"sec": 1.878375
+},
+{
+"key": "nepali/363a2/2",
+"lang": "nepali",
+"speaker": "363a2",
+"spk_idx": 2,
+"pos": 2,
+"file": "18b5b95a57.flac",
+"sec": 1.950625
+},
+{
+"key": "nepali/363a2/3",
+"lang": "nepali",
+"speaker": "363a2",
+"spk_idx": 2,
+"pos": 3,
+"file": "0461f53163.flac",
+"sec": 1.1713125
+},
+{
+"key": "nepali/363a2/4",
+"lang": "nepali",
+"speaker": "363a2",
+"spk_idx": 2,
+"pos": 4,
+"file": "27a128f641.flac",
+"sec": 1.758875
+},
+{
+"key": "nepali/363a2/5",
+"lang": "nepali",
+"speaker": "363a2",
+"spk_idx": 2,
+"pos": 5,
+"file": "2e8e108b05.flac",
+"sec": 1.4839375
+},
+{
+"key": "nepali/363a2/6",
+"lang": "nepali",
+"speaker": "363a2",
+"spk_idx": 2,
+"pos": 6,
+"file": "14c61587ac.flac",
+"sec": 1.0440625
+},
+{
+"key": "nepali/363a2/7",
+"lang": "nepali",
+"speaker": "363a2",
+"spk_idx": 2,
+"pos": 7,
+"file": "2a67f8b492.flac",
+"sec": 1.438625
+},
+{
+"key": "nepali/d26e5/0",
+"lang": "nepali",
+"speaker": "d26e5",
+"spk_idx": 3,
+"pos": 0,
+"file": "25e083ee44.flac",
+"sec": 1.1545625
+},
+{
+"key": "nepali/d26e5/1",
+"lang": "nepali",
+"speaker": "d26e5",
+"spk_idx": 3,
+"pos": 1,
+"file": "197c9654ec.flac",
+"sec": 1.597625
+},
+{
+"key": "nepali/d26e5/2",
+"lang": "nepali",
+"speaker": "d26e5",
+"spk_idx": 3,
+"pos": 2,
+"file": "164fe3dd47.flac",
+"sec": 1.5893125
+},
+{
+"key": "nepali/d26e5/3",
+"lang": "nepali",
+"speaker": "d26e5",
+"spk_idx": 3,
+"pos": 3,
+"file": "011d59b4b1.flac",
+"sec": 1.836875
+},
+{
+"key": "nepali/d26e5/4",
+"lang": "nepali",
+"speaker": "d26e5",
+"spk_idx": 3,
+"pos": 4,
+"file": "105d538771.flac",
+"sec": 1.1175
+},
+{
+"key": "nepali/d26e5/5",
+"lang": "nepali",
+"speaker": "d26e5",
+"spk_idx": 3,
+"pos": 5,
+"file": "11366d9527.flac",
+"sec": 1.081125
+},
+{
+"key": "nepali/d26e5/6",
+"lang": "nepali",
+"speaker": "d26e5",
+"spk_idx": 3,
+"pos": 6,
+"file": "1d20e7f1cf.flac",
+"sec": 1.2715625
+},
+{
+"key": "nepali/d26e5/7",
+"lang": "nepali",
+"speaker": "d26e5",
+"spk_idx": 3,
+"pos": 7,
+"file": "010767bfa4.flac",
+"sec": 1.9321875
+},
+{
+"key": "nepali/43655/0",
+"lang": "nepali",
+"speaker": "43655",
+"spk_idx": 4,
+"pos": 0,
+"file": "26b1246fe1.flac",
+"sec": 1.479625
+},
+{
+"key": "nepali/43655/1",
+"lang": "nepali",
+"speaker": "43655",
+"spk_idx": 4,
+"pos": 1,
+"file": "141d9f3163.flac",
+"sec": 1.0605
+},
+{
+"key": "nepali/43655/2",
+"lang": "nepali",
+"speaker": "43655",
+"spk_idx": 4,
+"pos": 2,
+"file": "0bd82c5bd1.flac",
+"sec": 1.88925
+},
+{
+"key": "nepali/43655/3",
+"lang": "nepali",
+"speaker": "43655",
+"spk_idx": 4,
+"pos": 3,
+"file": "1a51a886b4.flac",
+"sec": 1.3424375
+},
+{
+"key": "nepali/43655/4",
+"lang": "nepali",
+"speaker": "43655",
+"spk_idx": 4,
+"pos": 4,
+"file": "3cb1c53062.flac",
+"sec": 1.73675
+},
+{
+"key": "nepali/43655/5",
+"lang": "nepali",
+"speaker": "43655",
+"spk_idx": 4,
+"pos": 5,
+"file": "0b19237b6a.flac",
+"sec": 1.332625
+},
+{
+"key": "nepali/43655/6",
+"lang": "nepali",
+"speaker": "43655",
+"spk_idx": 4,
+"pos": 6,
+"file": "3932300fb6.flac",
+"sec": 1.5038125
+},
+{
+"key": "nepali/43655/7",
+"lang": "nepali",
+"speaker": "43655",
+"spk_idx": 4,
+"pos": 7,
+"file": "20d58fbac2.flac",
+"sec": 1.9363125
+},
+{
+"key": "nepali/421cb/0",
+"lang": "nepali",
+"speaker": "421cb",
+"spk_idx": 5,
+"pos": 0,
+"file": "0eff6c056c.flac",
+"sec": 1.6410625
+},
+{
+"key": "nepali/421cb/1",
+"lang": "nepali",
+"speaker": "421cb",
+"spk_idx": 5,
+"pos": 1,
+"file": "16515b646b.flac",
+"sec": 1.3670625
+},
+{
+"key": "nepali/421cb/2",
+"lang": "nepali",
+"speaker": "421cb",
+"spk_idx": 5,
+"pos": 2,
+"file": "12e231b9b1.flac",
+"sec": 1.163875
+},
+{
+"key": "nepali/421cb/3",
+"lang": "nepali",
+"speaker": "421cb",
+"spk_idx": 5,
+"pos": 3,
+"file": "206bb22625.flac",
+"sec": 1.806125
+},
+{
+"key": "nepali/421cb/4",
+"lang": "nepali",
+"speaker": "421cb",
+"spk_idx": 5,
+"pos": 4,
+"file": "28503d10b1.flac",
+"sec": 1.9193125
+},
+{
+"key": "nepali/421cb/5",
+"lang": "nepali",
+"speaker": "421cb",
+"spk_idx": 5,
+"pos": 5,
+"file": "194c8f3b55.flac",
+"sec": 1.9301875
+},
+{
+"key": "nepali/421cb/6",
+"lang": "nepali",
+"speaker": "421cb",
+"spk_idx": 5,
+"pos": 6,
+"file": "0815aaae7a.flac",
+"sec": 1.848125
+},
+{
+"key": "nepali/421cb/7",
+"lang": "nepali",
+"speaker": "421cb",
+"spk_idx": 5,
+"pos": 7,
+"file": "1c66e86e2a.flac",
+"sec": 1.9309375
+},
+{
+"key": "nepali/bc051/0",
+"lang": "nepali",
+"speaker": "bc051",
+"spk_idx": 6,
+"pos": 0,
+"file": "336f015b65.flac",
+"sec": 1.452875
+},
+{
+"key": "nepali/bc051/1",
+"lang": "nepali",
+"speaker": "bc051",
+"spk_idx": 6,
+"pos": 1,
+"file": "344968a0e6.flac",
+"sec": 1.337
+},
+{
+"key": "nepali/bc051/2",
+"lang": "nepali",
+"speaker": "bc051",
+"spk_idx": 6,
+"pos": 2,
+"file": "318fa4dff0.flac",
+"sec": 1.727375
+},
+{
+"key": "nepali/bc051/3",
+"lang": "nepali",
+"speaker": "bc051",
+"spk_idx": 6,
+"pos": 3,
+"file": "12d53f82c7.flac",
+"sec": 1.760875
+},
+{
+"key": "nepali/bc051/4",
+"lang": "nepali",
+"speaker": "bc051",
+"spk_idx": 6,
+"pos": 4,
+"file": "1115f2ae72.flac",
+"sec": 1.322375
+},
+{
+"key": "nepali/bc051/5",
+"lang": "nepali",
+"speaker": "bc051",
+"spk_idx": 6,
+"pos": 5,
+"file": "3e8554a2e3.flac",
+"sec": 1.7845625
+},
+{
+"key": "nepali/bc051/6",
+"lang": "nepali",
+"speaker": "bc051",
+"spk_idx": 6,
+"pos": 6,
+"file": "0487be0a8b.flac",
+"sec": 1.7303125
+},
+{
+"key": "nepali/bc051/7",
+"lang": "nepali",
+"speaker": "bc051",
+"spk_idx": 6,
+"pos": 7,
+"file": "10a565e862.flac",
+"sec": 1.6704375
+},
+{
+"key": "nepali/a5f51/0",
+"lang": "nepali",
+"speaker": "a5f51",
+"spk_idx": 7,
+"pos": 0,
+"file": "13b499ab1c.flac",
+"sec": 1.8179375
+},
+{
+"key": "nepali/a5f51/1",
+"lang": "nepali",
+"speaker": "a5f51",
+"spk_idx": 7,
+"pos": 1,
+"file": "27154de200.flac",
+"sec": 1.8751875
+},
+{
+"key": "nepali/a5f51/2",
+"lang": "nepali",
+"speaker": "a5f51",
+"spk_idx": 7,
+"pos": 2,
+"file": "36a6f3abdc.flac",
+"sec": 1.1294375
+},
+{
+"key": "nepali/a5f51/3",
+"lang": "nepali",
+"speaker": "a5f51",
+"spk_idx": 7,
+"pos": 3,
+"file": "37eb857cb5.flac",
+"sec": 1.896
+},
+{
+"key": "nepali/a5f51/4",
+"lang": "nepali",
+"speaker": "a5f51",
+"spk_idx": 7,
+"pos": 4,
+"file": "12b384e124.flac",
+"sec": 1.7684375
+},
+{
+"key": "nepali/a5f51/5",
+"lang": "nepali",
+"speaker": "a5f51",
+"spk_idx": 7,
+"pos": 5,
+"file": "2caaf282c0.flac",
+"sec": 1.6881875
+},
+{
+"key": "nepali/a5f51/6",
+"lang": "nepali",
+"speaker": "a5f51",
+"spk_idx": 7,
+"pos": 6,
+"file": "2f677147df.flac",
+"sec": 1.2385
+},
+{
+"key": "nepali/a5f51/7",
+"lang": "nepali",
+"speaker": "a5f51",
+"spk_idx": 7,
+"pos": 7,
+"file": "20035e6ebb.flac",
+"sec": 1.221125
+},
+{
+"key": "nepali/42be7/0",
+"lang": "nepali",
+"speaker": "42be7",
+"spk_idx": 8,
+"pos": 0,
+"file": "38dee100ad.flac",
+"sec": 1.358125
+},
+{
+"key": "nepali/42be7/1",
+"lang": "nepali",
+"speaker": "42be7",
+"spk_idx": 8,
+"pos": 1,
+"file": "0c8534616d.flac",
+"sec": 1.8345
+},
+{
+"key": "nepali/42be7/2",
+"lang": "nepali",
+"speaker": "42be7",
+"spk_idx": 8,
+"pos": 2,
+"file": "22fdd73a5a.flac",
+"sec": 1.1234375
+},
+{
+"key": "nepali/42be7/3",
+"lang": "nepali",
+"speaker": "42be7",
+"spk_idx": 8,
+"pos": 3,
+"file": "2c19608460.flac",
+"sec": 1.6663125
+},
+{
+"key": "nepali/42be7/4",
+"lang": "nepali",
+"speaker": "42be7",
+"spk_idx": 8,
+"pos": 4,
+"file": "02a3b520c9.flac",
+"sec": 1.302375
+},
+{
+"key": "nepali/42be7/5",
+"lang": "nepali",
+"speaker": "42be7",
+"spk_idx": 8,
+"pos": 5,
+"file": "0faa8a114c.flac",
+"sec": 1.5884375
+},
+{
+"key": "nepali/42be7/6",
+"lang": "nepali",
+"speaker": "42be7",
+"spk_idx": 8,
+"pos": 6,
+"file": "2d2306f914.flac",
+"sec": 1.5448125
+},
+{
+"key": "nepali/42be7/7",
+"lang": "nepali",
+"speaker": "42be7",
+"spk_idx": 8,
+"pos": 7,
+"file": "3226da10b6.flac",
+"sec": 1.6451875
+},
+{
+"key": "nepali/5f3b4/0",
+"lang": "nepali",
+"speaker": "5f3b4",
+"spk_idx": 9,
+"pos": 0,
+"file": "059c02a2a5.flac",
+"sec": 1.028125
+},
+{
+"key": "nepali/5f3b4/1",
+"lang": "nepali",
+"speaker": "5f3b4",
+"spk_idx": 9,
+"pos": 1,
+"file": "2c3e4e3009.flac",
+"sec": 1.2203125
+},
+{
+"key": "nepali/5f3b4/2",
+"lang": "nepali",
+"speaker": "5f3b4",
+"spk_idx": 9,
+"pos": 2,
+"file": "15eda4f17e.flac",
+"sec": 1.661375
+},
+{
+"key": "nepali/5f3b4/3",
+"lang": "nepali",
+"speaker": "5f3b4",
+"spk_idx": 9,
+"pos": 3,
+"file": "3921288b53.flac",
+"sec": 1.2943125
+},
+{
+"key": "nepali/5f3b4/4",
+"lang": "nepali",
+"speaker": "5f3b4",
+"spk_idx": 9,
+"pos": 4,
+"file": "30ea55f2d6.flac",
+"sec": 1.7263125
+},
+{
+"key": "nepali/5f3b4/5",
+"lang": "nepali",
+"speaker": "5f3b4",
+"spk_idx": 9,
+"pos": 5,
+"file": "2869b07a4c.flac",
+"sec": 1.4545
+},
+{
+"key": "nepali/5f3b4/6",
+"lang": "nepali",
+"speaker": "5f3b4",
+"spk_idx": 9,
+"pos": 6,
+"file": "30b4d2269d.flac",
+"sec": 1.191625
+},
+{
+"key": "nepali/5f3b4/7",
+"lang": "nepali",
+"speaker": "5f3b4",
+"spk_idx": 9,
+"pos": 7,
+"file": "01c4cbe61f.flac",
+"sec": 1.7854375
+},
+{
+"key": "nepali/8b798/0",
+"lang": "nepali",
+"speaker": "8b798",
+"spk_idx": 10,
+"pos": 0,
+"file": "03a488c66c.flac",
+"sec": 1.54575
+},
+{
+"key": "nepali/8b798/1",
+"lang": "nepali",
+"speaker": "8b798",
+"spk_idx": 10,
+"pos": 1,
+"file": "0c3c5e153a.flac",
+"sec": 1.501125
+},
+{
+"key": "nepali/8b798/2",
+"lang": "nepali",
+"speaker": "8b798",
+"spk_idx": 10,
+"pos": 2,
+"file": "3c37f510e8.flac",
+"sec": 1.372
+},
+{
+"key": "nepali/8b798/3",
+"lang": "nepali",
+"speaker": "8b798",
+"spk_idx": 10,
+"pos": 3,
+"file": "0548fa964a.flac",
+"sec": 1.6049375
+},
+{
+"key": "nepali/8b798/4",
+"lang": "nepali",
+"speaker": "8b798",
+"spk_idx": 10,
+"pos": 4,
+"file": "3e3c443c47.flac",
+"sec": 1.7105625
+},
+{
+"key": "nepali/8b798/5",
+"lang": "nepali",
+"speaker": "8b798",
+"spk_idx": 10,
+"pos": 5,
+"file": "2c835f7431.flac",
+"sec": 1.043375
+},
+{
+"key": "nepali/8b798/6",
+"lang": "nepali",
+"speaker": "8b798",
+"spk_idx": 10,
+"pos": 6,
+"file": "0fe58dc4e2.flac",
+"sec": 1.9401875
+},
+{
+"key": "nepali/8b798/7",
+"lang": "nepali",
+"speaker": "8b798",
+"spk_idx": 10,
+"pos": 7,
+"file": "073119bb97.flac",
+"sec": 1.4055
+},
+{
+"key": "nepali/4170b/0",
+"lang": "nepali",
+"speaker": "4170b",
+"spk_idx": 11,
+"pos": 0,
+"file": "2b55dcc87a.flac",
+"sec": 1.8766875
+},
+{
+"key": "nepali/4170b/1",
+"lang": "nepali",
+"speaker": "4170b",
+"spk_idx": 11,
+"pos": 1,
+"file": "3b288d6dde.flac",
+"sec": 1.15425
+},
+{
+"key": "nepali/4170b/2",
+"lang": "nepali",
+"speaker": "4170b",
+"spk_idx": 11,
+"pos": 2,
+"file": "22f965a9d8.flac",
+"sec": 1.0774375
+},
+{
+"key": "nepali/4170b/3",
+"lang": "nepali",
+"speaker": "4170b",
+"spk_idx": 11,
+"pos": 3,
+"file": "00559002e5.flac",
+"sec": 1.1906875
+},
+{
+"key": "nepali/4170b/4",
+"lang": "nepali",
+"speaker": "4170b",
+"spk_idx": 11,
+"pos": 4,
+"file": "0de6c80d60.flac",
+"sec": 1.502125
+},
+{
+"key": "nepali/4170b/5",
+"lang": "nepali",
+"speaker": "4170b",
+"spk_idx": 11,
+"pos": 5,
+"file": "121468dfbb.flac",
+"sec": 1.3008125
+},
+{
+"key": "nepali/4170b/6",
+"lang": "nepali",
+"speaker": "4170b",
+"spk_idx": 11,
+"pos": 6,
+"file": "1412e44f27.flac",
+"sec": 1.0208125
+},
+{
+"key": "nepali/4170b/7",
+"lang": "nepali",
+"speaker": "4170b",
+"spk_idx": 11,
+"pos": 7,
+"file": "1dcda7c1ac.flac",
+"sec": 1.1965
+},
+{
+"key": "nepali/6ee13/0",
+"lang": "nepali",
+"speaker": "6ee13",
+"spk_idx": 12,
+"pos": 0,
+"file": "3857b75d7c.flac",
+"sec": 1.9818125
+},
+{
+"key": "nepali/6ee13/1",
+"lang": "nepali",
+"speaker": "6ee13",
+"spk_idx": 12,
+"pos": 1,
+"file": "1e51aa1d2a.flac",
+"sec": 1.65175
+},
+{
+"key": "nepali/6ee13/2",
+"lang": "nepali",
+"speaker": "6ee13",
+"spk_idx": 12,
+"pos": 2,
+"file": "037e1cd11e.flac",
+"sec": 1.233
+},
+{
+"key": "nepali/6ee13/3",
+"lang": "nepali",
+"speaker": "6ee13",
+"spk_idx": 12,
+"pos": 3,
+"file": "2f476a6a5b.flac",
+"sec": 1.7245
+},
+{
+"key": "nepali/6ee13/4",
+"lang": "nepali",
+"speaker": "6ee13",
+"spk_idx": 12,
+"pos": 4,
+"file": "3a10244bb5.flac",
+"sec": 1.8394375
+},
+{
+"key": "nepali/6ee13/5",
+"lang": "nepali",
+"speaker": "6ee13",
+"spk_idx": 12,
+"pos": 5,
+"file": "10740c0d0f.flac",
+"sec": 1.1934375
+},
+{
+"key": "nepali/6ee13/6",
+"lang": "nepali",
+"speaker": "6ee13",
+"spk_idx": 12,
+"pos": 6,
+"file": "0c0da0c1f1.flac",
+"sec": 1.6153125
+},
+{
+"key": "nepali/6ee13/7",
+"lang": "nepali",
+"speaker": "6ee13",
+"spk_idx": 12,
+"pos": 7,
+"file": "1b29c0c4fa.flac",
+"sec": 1.0260625
+},
+{
+"key": "nepali/9ef53/0",
+"lang": "nepali",
+"speaker": "9ef53",
+"spk_idx": 13,
+"pos": 0,
+"file": "182447e451.flac",
+"sec": 1.2711875
+},
+{
+"key": "nepali/9ef53/1",
+"lang": "nepali",
+"speaker": "9ef53",
+"spk_idx": 13,
+"pos": 1,
+"file": "34c55f9819.flac",
+"sec": 1.415125
+},
+{
+"key": "nepali/9ef53/2",
+"lang": "nepali",
+"speaker": "9ef53",
+"spk_idx": 13,
+"pos": 2,
+"file": "2e9aa3af7c.flac",
+"sec": 1.0576875
+},
+{
+"key": "nepali/9ef53/3",
+"lang": "nepali",
+"speaker": "9ef53",
+"spk_idx": 13,
+"pos": 3,
+"file": "169aa23a0d.flac",
+"sec": 1.418375
+},
+{
+"key": "nepali/9ef53/4",
+"lang": "nepali",
+"speaker": "9ef53",
+"spk_idx": 13,
+"pos": 4,
+"file": "29c428f165.flac",
+"sec": 1.691375
+},
+{
+"key": "nepali/9ef53/5",
+"lang": "nepali",
+"speaker": "9ef53",
+"spk_idx": 13,
+"pos": 5,
+"file": "3eb61d6fa8.flac",
+"sec": 1.3119375
+},
+{
+"key": "nepali/9ef53/6",
+"lang": "nepali",
+"speaker": "9ef53",
+"spk_idx": 13,
+"pos": 6,
+"file": "041d435de6.flac",
+"sec": 1.9900625
+},
+{
+"key": "nepali/9ef53/7",
+"lang": "nepali",
+"speaker": "9ef53",
+"spk_idx": 13,
+"pos": 7,
+"file": "01f886f4e8.flac",
+"sec": 1.71875
+},
+{
+"key": "nepali/e64b6/0",
+"lang": "nepali",
+"speaker": "e64b6",
+"spk_idx": 14,
+"pos": 0,
+"file": "0777cede2e.flac",
+"sec": 1.314
+},
+{
+"key": "nepali/e64b6/1",
+"lang": "nepali",
+"speaker": "e64b6",
+"spk_idx": 14,
+"pos": 1,
+"file": "3c9b12816e.flac",
+"sec": 1.037625
+},
+{
+"key": "nepali/e64b6/2",
+"lang": "nepali",
+"speaker": "e64b6",
+"spk_idx": 14,
+"pos": 2,
+"file": "0a4c2349be.flac",
+"sec": 1.4183125
+},
+{
+"key": "nepali/e64b6/3",
+"lang": "nepali",
+"speaker": "e64b6",
+"spk_idx": 14,
+"pos": 3,
+"file": "0ac3c382d0.flac",
+"sec": 1.6175
+},
+{
+"key": "nepali/e64b6/4",
+"lang": "nepali",
+"speaker": "e64b6",
+"spk_idx": 14,
+"pos": 4,
+"file": "36f7cf53f9.flac",
+"sec": 1.61225
+},
+{
+"key": "nepali/e64b6/5",
+"lang": "nepali",
+"speaker": "e64b6",
+"spk_idx": 14,
+"pos": 5,
+"file": "381502bb46.flac",
+"sec": 1.382625
+},
+{
+"key": "nepali/e64b6/6",
+"lang": "nepali",
+"speaker": "e64b6",
+"spk_idx": 14,
+"pos": 6,
+"file": "09e201813d.flac",
+"sec": 1.0714375
+},
+{
+"key": "nepali/e64b6/7",
+"lang": "nepali",
+"speaker": "e64b6",
+"spk_idx": 14,
+"pos": 7,
+"file": "22d3dc1b1f.flac",
+"sec": 1.66775
+},
+{
+"key": "nepali/6d3c6/0",
+"lang": "nepali",
+"speaker": "6d3c6",
+"spk_idx": 15,
+"pos": 0,
+"file": "22cafc69e0.flac",
+"sec": 1.7254375
+},
+{
+"key": "nepali/6d3c6/1",
+"lang": "nepali",
+"speaker": "6d3c6",
+"spk_idx": 15,
+"pos": 1,
+"file": "3bb2c9d021.flac",
+"sec": 1.2961875
+},
+{
+"key": "nepali/6d3c6/2",
+"lang": "nepali",
+"speaker": "6d3c6",
+"spk_idx": 15,
+"pos": 2,
+"file": "2060dced20.flac",
+"sec": 1.8411875
+},
+{
+"key": "nepali/6d3c6/3",
+"lang": "nepali",
+"speaker": "6d3c6",
+"spk_idx": 15,
+"pos": 3,
+"file": "3c69db50b0.flac",
+"sec": 1.345375
+},
+{
+"key": "nepali/6d3c6/4",
+"lang": "nepali",
+"speaker": "6d3c6",
+"spk_idx": 15,
+"pos": 4,
+"file": "2d5c866879.flac",
+"sec": 1.124125
+},
+{
+"key": "nepali/6d3c6/5",
+"lang": "nepali",
+"speaker": "6d3c6",
+"spk_idx": 15,
+"pos": 5,
+"file": "3783d3d981.flac",
+"sec": 1.6288125
+},
+{
+"key": "nepali/6d3c6/6",
+"lang": "nepali",
+"speaker": "6d3c6",
+"spk_idx": 15,
+"pos": 6,
+"file": "309c1677bc.flac",
+"sec": 1.0653125
+},
+{
+"key": "nepali/6d3c6/7",
+"lang": "nepali",
+"speaker": "6d3c6",
+"spk_idx": 15,
+"pos": 7,
+"file": "195981e4f8.flac",
+"sec": 1.307
+},
+{
+"key": "nepali/7070f/0",
+"lang": "nepali",
+"speaker": "7070f",
+"spk_idx": 16,
+"pos": 0,
+"file": "014437ec6c.flac",
+"sec": 1.918625
+},
+{
+"key": "nepali/7070f/1",
+"lang": "nepali",
+"speaker": "7070f",
+"spk_idx": 16,
+"pos": 1,
+"file": "122bf1559e.flac",
+"sec": 1.596875
+},
+{
+"key": "nepali/7070f/2",
+"lang": "nepali",
+"speaker": "7070f",
+"spk_idx": 16,
+"pos": 2,
+"file": "1aae4fc430.flac",
+"sec": 1.84325
+},
+{
+"key": "nepali/7070f/3",
+"lang": "nepali",
+"speaker": "7070f",
+"spk_idx": 16,
+"pos": 3,
+"file": "20b791eb2d.flac",
+"sec": 1.6386875
+},
+{
+"key": "nepali/7070f/4",
+"lang": "nepali",
+"speaker": "7070f",
+"spk_idx": 16,
+"pos": 4,
+"file": "2f26c7649b.flac",
+"sec": 1.066625
+},
+{
+"key": "nepali/7070f/5",
+"lang": "nepali",
+"speaker": "7070f",
+"spk_idx": 16,
+"pos": 5,
+"file": "111f40f043.flac",
+"sec": 1.7865625
+},
+{
+"key": "nepali/7070f/6",
+"lang": "nepali",
+"speaker": "7070f",
+"spk_idx": 16,
+"pos": 6,
+"file": "1744ac2f58.flac",
+"sec": 1.8093125
+},
+{
+"key": "nepali/7070f/7",
+"lang": "nepali",
+"speaker": "7070f",
+"spk_idx": 16,
+"pos": 7,
+"file": "3e1de75e9e.flac",
+"sec": 1.6679375
+},
+{
+"key": "nepali/5b437/0",
+"lang": "nepali",
+"speaker": "5b437",
+"spk_idx": 17,
+"pos": 0,
+"file": "1b9128bcbe.flac",
+"sec": 1.6559375
+},
+{
+"key": "nepali/5b437/1",
+"lang": "nepali",
+"speaker": "5b437",
+"spk_idx": 17,
+"pos": 1,
+"file": "2f80b6e13b.flac",
+"sec": 1.7019375
+},
+{
+"key": "nepali/5b437/2",
+"lang": "nepali",
+"speaker": "5b437",
+"spk_idx": 17,
+"pos": 2,
+"file": "2180ed6bfb.flac",
+"sec": 1.011875
+},
+{
+"key": "nepali/5b437/3",
+"lang": "nepali",
+"speaker": "5b437",
+"spk_idx": 17,
+"pos": 3,
+"file": "12059b0aef.flac",
+"sec": 1.998625
+},
+{
+"key": "nepali/5b437/4",
+"lang": "nepali",
+"speaker": "5b437",
+"spk_idx": 17,
+"pos": 4,
+"file": "1b61f80a63.flac",
+"sec": 1.5513125
+},
+{
+"key": "nepali/5b437/5",
+"lang": "nepali",
+"speaker": "5b437",
+"spk_idx": 17,
+"pos": 5,
+"file": "08928405a5.flac",
+"sec": 1.9583125
+},
+{
+"key": "nepali/5b437/6",
+"lang": "nepali",
+"speaker": "5b437",
+"spk_idx": 17,
+"pos": 6,
+"file": "3ed3436ed1.flac",
+"sec": 1.5548125
+},
+{
+"key": "nepali/5b437/7",
+"lang": "nepali",
+"speaker": "5b437",
+"spk_idx": 17,
+"pos": 7,
+"file": "3190e4d964.flac",
+"sec": 1.013
+},
+{
+"key": "nepali/882ce/0",
+"lang": "nepali",
+"speaker": "882ce",
+"spk_idx": 18,
+"pos": 0,
+"file": "2078f60a3b.flac",
+"sec": 1.768875
+},
+{
+"key": "nepali/882ce/1",
+"lang": "nepali",
+"speaker": "882ce",
+"spk_idx": 18,
+"pos": 1,
+"file": "11272a4b9b.flac",
+"sec": 1.7766875
+},
+{
+"key": "nepali/882ce/2",
+"lang": "nepali",
+"speaker": "882ce",
+"spk_idx": 18,
+"pos": 2,
+"file": "324125cfc8.flac",
+"sec": 1.4955
+},
+{
+"key": "nepali/882ce/3",
+"lang": "nepali",
+"speaker": "882ce",
+"spk_idx": 18,
+"pos": 3,
+"file": "2b9c6ba68f.flac",
+"sec": 1.246375
+},
+{
+"key": "nepali/882ce/4",
+"lang": "nepali",
+"speaker": "882ce",
+"spk_idx": 18,
+"pos": 4,
+"file": "1f7956f958.flac",
+"sec": 1.3258125
+},
+{
+"key": "nepali/882ce/5",
+"lang": "nepali",
+"speaker": "882ce",
+"spk_idx": 18,
+"pos": 5,
+"file": "26725a2916.flac",
+"sec": 1.1644375
+},
+{
+"key": "nepali/882ce/6",
+"lang": "nepali",
+"speaker": "882ce",
+"spk_idx": 18,
+"pos": 6,
+"file": "1207d1bcd9.flac",
+"sec": 1.0803125
+},
+{
+"key": "nepali/882ce/7",
+"lang": "nepali",
+"speaker": "882ce",
+"spk_idx": 18,
+"pos": 7,
+"file": "0820351e2f.flac",
+"sec": 1.59175
+},
+{
+"key": "nepali/39b91/0",
+"lang": "nepali",
+"speaker": "39b91",
+"spk_idx": 19,
+"pos": 0,
+"file": "3ec15b63d7.flac",
+"sec": 1.9166875
+},
+{
+"key": "nepali/39b91/1",
+"lang": "nepali",
+"speaker": "39b91",
+"spk_idx": 19,
+"pos": 1,
+"file": "3179c54296.flac",
+"sec": 1.6021875
+},
+{
+"key": "nepali/39b91/2",
+"lang": "nepali",
+"speaker": "39b91",
+"spk_idx": 19,
+"pos": 2,
+"file": "25d28663d6.flac",
+"sec": 1.631375
+},
+{
+"key": "nepali/39b91/3",
+"lang": "nepali",
+"speaker": "39b91",
+"spk_idx": 19,
+"pos": 3,
+"file": "234d8df95f.flac",
+"sec": 1.0434375
+},
+{
+"key": "nepali/39b91/4",
+"lang": "nepali",
+"speaker": "39b91",
+"spk_idx": 19,
+"pos": 4,
+"file": "11f1265ef9.flac",
+"sec": 1.777625
+},
+{
+"key": "nepali/39b91/5",
+"lang": "nepali",
+"speaker": "39b91",
+"spk_idx": 19,
+"pos": 5,
+"file": "0e22be4c8f.flac",
+"sec": 1.999
+},
+{
+"key": "nepali/39b91/6",
+"lang": "nepali",
+"speaker": "39b91",
+"spk_idx": 19,
+"pos": 6,
+"file": "1bd5634d8a.flac",
+"sec": 1.947125
+},
+{
+"key": "nepali/39b91/7",
+"lang": "nepali",
+"speaker": "39b91",
+"spk_idx": 19,
+"pos": 7,
+"file": "0d15cb1cb7.flac",
+"sec": 1.2595625
+},
+{
+"key": "nepali/58428/0",
+"lang": "nepali",
+"speaker": "58428",
+"spk_idx": 20,
+"pos": 0,
+"file": "268689d5fb.flac",
+"sec": 1.6999375
+},
+{
+"key": "nepali/58428/1",
+"lang": "nepali",
+"speaker": "58428",
+"spk_idx": 20,
+"pos": 1,
+"file": "3b19565036.flac",
+"sec": 1.1181875
+},
+{
+"key": "nepali/58428/2",
+"lang": "nepali",
+"speaker": "58428",
+"spk_idx": 20,
+"pos": 2,
+"file": "1e3da38032.flac",
+"sec": 1.29075
+},
+{
+"key": "nepali/58428/3",
+"lang": "nepali",
+"speaker": "58428",
+"spk_idx": 20,
+"pos": 3,
+"file": "215246eb12.flac",
+"sec": 1.45675
+},
+{
+"key": "nepali/58428/4",
+"lang": "nepali",
+"speaker": "58428",
+"spk_idx": 20,
+"pos": 4,
+"file": "008baab1ad.flac",
+"sec": 1.5551875
+},
+{
+"key": "nepali/58428/5",
+"lang": "nepali",
+"speaker": "58428",
+"spk_idx": 20,
+"pos": 5,
+"file": "06e3dca4d4.flac",
+"sec": 1.4216875
+},
+{
+"key": "nepali/58428/6",
+"lang": "nepali",
+"speaker": "58428",
+"spk_idx": 20,
+"pos": 6,
+"file": "2b326538df.flac",
+"sec": 1.28175
+},
+{
+"key": "nepali/58428/7",
+"lang": "nepali",
+"speaker": "58428",
+"spk_idx": 20,
+"pos": 7,
+"file": "3700681b4c.flac",
+"sec": 1.8349375
+},
+{
+"key": "nepali/59e9e/0",
+"lang": "nepali",
+"speaker": "59e9e",
+"spk_idx": 21,
+"pos": 0,
+"file": "33139a6745.flac",
+"sec": 1.6143125
+},
+{
+"key": "nepali/59e9e/1",
+"lang": "nepali",
+"speaker": "59e9e",
+"spk_idx": 21,
+"pos": 1,
+"file": "3c590cbe0a.flac",
+"sec": 1.223875
+},
+{
+"key": "nepali/59e9e/2",
+"lang": "nepali",
+"speaker": "59e9e",
+"spk_idx": 21,
+"pos": 2,
+"file": "26bdeb1ebc.flac",
+"sec": 1.738625
+},
+{
+"key": "nepali/59e9e/3",
+"lang": "nepali",
+"speaker": "59e9e",
+"spk_idx": 21,
+"pos": 3,
+"file": "04889c2c29.flac",
+"sec": 1.48025
+},
+{
+"key": "nepali/59e9e/4",
+"lang": "nepali",
+"speaker": "59e9e",
+"spk_idx": 21,
+"pos": 4,
+"file": "1c8b6926a8.flac",
+"sec": 1.4410625
+},
+{
+"key": "nepali/59e9e/5",
+"lang": "nepali",
+"speaker": "59e9e",
+"spk_idx": 21,
+"pos": 5,
+"file": "3c9c8162c9.flac",
+"sec": 1.0235625
+},
+{
+"key": "nepali/59e9e/6",
+"lang": "nepali",
+"speaker": "59e9e",
+"spk_idx": 21,
+"pos": 6,
+"file": "06d0055b45.flac",
+"sec": 1.1910625
+},
+{
+"key": "nepali/59e9e/7",
+"lang": "nepali",
+"speaker": "59e9e",
+"spk_idx": 21,
+"pos": 7,
+"file": "0fb040880e.flac",
+"sec": 1.7460625
+},
+{
+"key": "nepali/0cc60/0",
+"lang": "nepali",
+"speaker": "0cc60",
+"spk_idx": 22,
+"pos": 0,
+"file": "11c9e70738.flac",
+"sec": 1.3663125
+},
+{
+"key": "nepali/0cc60/1",
+"lang": "nepali",
+"speaker": "0cc60",
+"spk_idx": 22,
+"pos": 1,
+"file": "295ceb996b.flac",
+"sec": 1.6024375
+},
+{
+"key": "nepali/0cc60/2",
+"lang": "nepali",
+"speaker": "0cc60",
+"spk_idx": 22,
+"pos": 2,
+"file": "2c66bb77fb.flac",
+"sec": 1.67475
+},
+{
+"key": "nepali/0cc60/3",
+"lang": "nepali",
+"speaker": "0cc60",
+"spk_idx": 22,
+"pos": 3,
+"file": "37da1be7b6.flac",
+"sec": 1.5341875
+},
+{
+"key": "nepali/0cc60/4",
+"lang": "nepali",
+"speaker": "0cc60",
+"spk_idx": 22,
+"pos": 4,
+"file": "2071e16daf.flac",
+"sec": 1.2515625
+},
+{
+"key": "nepali/0cc60/5",
+"lang": "nepali",
+"speaker": "0cc60",
+"spk_idx": 22,
+"pos": 5,
+"file": "0e729ceb48.flac",
+"sec": 1.1594375
+},
+{
+"key": "nepali/0cc60/6",
+"lang": "nepali",
+"speaker": "0cc60",
+"spk_idx": 22,
+"pos": 6,
+"file": "28252d0c38.flac",
+"sec": 1.680125
+},
+{
+"key": "nepali/0cc60/7",
+"lang": "nepali",
+"speaker": "0cc60",
+"spk_idx": 22,
+"pos": 7,
+"file": "045a51b757.flac",
+"sec": 1.1869375
+},
+{
+"key": "nepali/8dfc8/0",
+"lang": "nepali",
+"speaker": "8dfc8",
+"spk_idx": 23,
+"pos": 0,
+"file": "37633d4c9c.flac",
+"sec": 1.9174375
+},
+{
+"key": "nepali/8dfc8/1",
+"lang": "nepali",
+"speaker": "8dfc8",
+"spk_idx": 23,
+"pos": 1,
+"file": "0624915b29.flac",
+"sec": 1.4138125
+},
+{
+"key": "nepali/8dfc8/2",
+"lang": "nepali",
+"speaker": "8dfc8",
+"spk_idx": 23,
+"pos": 2,
+"file": "296b17f588.flac",
+"sec": 1.3211875
+},
+{
+"key": "nepali/8dfc8/3",
+"lang": "nepali",
+"speaker": "8dfc8",
+"spk_idx": 23,
+"pos": 3,
+"file": "2d075e6538.flac",
+"sec": 1.7981875
+},
+{
+"key": "nepali/8dfc8/4",
+"lang": "nepali",
+"speaker": "8dfc8",
+"spk_idx": 23,
+"pos": 4,
+"file": "34c48c0b5c.flac",
+"sec": 1.144625
+},
+{
+"key": "nepali/8dfc8/5",
+"lang": "nepali",
+"speaker": "8dfc8",
+"spk_idx": 23,
+"pos": 5,
+"file": "283d0ca4bd.flac",
+"sec": 1.5290625
+},
+{
+"key": "nepali/8dfc8/6",
+"lang": "nepali",
+"speaker": "8dfc8",
+"spk_idx": 23,
+"pos": 6,
+"file": "16bd7c2e4b.flac",
+"sec": 1.332125
+},
+{
+"key": "nepali/8dfc8/7",
+"lang": "nepali",
+"speaker": "8dfc8",
+"spk_idx": 23,
+"pos": 7,
+"file": "25786af991.flac",
+"sec": 1.2685
+},
+{
+"key": "nepali/27e93/0",
+"lang": "nepali",
+"speaker": "27e93",
+"spk_idx": 24,
+"pos": 0,
+"file": "0317cbf30a.flac",
+"sec": 1.048125
+},
+{
+"key": "nepali/27e93/1",
+"lang": "nepali",
+"speaker": "27e93",
+"spk_idx": 24,
+"pos": 1,
+"file": "1348e21a83.flac",
+"sec": 1.963
+},
+{
+"key": "nepali/27e93/2",
+"lang": "nepali",
+"speaker": "27e93",
+"spk_idx": 24,
+"pos": 2,
+"file": "2913ba47c4.flac",
+"sec": 1.0965
+},
+{
+"key": "nepali/27e93/3",
+"lang": "nepali",
+"speaker": "27e93",
+"spk_idx": 24,
+"pos": 3,
+"file": "2db0edf3e0.flac",
+"sec": 1.8859375
+},
+{
+"key": "nepali/27e93/4",
+"lang": "nepali",
+"speaker": "27e93",
+"spk_idx": 24,
+"pos": 4,
+"file": "33233172ab.flac",
+"sec": 1.3759375
+},
+{
+"key": "nepali/27e93/5",
+"lang": "nepali",
+"speaker": "27e93",
+"spk_idx": 24,
+"pos": 5,
+"file": "3886486ee0.flac",
+"sec": 1.91525
+},
+{
+"key": "nepali/27e93/6",
+"lang": "nepali",
+"speaker": "27e93",
+"spk_idx": 24,
+"pos": 6,
+"file": "0aec59efb4.flac",
+"sec": 1.1313125
+},
+{
+"key": "nepali/27e93/7",
+"lang": "nepali",
+"speaker": "27e93",
+"spk_idx": 24,
+"pos": 7,
+"file": "3bb579cc64.flac",
+"sec": 1.2044375
+},
+{
+"key": "nepali/f0b26/0",
+"lang": "nepali",
+"speaker": "f0b26",
+"spk_idx": 25,
+"pos": 0,
+"file": "3374b88b26.flac",
+"sec": 1.762875
+},
+{
+"key": "nepali/f0b26/1",
+"lang": "nepali",
+"speaker": "f0b26",
+"spk_idx": 25,
+"pos": 1,
+"file": "3a91b93b40.flac",
+"sec": 1.0195
+},
+{
+"key": "nepali/f0b26/2",
+"lang": "nepali",
+"speaker": "f0b26",
+"spk_idx": 25,
+"pos": 2,
+"file": "0b7d5e7cd8.flac",
+"sec": 1.3681875
+},
+{
+"key": "nepali/f0b26/3",
+"lang": "nepali",
+"speaker": "f0b26",
+"spk_idx": 25,
+"pos": 3,
+"file": "1baf829cb6.flac",
+"sec": 1.272
+},
+{
+"key": "nepali/f0b26/4",
+"lang": "nepali",
+"speaker": "f0b26",
+"spk_idx": 25,
+"pos": 4,
+"file": "2eb711849c.flac",
+"sec": 1.7989375
+},
+{
+"key": "nepali/f0b26/5",
+"lang": "nepali",
+"speaker": "f0b26",
+"spk_idx": 25,
+"pos": 5,
+"file": "39f5e9a7a8.flac",
+"sec": 1.172125
+},
+{
+"key": "nepali/f0b26/6",
+"lang": "nepali",
+"speaker": "f0b26",
+"spk_idx": 25,
+"pos": 6,
+"file": "11047da9b4.flac",
+"sec": 1.6719375
+},
+{
+"key": "nepali/f0b26/7",
+"lang": "nepali",
+"speaker": "f0b26",
+"spk_idx": 25,
+"pos": 7,
+"file": "3570db94ba.flac",
+"sec": 1.426125
+},
+{
+"key": "nepali/f0c93/0",
+"lang": "nepali",
+"speaker": "f0c93",
+"spk_idx": 26,
+"pos": 0,
+"file": "097665937f.flac",
+"sec": 1.6384375
+},
+{
+"key": "nepali/f0c93/1",
+"lang": "nepali",
+"speaker": "f0c93",
+"spk_idx": 26,
+"pos": 1,
+"file": "1759f3d849.flac",
+"sec": 1.3036875
+},
+{
+"key": "nepali/f0c93/2",
+"lang": "nepali",
+"speaker": "f0c93",
+"spk_idx": 26,
+"pos": 2,
+"file": "26b40ad81d.flac",
+"sec": 1.8125625
+},
+{
+"key": "nepali/f0c93/3",
+"lang": "nepali",
+"speaker": "f0c93",
+"spk_idx": 26,
+"pos": 3,
+"file": "0961365498.flac",
+"sec": 1.7793125
+},
+{
+"key": "nepali/f0c93/4",
+"lang": "nepali",
+"speaker": "f0c93",
+"spk_idx": 26,
+"pos": 4,
+"file": "33b73d37d5.flac",
+"sec": 1.97275
+},
+{
+"key": "nepali/f0c93/5",
+"lang": "nepali",
+"speaker": "f0c93",
+"spk_idx": 26,
+"pos": 5,
+"file": "2cb3e2ac21.flac",
+"sec": 1.69625
+},
+{
+"key": "nepali/f0c93/6",
+"lang": "nepali",
+"speaker": "f0c93",
+"spk_idx": 26,
+"pos": 6,
+"file": "30c8832600.flac",
+"sec": 1.7611875
+},
+{
+"key": "nepali/f0c93/7",
+"lang": "nepali",
+"speaker": "f0c93",
+"spk_idx": 26,
+"pos": 7,
+"file": "1478036c41.flac",
+"sec": 1.511625
+},
+{
+"key": "nepali/d03c8/0",
+"lang": "nepali",
+"speaker": "d03c8",
+"spk_idx": 27,
+"pos": 0,
+"file": "2b670487b5.flac",
+"sec": 1.013875
+},
+{
+"key": "nepali/d03c8/1",
+"lang": "nepali",
+"speaker": "d03c8",
+"spk_idx": 27,
+"pos": 1,
+"file": "3bb21541db.flac",
+"sec": 1.8265625
+},
+{
+"key": "nepali/d03c8/2",
+"lang": "nepali",
+"speaker": "d03c8",
+"spk_idx": 27,
+"pos": 2,
+"file": "3b197c97eb.flac",
+"sec": 1.0773125
+},
+{
+"key": "nepali/d03c8/3",
+"lang": "nepali",
+"speaker": "d03c8",
+"spk_idx": 27,
+"pos": 3,
+"file": "1d4cb0607d.flac",
+"sec": 1.8071875
+},
+{
+"key": "nepali/d03c8/4",
+"lang": "nepali",
+"speaker": "d03c8",
+"spk_idx": 27,
+"pos": 4,
+"file": "39208e434a.flac",
+"sec": 1.3151875
+},
+{
+"key": "nepali/d03c8/5",
+"lang": "nepali",
+"speaker": "d03c8",
+"spk_idx": 27,
+"pos": 5,
+"file": "3363786bb6.flac",
+"sec": 1.941625
+},
+{
+"key": "nepali/d03c8/6",
+"lang": "nepali",
+"speaker": "d03c8",
+"spk_idx": 27,
+"pos": 6,
+"file": "27cefb67b1.flac",
+"sec": 1.0445625
+},
+{
+"key": "nepali/d03c8/7",
+"lang": "nepali",
+"speaker": "d03c8",
+"spk_idx": 27,
+"pos": 7,
+"file": "0836abebab.flac",
+"sec": 1.854625
+},
+{
+"key": "nepali/45ef4/0",
+"lang": "nepali",
+"speaker": "45ef4",
+"spk_idx": 28,
+"pos": 0,
+"file": "36b2869f9c.flac",
+"sec": 1.925375
+},
+{
+"key": "nepali/45ef4/1",
+"lang": "nepali",
+"speaker": "45ef4",
+"spk_idx": 28,
+"pos": 1,
+"file": "29c6181754.flac",
+"sec": 1.9225
+},
+{
+"key": "nepali/45ef4/2",
+"lang": "nepali",
+"speaker": "45ef4",
+"spk_idx": 28,
+"pos": 2,
+"file": "341144f283.flac",
+"sec": 1.96475
+},
+{
+"key": "nepali/45ef4/3",
+"lang": "nepali",
+"speaker": "45ef4",
+"spk_idx": 28,
+"pos": 3,
+"file": "1ebd1a4c02.flac",
+"sec": 1.2266875
+},
+{
+"key": "nepali/45ef4/4",
+"lang": "nepali",
+"speaker": "45ef4",
+"spk_idx": 28,
+"pos": 4,
+"file": "271532d583.flac",
+"sec": 1.4783125
+},
+{
+"key": "nepali/45ef4/5",
+"lang": "nepali",
+"speaker": "45ef4",
+"spk_idx": 28,
+"pos": 5,
+"file": "083c7181ca.flac",
+"sec": 1.911125
+},
+{
+"key": "nepali/45ef4/6",
+"lang": "nepali",
+"speaker": "45ef4",
+"spk_idx": 28,
+"pos": 6,
+"file": "3f54f47441.flac",
+"sec": 1.8234375
+},
+{
+"key": "nepali/45ef4/7",
+"lang": "nepali",
+"speaker": "45ef4",
+"spk_idx": 28,
+"pos": 7,
+"file": "2075af9902.flac",
+"sec": 1.7785
+},
+{
+"key": "nepali/9cd73/0",
+"lang": "nepali",
+"speaker": "9cd73",
+"spk_idx": 29,
+"pos": 0,
+"file": "27237dcafe.flac",
+"sec": 1.89925
+},
+{
+"key": "nepali/9cd73/1",
+"lang": "nepali",
+"speaker": "9cd73",
+"spk_idx": 29,
+"pos": 1,
+"file": "28896861b5.flac",
+"sec": 1.0458125
+},
+{
+"key": "nepali/9cd73/2",
+"lang": "nepali",
+"speaker": "9cd73",
+"spk_idx": 29,
+"pos": 2,
+"file": "003cb4cf59.flac",
+"sec": 1.8138125
+},
+{
+"key": "nepali/9cd73/3",
+"lang": "nepali",
+"speaker": "9cd73",
+"spk_idx": 29,
+"pos": 3,
+"file": "04478b5217.flac",
+"sec": 1.85725
+},
+{
+"key": "nepali/9cd73/4",
+"lang": "nepali",
+"speaker": "9cd73",
+"spk_idx": 29,
+"pos": 4,
+"file": "190414a4c1.flac",
+"sec": 1.877875
+},
+{
+"key": "nepali/9cd73/5",
+"lang": "nepali",
+"speaker": "9cd73",
+"spk_idx": 29,
+"pos": 5,
+"file": "0f489e1cce.flac",
+"sec": 1.4450625
+},
+{
+"key": "nepali/9cd73/6",
+"lang": "nepali",
+"speaker": "9cd73",
+"spk_idx": 29,
+"pos": 6,
+"file": "073a4f6618.flac",
+"sec": 1.0141875
+},
+{
+"key": "nepali/9cd73/7",
+"lang": "nepali",
+"speaker": "9cd73",
+"spk_idx": 29,
+"pos": 7,
+"file": "2380e1248e.flac",
+"sec": 1.5828125
+},
+{
+"key": "nepali/f7bfe/0",
+"lang": "nepali",
+"speaker": "f7bfe",
+"spk_idx": 30,
+"pos": 0,
+"file": "269d1a7ffc.flac",
+"sec": 1.685875
+},
+{
+"key": "nepali/f7bfe/1",
+"lang": "nepali",
+"speaker": "f7bfe",
+"spk_idx": 30,
+"pos": 1,
+"file": "188dd12dde.flac",
+"sec": 1.462
+},
+{
+"key": "nepali/f7bfe/2",
+"lang": "nepali",
+"speaker": "f7bfe",
+"spk_idx": 30,
+"pos": 2,
+"file": "0b1bd6f7bf.flac",
+"sec": 1.7995625
+},
+{
+"key": "nepali/f7bfe/3",
+"lang": "nepali",
+"speaker": "f7bfe",
+"spk_idx": 30,
+"pos": 3,
+"file": "2850d1d4dd.flac",
+"sec": 1.5515625
+},
+{
+"key": "nepali/f7bfe/4",
+"lang": "nepali",
+"speaker": "f7bfe",
+"spk_idx": 30,
+"pos": 4,
+"file": "200c95d15f.flac",
+"sec": 1.1711875
+},
+{
+"key": "nepali/f7bfe/5",
+"lang": "nepali",
+"speaker": "f7bfe",
+"spk_idx": 30,
+"pos": 5,
+"file": "37a0738a86.flac",
+"sec": 1.6375
+},
+{
+"key": "nepali/f7bfe/6",
+"lang": "nepali",
+"speaker": "f7bfe",
+"spk_idx": 30,
+"pos": 6,
+"file": "18269a8dad.flac",
+"sec": 1.999125
+},
+{
+"key": "nepali/f7bfe/7",
+"lang": "nepali",
+"speaker": "f7bfe",
+"spk_idx": 30,
+"pos": 7,
+"file": "1303ddd874.flac",
+"sec": 1.5070625
+},
+{
+"key": "nepali/d8cef/0",
+"lang": "nepali",
+"speaker": "d8cef",
+"spk_idx": 31,
+"pos": 0,
+"file": "22d330b7d4.flac",
+"sec": 1.419125
+},
+{
+"key": "nepali/d8cef/1",
+"lang": "nepali",
+"speaker": "d8cef",
+"spk_idx": 31,
+"pos": 1,
+"file": "2b52b2986b.flac",
+"sec": 1.417875
+},
+{
+"key": "nepali/d8cef/2",
+"lang": "nepali",
+"speaker": "d8cef",
+"spk_idx": 31,
+"pos": 2,
+"file": "1f99a67668.flac",
+"sec": 1.795
+},
+{
+"key": "nepali/d8cef/3",
+"lang": "nepali",
+"speaker": "d8cef",
+"spk_idx": 31,
+"pos": 3,
+"file": "206f2cd8e8.flac",
+"sec": 1.9299375
+},
+{
+"key": "nepali/d8cef/4",
+"lang": "nepali",
+"speaker": "d8cef",
+"spk_idx": 31,
+"pos": 4,
+"file": "22f128da7a.flac",
+"sec": 1.187125
+},
+{
+"key": "nepali/d8cef/5",
+"lang": "nepali",
+"speaker": "d8cef",
+"spk_idx": 31,
+"pos": 5,
+"file": "07d1b884d6.flac",
+"sec": 1.6453125
+},
+{
+"key": "nepali/d8cef/6",
+"lang": "nepali",
+"speaker": "d8cef",
+"spk_idx": 31,
+"pos": 6,
+"file": "169ddb4b61.flac",
+"sec": 1.60275
+},
+{
+"key": "nepali/d8cef/7",
+"lang": "nepali",
+"speaker": "d8cef",
+"spk_idx": 31,
+"pos": 7,
+"file": "25373e8bf3.flac",
+"sec": 1.33975
+},
+{
+"key": "nepali/92003/0",
+"lang": "nepali",
+"speaker": "92003",
+"spk_idx": 32,
+"pos": 0,
+"file": "2d1e0bf2e2.flac",
+"sec": 1.6628125
+},
+{
+"key": "nepali/92003/1",
+"lang": "nepali",
+"speaker": "92003",
+"spk_idx": 32,
+"pos": 1,
+"file": "1c721c04ba.flac",
+"sec": 1.531125
+},
+{
+"key": "nepali/92003/2",
+"lang": "nepali",
+"speaker": "92003",
+"spk_idx": 32,
+"pos": 2,
+"file": "1b7289ea8b.flac",
+"sec": 1.7899375
+},
+{
+"key": "nepali/92003/3",
+"lang": "nepali",
+"speaker": "92003",
+"spk_idx": 32,
+"pos": 3,
+"file": "0639839a0e.flac",
+"sec": 1.3884375
+},
+{
+"key": "nepali/92003/4",
+"lang": "nepali",
+"speaker": "92003",
+"spk_idx": 32,
+"pos": 4,
+"file": "129e4b60c9.flac",
+"sec": 1.0504375
+},
+{
+"key": "nepali/92003/5",
+"lang": "nepali",
+"speaker": "92003",
+"spk_idx": 32,
+"pos": 5,
+"file": "087a74678e.flac",
+"sec": 1.28025
+},
+{
+"key": "nepali/92003/6",
+"lang": "nepali",
+"speaker": "92003",
+"spk_idx": 32,
+"pos": 6,
+"file": "1cf03647e0.flac",
+"sec": 1.675125
+},
+{
+"key": "nepali/92003/7",
+"lang": "nepali",
+"speaker": "92003",
+"spk_idx": 32,
+"pos": 7,
+"file": "1013cefc88.flac",
+"sec": 1.7263125
+},
+{
+"key": "nepali/5e6be/0",
+"lang": "nepali",
+"speaker": "5e6be",
+"spk_idx": 33,
+"pos": 0,
+"file": "278b6c015e.flac",
+"sec": 1.60575
+},
+{
+"key": "nepali/5e6be/1",
+"lang": "nepali",
+"speaker": "5e6be",
+"spk_idx": 33,
+"pos": 1,
+"file": "097de6da69.flac",
+"sec": 1.7751875
+},
+{
+"key": "nepali/5e6be/2",
+"lang": "nepali",
+"speaker": "5e6be",
+"spk_idx": 33,
+"pos": 2,
+"file": "0b29883080.flac",
+"sec": 1.8
+},
+{
+"key": "nepali/5e6be/3",
+"lang": "nepali",
+"speaker": "5e6be",
+"spk_idx": 33,
+"pos": 3,
+"file": "12df19db4e.flac",
+"sec": 1.7936875
+},
+{
+"key": "nepali/5e6be/4",
+"lang": "nepali",
+"speaker": "5e6be",
+"spk_idx": 33,
+"pos": 4,
+"file": "26c682e05a.flac",
+"sec": 1.897125
+},
+{
+"key": "nepali/5e6be/5",
+"lang": "nepali",
+"speaker": "5e6be",
+"spk_idx": 33,
+"pos": 5,
+"file": "0ff87e4d50.flac",
+"sec": 1.140625
+},
+{
+"key": "nepali/5e6be/6",
+"lang": "nepali",
+"speaker": "5e6be",
+"spk_idx": 33,
+"pos": 6,
+"file": "0ac3ee3ffc.flac",
+"sec": 1.506
+},
+{
+"key": "nepali/5e6be/7",
+"lang": "nepali",
+"speaker": "5e6be",
+"spk_idx": 33,
+"pos": 7,
+"file": "219b65f736.flac",
+"sec": 1.3040625
+},
+{
+"key": "nepali/14763/0",
+"lang": "nepali",
+"speaker": "14763",
+"spk_idx": 34,
+"pos": 0,
+"file": "1b01a5b90e.flac",
+"sec": 1.4924375
+},
+{
+"key": "nepali/14763/1",
+"lang": "nepali",
+"speaker": "14763",
+"spk_idx": 34,
+"pos": 1,
+"file": "2b3e58c931.flac",
+"sec": 1.6448125
+},
+{
+"key": "nepali/14763/2",
+"lang": "nepali",
+"speaker": "14763",
+"spk_idx": 34,
+"pos": 2,
+"file": "288bb3df3a.flac",
+"sec": 1.113375
+},
+{
+"key": "nepali/14763/3",
+"lang": "nepali",
+"speaker": "14763",
+"spk_idx": 34,
+"pos": 3,
+"file": "3b13e60a4e.flac",
+"sec": 1.69625
+},
+{
+"key": "nepali/14763/4",
+"lang": "nepali",
+"speaker": "14763",
+"spk_idx": 34,
+"pos": 4,
+"file": "0e38a99e0a.flac",
+"sec": 1.0076875
+},
+{
+"key": "nepali/14763/5",
+"lang": "nepali",
+"speaker": "14763",
+"spk_idx": 34,
+"pos": 5,
+"file": "22723b4462.flac",
+"sec": 1.6498125
+},
+{
+"key": "nepali/14763/6",
+"lang": "nepali",
+"speaker": "14763",
+"spk_idx": 34,
+"pos": 6,
+"file": "15a56e0f1d.flac",
+"sec": 1.7308125
+},
+{
+"key": "nepali/14763/7",
+"lang": "nepali",
+"speaker": "14763",
+"spk_idx": 34,
+"pos": 7,
+"file": "2a22e06df3.flac",
+"sec": 1.4471875
+},
+{
+"key": "nepali/581da/0",
+"lang": "nepali",
+"speaker": "581da",
+"spk_idx": 35,
+"pos": 0,
+"file": "2a74af306f.flac",
+"sec": 1.5751875
+},
+{
+"key": "nepali/581da/1",
+"lang": "nepali",
+"speaker": "581da",
+"spk_idx": 35,
+"pos": 1,
+"file": "09dd786617.flac",
+"sec": 1.466375
+},
+{
+"key": "nepali/581da/2",
+"lang": "nepali",
+"speaker": "581da",
+"spk_idx": 35,
+"pos": 2,
+"file": "229edc1465.flac",
+"sec": 1.657
+},
+{
+"key": "nepali/581da/3",
+"lang": "nepali",
+"speaker": "581da",
+"spk_idx": 35,
+"pos": 3,
+"file": "1cec1f3aff.flac",
+"sec": 1.44875
+},
+{
+"key": "nepali/581da/4",
+"lang": "nepali",
+"speaker": "581da",
+"spk_idx": 35,
+"pos": 4,
+"file": "1c390bea64.flac",
+"sec": 1.1605
+},
+{
+"key": "nepali/581da/5",
+"lang": "nepali",
+"speaker": "581da",
+"spk_idx": 35,
+"pos": 5,
+"file": "31af10fb8f.flac",
+"sec": 1.1705625
+},
+{
+"key": "nepali/581da/6",
+"lang": "nepali",
+"speaker": "581da",
+"spk_idx": 35,
+"pos": 6,
+"file": "00ec1daed1.flac",
+"sec": 1.3961875
+},
+{
+"key": "nepali/581da/7",
+"lang": "nepali",
+"speaker": "581da",
+"spk_idx": 35,
+"pos": 7,
+"file": "324b545480.flac",
+"sec": 1.8163125
+},
+{
+"key": "nepali/c06a7/0",
+"lang": "nepali",
+"speaker": "c06a7",
+"spk_idx": 36,
+"pos": 0,
+"file": "1bdb8afc4c.flac",
+"sec": 1.4628125
+},
+{
+"key": "nepali/c06a7/1",
+"lang": "nepali",
+"speaker": "c06a7",
+"spk_idx": 36,
+"pos": 1,
+"file": "3393b50655.flac",
+"sec": 1.79775
+},
+{
+"key": "nepali/c06a7/2",
+"lang": "nepali",
+"speaker": "c06a7",
+"spk_idx": 36,
+"pos": 2,
+"file": "1c7400ee35.flac",
+"sec": 1.1435
+},
+{
+"key": "nepali/c06a7/3",
+"lang": "nepali",
+"speaker": "c06a7",
+"spk_idx": 36,
+"pos": 3,
+"file": "0920c12bc9.flac",
+"sec": 1.02225
+},
+{
+"key": "nepali/c06a7/4",
+"lang": "nepali",
+"speaker": "c06a7",
+"spk_idx": 36,
+"pos": 4,
+"file": "3d491cecf3.flac",
+"sec": 1.4754375
+},
+{
+"key": "nepali/c06a7/5",
+"lang": "nepali",
+"speaker": "c06a7",
+"spk_idx": 36,
+"pos": 5,
+"file": "16f10b4817.flac",
+"sec": 1.565125
+},
+{
+"key": "nepali/c06a7/6",
+"lang": "nepali",
+"speaker": "c06a7",
+"spk_idx": 36,
+"pos": 6,
+"file": "1f2e1cf47a.flac",
+"sec": 1.805625
+},
+{
+"key": "nepali/c06a7/7",
+"lang": "nepali",
+"speaker": "c06a7",
+"spk_idx": 36,
+"pos": 7,
+"file": "3faa488e76.flac",
+"sec": 1.8964375
+},
+{
+"key": "nepali/44345/0",
+"lang": "nepali",
+"speaker": "44345",
+"spk_idx": 37,
+"pos": 0,
+"file": "079fee5c3b.flac",
+"sec": 1.4360625
+},
+{
+"key": "nepali/44345/1",
+"lang": "nepali",
+"speaker": "44345",
+"spk_idx": 37,
+"pos": 1,
+"file": "31c1818dd1.flac",
+"sec": 1.3569375
+},
+{
+"key": "nepali/44345/2",
+"lang": "nepali",
+"speaker": "44345",
+"spk_idx": 37,
+"pos": 2,
+"file": "2afdea88a2.flac",
+"sec": 1.1148125
+},
+{
+"key": "nepali/44345/3",
+"lang": "nepali",
+"speaker": "44345",
+"spk_idx": 37,
+"pos": 3,
+"file": "3bede33692.flac",
+"sec": 1.717875
+},
+{
+"key": "nepali/44345/4",
+"lang": "nepali",
+"speaker": "44345",
+"spk_idx": 37,
+"pos": 4,
+"file": "0d0cfc342f.flac",
+"sec": 1.500125
+},
+{
+"key": "nepali/44345/5",
+"lang": "nepali",
+"speaker": "44345",
+"spk_idx": 37,
+"pos": 5,
+"file": "0577112994.flac",
+"sec": 1.5905625
+},
+{
+"key": "nepali/44345/6",
+"lang": "nepali",
+"speaker": "44345",
+"spk_idx": 37,
+"pos": 6,
+"file": "02f8670451.flac",
+"sec": 1.8899375
+},
+{
+"key": "nepali/44345/7",
+"lang": "nepali",
+"speaker": "44345",
+"spk_idx": 37,
+"pos": 7,
+"file": "3ad462547d.flac",
+"sec": 1.4500625
+},
+{
+"key": "nepali/53027/0",
+"lang": "nepali",
+"speaker": "53027",
+"spk_idx": 38,
+"pos": 0,
+"file": "1b75c8fc39.flac",
+"sec": 1.33775
+},
+{
+"key": "nepali/53027/1",
+"lang": "nepali",
+"speaker": "53027",
+"spk_idx": 38,
+"pos": 1,
+"file": "17b6e7a13b.flac",
+"sec": 1.63275
+},
+{
+"key": "nepali/53027/2",
+"lang": "nepali",
+"speaker": "53027",
+"spk_idx": 38,
+"pos": 2,
+"file": "18c2d9926f.flac",
+"sec": 1.5301875
+},
+{
+"key": "nepali/53027/3",
+"lang": "nepali",
+"speaker": "53027",
+"spk_idx": 38,
+"pos": 3,
+"file": "04eb36cc32.flac",
+"sec": 1.7136875
+},
+{
+"key": "nepali/53027/4",
+"lang": "nepali",
+"speaker": "53027",
+"spk_idx": 38,
+"pos": 4,
+"file": "3e7d9340c3.flac",
+"sec": 1.20125
+},
+{
+"key": "nepali/53027/5",
+"lang": "nepali",
+"speaker": "53027",
+"spk_idx": 38,
+"pos": 5,
+"file": "08d2e86ff2.flac",
+"sec": 1.81975
+},
+{
+"key": "nepali/53027/6",
+"lang": "nepali",
+"speaker": "53027",
+"spk_idx": 38,
+"pos": 6,
+"file": "2077dbab72.flac",
+"sec": 1.0859375
+},
+{
+"key": "nepali/53027/7",
+"lang": "nepali",
+"speaker": "53027",
+"spk_idx": 38,
+"pos": 7,
+"file": "2d698ae7c7.flac",
+"sec": 1.9884375
+},
+{
+"key": "nepali/e8f71/0",
+"lang": "nepali",
+"speaker": "e8f71",
+"spk_idx": 39,
+"pos": 0,
+"file": "1d18f55463.flac",
+"sec": 1.813625
+},
+{
+"key": "nepali/e8f71/1",
+"lang": "nepali",
+"speaker": "e8f71",
+"spk_idx": 39,
+"pos": 1,
+"file": "06b561aebb.flac",
+"sec": 1.659875
+},
+{
+"key": "nepali/e8f71/2",
+"lang": "nepali",
+"speaker": "e8f71",
+"spk_idx": 39,
+"pos": 2,
+"file": "39025c5d0d.flac",
+"sec": 1.329875
+},
+{
+"key": "nepali/e8f71/3",
+"lang": "nepali",
+"speaker": "e8f71",
+"spk_idx": 39,
+"pos": 3,
+"file": "1fb94946e1.flac",
+"sec": 1.8676875
+},
+{
+"key": "nepali/e8f71/4",
+"lang": "nepali",
+"speaker": "e8f71",
+"spk_idx": 39,
+"pos": 4,
+"file": "0dca2518e4.flac",
+"sec": 1.9220625
+},
+{
+"key": "nepali/e8f71/5",
+"lang": "nepali",
+"speaker": "e8f71",
+"spk_idx": 39,
+"pos": 5,
+"file": "1e19060967.flac",
+"sec": 1.58375
+},
+{
+"key": "nepali/e8f71/6",
+"lang": "nepali",
+"speaker": "e8f71",
+"spk_idx": 39,
+"pos": 6,
+"file": "1efee8ed1d.flac",
+"sec": 1.9405625
+},
+{
+"key": "nepali/e8f71/7",
+"lang": "nepali",
+"speaker": "e8f71",
+"spk_idx": 39,
+"pos": 7,
+"file": "2ec510e443.flac",
+"sec": 1.30125
+},
+{
+"key": "english/5683/0",
+"lang": "english",
+"speaker": "5683",
+"spk_idx": 0,
+"pos": 0,
+"file": "5683-32866-0000.flac",
+"sec": 1.4495625
+},
+{
+"key": "english/5683/1",
+"lang": "english",
+"speaker": "5683",
+"spk_idx": 0,
+"pos": 1,
+"file": "5683-32865-0009.flac",
+"sec": 1.704375
+},
+{
+"key": "english/5683/2",
+"lang": "english",
+"speaker": "5683",
+"spk_idx": 0,
+"pos": 2,
+"file": "5683-32866-0014.flac",
+"sec": 1.922125
+},
+{
+"key": "english/5683/3",
+"lang": "english",
+"speaker": "5683",
+"spk_idx": 0,
+"pos": 3,
+"file": "5683-32866-0017.flac",
+"sec": 1.5694375
+},
+{
+"key": "english/5683/4",
+"lang": "english",
+"speaker": "5683",
+"spk_idx": 0,
+"pos": 4,
+"file": "5683-32879-0012.flac",
+"sec": 1.8733125
+},
+{
+"key": "english/5683/5",
+"lang": "english",
+"speaker": "5683",
+"spk_idx": 0,
+"pos": 5,
+"file": "5683-32865-0008.flac",
+"sec": 1.6465
+},
+{
+"key": "english/5683/6",
+"lang": "english",
+"speaker": "5683",
+"spk_idx": 0,
+"pos": 6,
+"file": "5683-32865-0012.flac",
+"sec": 1.03275
+},
+{
+"key": "english/5683/7",
+"lang": "english",
+"speaker": "5683",
+"spk_idx": 0,
+"pos": 7,
+"file": "5683-32866-0012.flac",
+"sec": 1.555125
+},
+{
+"key": "english/2094/0",
+"lang": "english",
+"speaker": "2094",
+"spk_idx": 1,
+"pos": 0,
+"file": "2094-142345-0023.flac",
+"sec": 1.8513125
+},
+{
+"key": "english/2094/1",
+"lang": "english",
+"speaker": "2094",
+"spk_idx": 1,
+"pos": 1,
+"file": "2094-142345-0019.flac",
+"sec": 1.78375
+},
+{
+"key": "english/2094/2",
+"lang": "english",
+"speaker": "2094",
+"spk_idx": 1,
+"pos": 2,
+"file": "2094-142345-0058.flac",
+"sec": 1.975375
+},
+{
+"key": "english/2094/3",
+"lang": "english",
+"speaker": "2094",
+"spk_idx": 1,
+"pos": 3,
+"file": "2094-142345-0057.flac",
+"sec": 1.0311875
+},
+{
+"key": "english/2094/4",
+"lang": "english",
+"speaker": "2094",
+"spk_idx": 1,
+"pos": 4,
+"file": "2094-142345-0031.flac",
+"sec": 1.81825
+},
+{
+"key": "english/2094/5",
+"lang": "english",
+"speaker": "2094",
+"spk_idx": 1,
+"pos": 5,
+"file": "2094-142345-0006.flac",
+"sec": 1.8968125
+},
+{
+"key": "english/2094/6",
+"lang": "english",
+"speaker": "2094",
+"spk_idx": 1,
+"pos": 6,
+"file": "2094-142345-0007.flac",
+"sec": 1.5064375
+},
+{
+"key": "english/2094/7",
+"lang": "english",
+"speaker": "2094",
+"spk_idx": 1,
+"pos": 7,
+"file": "2094-142345-0027.flac",
+"sec": 1.7758125
+},
+{
+"key": "english/1363/0",
+"lang": "english",
+"speaker": "1363",
+"spk_idx": 2,
+"pos": 0,
+"file": "1363-139304-0010.flac",
+"sec": 1.832
+},
+{
+"key": "english/1363/1",
+"lang": "english",
+"speaker": "1363",
+"spk_idx": 2,
+"pos": 1,
+"file": "1363-139304-0027.flac",
+"sec": 1.878375
+},
+{
+"key": "english/1363/2",
+"lang": "english",
+"speaker": "1363",
+"spk_idx": 2,
+"pos": 2,
+"file": "1363-139304-0022.flac",
+"sec": 1.950625
+},
+{
+"key": "english/1363/3",
+"lang": "english",
+"speaker": "1363",
+"spk_idx": 2,
+"pos": 3,
+"file": "1363-139304-0035.flac",
+"sec": 1.1713125
+},
+{
+"key": "english/1363/4",
+"lang": "english",
+"speaker": "1363",
+"spk_idx": 2,
+"pos": 4,
+"file": "1363-139304-0008.flac",
+"sec": 1.758875
+},
+{
+"key": "english/1363/5",
+"lang": "english",
+"speaker": "1363",
+"spk_idx": 2,
+"pos": 5,
+"file": "1363-139304-0005.flac",
+"sec": 1.4839375
+},
+{
+"key": "english/1363/6",
+"lang": "english",
+"speaker": "1363",
+"spk_idx": 2,
+"pos": 6,
+"file": "1363-139304-0039.flac",
+"sec": 1.0440625
+},
+{
+"key": "english/1363/7",
+"lang": "english",
+"speaker": "1363",
+"spk_idx": 2,
+"pos": 7,
+"file": "1363-139304-0021.flac",
+"sec": 1.438625
+},
+{
+"key": "english/8842/0",
+"lang": "english",
+"speaker": "8842",
+"spk_idx": 3,
+"pos": 0,
+"file": "8842-302196-0001.flac",
+"sec": 1.1545625
+},
+{
+"key": "english/8842/1",
+"lang": "english",
+"speaker": "8842",
+"spk_idx": 3,
+"pos": 1,
+"file": "8842-302201-0005.flac",
+"sec": 1.597625
+},
+{
+"key": "english/8842/2",
+"lang": "english",
+"speaker": "8842",
+"spk_idx": 3,
+"pos": 2,
+"file": "8842-304647-0002.flac",
+"sec": 1.5893125
+},
+{
+"key": "english/8842/3",
+"lang": "english",
+"speaker": "8842",
+"spk_idx": 3,
+"pos": 3,
+"file": "8842-302203-0008.flac",
+"sec": 1.836875
+},
+{
+"key": "english/8842/4",
+"lang": "english",
+"speaker": "8842",
+"spk_idx": 3,
+"pos": 4,
+"file": "8842-302201-0000.flac",
+"sec": 1.1175
+},
+{
+"key": "english/8842/5",
+"lang": "english",
+"speaker": "8842",
+"spk_idx": 3,
+"pos": 5,
+"file": "8842-302201-0009.flac",
+"sec": 1.081125
+},
+{
+"key": "english/8842/6",
+"lang": "english",
+"speaker": "8842",
+"spk_idx": 3,
+"pos": 6,
+"file": "8842-304647-0001.flac",
+"sec": 1.2715625
+},
+{
+"key": "english/8842/7",
+"lang": "english",
+"speaker": "8842",
+"spk_idx": 3,
+"pos": 7,
+"file": "8842-302201-0008.flac",
+"sec": 1.9321875
+},
+{
+"key": "english/8014/0",
+"lang": "english",
+"speaker": "8014",
+"spk_idx": 4,
+"pos": 0,
+"file": "8014-112602-0037.flac",
+"sec": 1.479625
+},
+{
+"key": "english/8014/1",
+"lang": "english",
+"speaker": "8014",
+"spk_idx": 4,
+"pos": 1,
+"file": "8014-280382-0010.flac",
+"sec": 1.0605
+},
+{
+"key": "english/8014/2",
+"lang": "english",
+"speaker": "8014",
+"spk_idx": 4,
+"pos": 2,
+"file": "8014-112602-0013.flac",
+"sec": 1.88925
+},
+{
+"key": "english/8014/3",
+"lang": "english",
+"speaker": "8014",
+"spk_idx": 4,
+"pos": 3,
+"file": "8014-112602-0003.flac",
+"sec": 1.3424375
+},
+{
+"key": "english/8014/4",
+"lang": "english",
+"speaker": "8014",
+"spk_idx": 4,
+"pos": 4,
+"file": "8014-280382-0005.flac",
+"sec": 1.73675
+},
+{
+"key": "english/8014/5",
+"lang": "english",
+"speaker": "8014",
+"spk_idx": 4,
+"pos": 5,
+"file": "8014-112602-0020.flac",
+"sec": 1.332625
+},
+{
+"key": "english/8014/6",
+"lang": "english",
+"speaker": "8014",
+"spk_idx": 4,
+"pos": 6,
+"file": "8014-112602-0017.flac",
+"sec": 1.5038125
+},
+{
+"key": "english/8014/7",
+"lang": "english",
+"speaker": "8014",
+"spk_idx": 4,
+"pos": 7,
+"file": "8014-112602-0025.flac",
+"sec": 1.9363125
+},
+{
+"key": "english/103/0",
+"lang": "english",
+"speaker": "103",
+"spk_idx": 5,
+"pos": 0,
+"file": "103-1241-0012.flac",
+"sec": 1.6410625
+},
+{
+"key": "english/103/1",
+"lang": "english",
+"speaker": "103",
+"spk_idx": 5,
+"pos": 1,
+"file": "103-1240-0032.flac",
+"sec": 1.3670625
+},
+{
+"key": "english/103/2",
+"lang": "english",
+"speaker": "103",
+"spk_idx": 5,
+"pos": 2,
+"file": "103-1241-0038.flac",
+"sec": 1.163875
+},
+{
+"key": "english/103/3",
+"lang": "english",
+"speaker": "103",
+"spk_idx": 5,
+"pos": 3,
+"file": "103-1240-0040.flac",
+"sec": 1.806125
+},
+{
+"key": "english/103/4",
+"lang": "english",
+"speaker": "103",
+"spk_idx": 5,
+"pos": 4,
+"file": "103-1241-0030.flac",
+"sec": 1.9193125
+},
+{
+"key": "english/103/5",
+"lang": "english",
+"speaker": "103",
+"spk_idx": 5,
+"pos": 5,
+"file": "103-1241-0028.flac",
+"sec": 1.9301875
+},
+{
+"key": "english/103/6",
+"lang": "english",
+"speaker": "103",
+"spk_idx": 5,
+"pos": 6,
+"file": "103-1240-0048.flac",
+"sec": 1.848125
+},
+{
+"key": "english/103/7",
+"lang": "english",
+"speaker": "103",
+"spk_idx": 5,
+"pos": 7,
+"file": "103-1241-0001.flac",
+"sec": 1.9309375
+},
+{
+"key": "english/5393/0",
+"lang": "english",
+"speaker": "5393",
+"spk_idx": 6,
+"pos": 0,
+"file": "5393-19219-0026.flac",
+"sec": 1.452875
+},
+{
+"key": "english/5393/1",
+"lang": "english",
+"speaker": "5393",
+"spk_idx": 6,
+"pos": 1,
+"file": "5393-19218-0023.flac",
+"sec": 1.337
+},
+{
+"key": "english/5393/2",
+"lang": "english",
+"speaker": "5393",
+"spk_idx": 6,
+"pos": 2,
+"file": "5393-19219-0036.flac",
+"sec": 1.727375
+},
+{
+"key": "english/5393/3",
+"lang": "english",
+"speaker": "5393",
+"spk_idx": 6,
+"pos": 3,
+"file": "5393-19219-0053.flac",
+"sec": 1.760875
+},
+{
+"key": "english/5393/4",
+"lang": "english",
+"speaker": "5393",
+"spk_idx": 6,
+"pos": 4,
+"file": "5393-19219-0052.flac",
+"sec": 1.322375
+},
+{
+"key": "english/5393/5",
+"lang": "english",
+"speaker": "5393",
+"spk_idx": 6,
+"pos": 5,
+"file": "5393-19218-0020.flac",
+"sec": 1.7845625
+},
+{
+"key": "english/5393/6",
+"lang": "english",
+"speaker": "5393",
+"spk_idx": 6,
+"pos": 6,
+"file": "5393-19218-0041.flac",
+"sec": 1.7303125
+},
+{
+"key": "english/5393/7",
+"lang": "english",
+"speaker": "5393",
+"spk_idx": 6,
+"pos": 7,
+"file": "5393-19218-0056.flac",
+"sec": 1.6704375
+},
+{
+"key": "english/6476/0",
+"lang": "english",
+"speaker": "6476",
+"spk_idx": 7,
+"pos": 0,
+"file": "6476-57446-0036.flac",
+"sec": 1.8179375
+},
+{
+"key": "english/6476/1",
+"lang": "english",
+"speaker": "6476",
+"spk_idx": 7,
+"pos": 1,
+"file": "6476-57446-0048.flac",
+"sec": 1.8751875
+},
+{
+"key": "english/6476/2",
+"lang": "english",
+"speaker": "6476",
+"spk_idx": 7,
+"pos": 2,
+"file": "6476-57446-0029.flac",
+"sec": 1.1294375
+},
+{
+"key": "english/6476/3",
+"lang": "english",
+"speaker": "6476",
+"spk_idx": 7,
+"pos": 3,
+"file": "6476-57446-0049.flac",
+"sec": 1.896
+},
+{
+"key": "english/6476/4",
+"lang": "english",
+"speaker": "6476",
+"spk_idx": 7,
+"pos": 4,
+"file": "6476-57446-0038.flac",
+"sec": 1.7684375
+},
+{
+"key": "english/6476/5",
+"lang": "english",
+"speaker": "6476",
+"spk_idx": 7,
+"pos": 5,
+"file": "6476-57446-0050.flac",
+"sec": 1.6881875
+},
+{
+"key": "english/6476/6",
+"lang": "english",
+"speaker": "6476",
+"spk_idx": 7,
+"pos": 6,
+"file": "6476-57446-0030.flac",
+"sec": 1.2385
+},
+{
+"key": "english/6476/7",
+"lang": "english",
+"speaker": "6476",
+"spk_idx": 7,
+"pos": 7,
+"file": "6476-96661-0003.flac",
+"sec": 1.221125
+},
+{
+"key": "english/2817/0",
+"lang": "english",
+"speaker": "2817",
+"spk_idx": 8,
+"pos": 0,
+"file": "2817-142380-0041.flac",
+"sec": 1.358125
+},
+{
+"key": "english/2817/1",
+"lang": "english",
+"speaker": "2817",
+"spk_idx": 8,
+"pos": 1,
+"file": "2817-142380-0008.flac",
+"sec": 1.8345
+},
+{
+"key": "english/2817/2",
+"lang": "english",
+"speaker": "2817",
+"spk_idx": 8,
+"pos": 2,
+"file": "2817-142371-0033.flac",
+"sec": 1.1234375
+},
+{
+"key": "english/2817/3",
+"lang": "english",
+"speaker": "2817",
+"spk_idx": 8,
+"pos": 3,
+"file": "2817-142371-0053.flac",
+"sec": 1.6663125
+},
+{
+"key": "english/2817/4",
+"lang": "english",
+"speaker": "2817",
+"spk_idx": 8,
+"pos": 4,
+"file": "2817-142371-0038.flac",
+"sec": 1.302375
+},
+{
+"key": "english/2817/5",
+"lang": "english",
+"speaker": "2817",
+"spk_idx": 8,
+"pos": 5,
+"file": "2817-142380-0038.flac",
+"sec": 1.5884375
+},
+{
+"key": "english/2817/6",
+"lang": "english",
+"speaker": "2817",
+"spk_idx": 8,
+"pos": 6,
+"file": "2817-142380-0028.flac",
+"sec": 1.5448125
+},
+{
+"key": "english/2817/7",
+"lang": "english",
+"speaker": "2817",
+"spk_idx": 8,
+"pos": 7,
+"file": "2817-142371-0031.flac",
+"sec": 1.6451875
+},
+{
+"key": "english/1988/0",
+"lang": "english",
+"speaker": "1988",
+"spk_idx": 9,
+"pos": 0,
+"file": "1988-147956-0013.flac",
+"sec": 1.028125
+},
+{
+"key": "english/1988/1",
+"lang": "english",
+"speaker": "1988",
+"spk_idx": 9,
+"pos": 1,
+"file": "1988-147956-0019.flac",
+"sec": 1.2203125
+},
+{
+"key": "english/1988/2",
+"lang": "english",
+"speaker": "1988",
+"spk_idx": 9,
+"pos": 2,
+"file": "1988-147956-0022.flac",
+"sec": 1.661375
+},
+{
+"key": "english/1988/3",
+"lang": "english",
+"speaker": "1988",
+"spk_idx": 9,
+"pos": 3,
+"file": "1988-147956-0029.flac",
+"sec": 1.2943125
+},
+{
+"key": "english/1988/4",
+"lang": "english",
+"speaker": "1988",
+"spk_idx": 9,
+"pos": 4,
+"file": "1988-148538-0004.flac",
+"sec": 1.7263125
+},
+{
+"key": "english/1988/5",
+"lang": "english",
+"speaker": "1988",
+"spk_idx": 9,
+"pos": 5,
+"file": "1988-148538-0005.flac",
+"sec": 1.4545
+},
+{
+"key": "english/1988/6",
+"lang": "english",
+"speaker": "1988",
+"spk_idx": 9,
+"pos": 6,
+"file": "1988-24833-0003.flac",
+"sec": 1.191625
+},
+{
+"key": "english/1988/7",
+"lang": "english",
+"speaker": "1988",
+"spk_idx": 9,
+"pos": 7,
+"file": "1988-147956-0001.flac",
+"sec": 1.7854375
+},
+{
+"key": "english/3259/0",
+"lang": "english",
+"speaker": "3259",
+"spk_idx": 10,
+"pos": 0,
+"file": "3259-158083-0057.flac",
+"sec": 1.54575
+},
+{
+"key": "english/3259/1",
+"lang": "english",
+"speaker": "3259",
+"spk_idx": 10,
+"pos": 1,
+"file": "3259-158083-0000.flac",
+"sec": 1.501125
+},
+{
+"key": "english/3259/2",
+"lang": "english",
+"speaker": "3259",
+"spk_idx": 10,
+"pos": 2,
+"file": "3259-158083-0085.flac",
+"sec": 1.372
+},
+{
+"key": "english/3259/3",
+"lang": "english",
+"speaker": "3259",
+"spk_idx": 10,
+"pos": 3,
+"file": "3259-158083-0071.flac",
+"sec": 1.6049375
+},
+{
+"key": "english/3259/4",
+"lang": "english",
+"speaker": "3259",
+"spk_idx": 10,
+"pos": 4,
+"file": "3259-158083-0054.flac",
+"sec": 1.7105625
+},
+{
+"key": "english/3259/5",
+"lang": "english",
+"speaker": "3259",
+"spk_idx": 10,
+"pos": 5,
+"file": "3259-158083-0062.flac",
+"sec": 1.043375
+},
+{
+"key": "english/3259/6",
+"lang": "english",
+"speaker": "3259",
+"spk_idx": 10,
+"pos": 6,
+"file": "3259-158083-0120.flac",
+"sec": 1.9401875
+},
+{
+"key": "english/3259/7",
+"lang": "english",
+"speaker": "3259",
+"spk_idx": 10,
+"pos": 7,
+"file": "3259-158083-0017.flac",
+"sec": 1.4055
+},
+{
+"key": "english/3982/0",
+"lang": "english",
+"speaker": "3982",
+"spk_idx": 11,
+"pos": 0,
+"file": "3982-182255-0023.flac",
+"sec": 1.8766875
+},
+{
+"key": "english/3982/1",
+"lang": "english",
+"speaker": "3982",
+"spk_idx": 11,
+"pos": 1,
+"file": "3982-182255-0001.flac",
+"sec": 1.15425
+},
+{
+"key": "english/3982/2",
+"lang": "english",
+"speaker": "3982",
+"spk_idx": 11,
+"pos": 2,
+"file": "3982-182255-0043.flac",
+"sec": 1.0774375
+},
+{
+"key": "english/3982/3",
+"lang": "english",
+"speaker": "3982",
+"spk_idx": 11,
+"pos": 3,
+"file": "3982-178459-0001.flac",
+"sec": 1.1906875
+},
+{
+"key": "english/3982/4",
+"lang": "english",
+"speaker": "3982",
+"spk_idx": 11,
+"pos": 4,
+"file": "3982-178459-0005.flac",
+"sec": 1.502125
+},
+{
+"key": "english/3982/5",
+"lang": "english",
+"speaker": "3982",
+"spk_idx": 11,
+"pos": 5,
+"file": "3982-182255-0041.flac",
+"sec": 1.3008125
+},
+{
+"key": "english/3982/6",
+"lang": "english",
+"speaker": "3982",
+"spk_idx": 11,
+"pos": 6,
+"file": "3982-182255-0032.flac",
+"sec": 1.0208125
+},
+{
+"key": "english/3982/7",
+"lang": "english",
+"speaker": "3982",
+"spk_idx": 11,
+"pos": 7,
+"file": "3982-182255-0037.flac",
+"sec": 1.1965
+},
+{
+"key": "english/8463/0",
+"lang": "english",
+"speaker": "8463",
+"spk_idx": 12,
+"pos": 0,
+"file": "8463-294828-0020.flac",
+"sec": 1.9818125
+},
+{
+"key": "english/8463/1",
+"lang": "english",
+"speaker": "8463",
+"spk_idx": 12,
+"pos": 1,
+"file": "8463-287645-0005.flac",
+"sec": 1.65175
+},
+{
+"key": "english/8463/2",
+"lang": "english",
+"speaker": "8463",
+"spk_idx": 12,
+"pos": 2,
+"file": "8463-294828-0006.flac",
+"sec": 1.233
+},
+{
+"key": "english/8463/3",
+"lang": "english",
+"speaker": "8463",
+"spk_idx": 12,
+"pos": 3,
+"file": "8463-294828-0003.flac",
+"sec": 1.7245
+},
+{
+"key": "english/8463/4",
+"lang": "english",
+"speaker": "8463",
+"spk_idx": 12,
+"pos": 4,
+"file": "8463-294828-0004.flac",
+"sec": 1.8394375
+},
+{
+"key": "english/8463/5",
+"lang": "english",
+"speaker": "8463",
+"spk_idx": 12,
+"pos": 5,
+"file": "8463-294828-0033.flac",
+"sec": 1.1934375
+},
+{
+"key": "english/8463/6",
+"lang": "english",
+"speaker": "8463",
+"spk_idx": 12,
+"pos": 6,
+"file": "8463-294828-0038.flac",
+"sec": 1.6153125
+},
+{
+"key": "english/8463/7",
+"lang": "english",
+"speaker": "8463",
+"spk_idx": 12,
+"pos": 7,
+"file": "8463-287645-0000.flac",
+"sec": 1.0260625
+},
+{
+"key": "english/1919/0",
+"lang": "english",
+"speaker": "1919",
+"spk_idx": 13,
+"pos": 0,
+"file": "1919-142785-0013.flac",
+"sec": 1.2711875
+},
+{
+"key": "english/1919/1",
+"lang": "english",
+"speaker": "1919",
+"spk_idx": 13,
+"pos": 1,
+"file": "1919-142785-0037.flac",
+"sec": 1.415125
+},
+{
+"key": "english/1919/2",
+"lang": "english",
+"speaker": "1919",
+"spk_idx": 13,
+"pos": 2,
+"file": "1919-142785-0052.flac",
+"sec": 1.0576875
+},
+{
+"key": "english/1919/3",
+"lang": "english",
+"speaker": "1919",
+"spk_idx": 13,
+"pos": 3,
+"file": "1919-142785-0054.flac",
+"sec": 1.418375
+},
+{
+"key": "english/1919/4",
+"lang": "english",
+"speaker": "1919",
+"spk_idx": 13,
+"pos": 4,
+"file": "1919-142785-0029.flac",
+"sec": 1.691375
+},
+{
+"key": "english/1919/5",
+"lang": "english",
+"speaker": "1919",
+"spk_idx": 13,
+"pos": 5,
+"file": "1919-142785-0016.flac",
+"sec": 1.3119375
+},
+{
+"key": "english/1919/6",
+"lang": "english",
+"speaker": "1919",
+"spk_idx": 13,
+"pos": 6,
+"file": "1919-142785-0057.flac",
+"sec": 1.9900625
+},
+{
+"key": "english/1919/7",
+"lang": "english",
+"speaker": "1919",
+"spk_idx": 13,
+"pos": 7,
+"file": "1919-142785-0027.flac",
+"sec": 1.71875
+},
+{
+"key": "english/6345/0",
+"lang": "english",
+"speaker": "6345",
+"spk_idx": 14,
+"pos": 0,
+"file": "6345-93302-0016.flac",
+"sec": 1.314
+},
+{
+"key": "english/6345/1",
+"lang": "english",
+"speaker": "6345",
+"spk_idx": 14,
+"pos": 1,
+"file": "6345-64257-0000.flac",
+"sec": 1.037625
+},
+{
+"key": "english/6345/2",
+"lang": "english",
+"speaker": "6345",
+"spk_idx": 14,
+"pos": 2,
+"file": "6345-93302-0018.flac",
+"sec": 1.4183125
+},
+{
+"key": "english/6345/3",
+"lang": "english",
+"speaker": "6345",
+"spk_idx": 14,
+"pos": 3,
+"file": "6345-93306-0017.flac",
+"sec": 1.6175
+},
+{
+"key": "english/6345/4",
+"lang": "english",
+"speaker": "6345",
+"spk_idx": 14,
+"pos": 4,
+"file": "6345-93302-0015.flac",
+"sec": 1.61225
+},
+{
+"key": "english/6345/5",
+"lang": "english",
+"speaker": "6345",
+"spk_idx": 14,
+"pos": 5,
+"file": "6345-93302-0025.flac",
+"sec": 1.382625
+},
+{
+"key": "english/6345/6",
+"lang": "english",
+"speaker": "6345",
+"spk_idx": 14,
+"pos": 6,
+"file": "6345-64257-0001.flac",
+"sec": 1.0714375
+},
+{
+"key": "english/6345/7",
+"lang": "english",
+"speaker": "6345",
+"spk_idx": 14,
+"pos": 7,
+"file": "6345-93306-0012.flac",
+"sec": 1.66775
+},
+{
+"key": "english/587/0",
+"lang": "english",
+"speaker": "587",
+"spk_idx": 15,
+"pos": 0,
+"file": "587-54108-0054.flac",
+"sec": 1.7254375
+},
+{
+"key": "english/587/1",
+"lang": "english",
+"speaker": "587",
+"spk_idx": 15,
+"pos": 1,
+"file": "587-54108-0032.flac",
+"sec": 1.2961875
+},
+{
+"key": "english/587/2",
+"lang": "english",
+"speaker": "587",
+"spk_idx": 15,
+"pos": 2,
+"file": "587-54108-0020.flac",
+"sec": 1.8411875
+},
+{
+"key": "english/587/3",
+"lang": "english",
+"speaker": "587",
+"spk_idx": 15,
+"pos": 3,
+"file": "587-41611-0026.flac",
+"sec": 1.345375
+},
+{
+"key": "english/587/4",
+"lang": "english",
+"speaker": "587",
+"spk_idx": 15,
+"pos": 4,
+"file": "587-41611-0003.flac",
+"sec": 1.124125
+},
+{
+"key": "english/587/5",
+"lang": "english",
+"speaker": "587",
+"spk_idx": 15,
+"pos": 5,
+"file": "587-54108-0024.flac",
+"sec": 1.6288125
+},
+{
+"key": "english/587/6",
+"lang": "english",
+"speaker": "587",
+"spk_idx": 15,
+"pos": 6,
+"file": "587-54108-0039.flac",
+"sec": 1.0653125
+},
+{
+"key": "english/587/7",
+"lang": "english",
+"speaker": "587",
+"spk_idx": 15,
+"pos": 7,
+"file": "587-41619-0016.flac",
+"sec": 1.307
+},
+{
+"key": "english/2961/0",
+"lang": "english",
+"speaker": "2961",
+"spk_idx": 16,
+"pos": 0,
+"file": "2961-961-0006.flac",
+"sec": 1.918625
+},
+{
+"key": "english/2961/1",
+"lang": "english",
+"speaker": "2961",
+"spk_idx": 16,
+"pos": 1,
+"file": "2961-960-0012.flac",
+"sec": 1.596875
+},
+{
+"key": "english/2961/2",
+"lang": "english",
+"speaker": "2961",
+"spk_idx": 16,
+"pos": 2,
+"file": "2961-960-0022.flac",
+"sec": 1.84325
+},
+{
+"key": "english/2961/3",
+"lang": "english",
+"speaker": "2961",
+"spk_idx": 16,
+"pos": 3,
+"file": "2961-960-0017.flac",
+"sec": 1.6386875
+},
+{
+"key": "english/2961/4",
+"lang": "english",
+"speaker": "2961",
+"spk_idx": 16,
+"pos": 4,
+"file": "2961-960-0002.flac",
+"sec": 1.066625
+},
+{
+"key": "english/2961/5",
+"lang": "english",
+"speaker": "2961",
+"spk_idx": 16,
+"pos": 5,
+"file": "2961-960-0001.flac",
+"sec": 1.7865625
+},
+{
+"key": "english/2961/6",
+"lang": "english",
+"speaker": "2961",
+"spk_idx": 16,
+"pos": 6,
+"file": "2961-960-0015.flac",
+"sec": 1.8093125
+},
+{
+"key": "english/2961/7",
+"lang": "english",
+"speaker": "2961",
+"spk_idx": 16,
+"pos": 7,
+"file": "2961-960-0014.flac",
+"sec": 1.6679375
+},
+{
+"key": "english/1580/0",
+"lang": "english",
+"speaker": "1580",
+"spk_idx": 17,
+"pos": 0,
+"file": "1580-141083-0030.flac",
+"sec": 1.6559375
+},
+{
+"key": "english/1580/1",
+"lang": "english",
+"speaker": "1580",
+"spk_idx": 17,
+"pos": 1,
+"file": "1580-141084-0036.flac",
+"sec": 1.7019375
+},
+{
+"key": "english/1580/2",
+"lang": "english",
+"speaker": "1580",
+"spk_idx": 17,
+"pos": 2,
+"file": "1580-141083-0032.flac",
+"sec": 1.011875
+},
+{
+"key": "english/1580/3",
+"lang": "english",
+"speaker": "1580",
+"spk_idx": 17,
+"pos": 3,
+"file": "1580-141084-0047.flac",
+"sec": 1.998625
+},
+{
+"key": "english/1580/4",
+"lang": "english",
+"speaker": "1580",
+"spk_idx": 17,
+"pos": 4,
+"file": "1580-141084-0041.flac",
+"sec": 1.5513125
+},
+{
+"key": "english/1580/5",
+"lang": "english",
+"speaker": "1580",
+"spk_idx": 17,
+"pos": 5,
+"file": "1580-141084-0004.flac",
+"sec": 1.9583125
+},
+{
+"key": "english/1580/6",
+"lang": "english",
+"speaker": "1580",
+"spk_idx": 17,
+"pos": 6,
+"file": "1580-141084-0039.flac",
+"sec": 1.5548125
+},
+{
+"key": "english/1580/7",
+"lang": "english",
+"speaker": "1580",
+"spk_idx": 17,
+"pos": 7,
+"file": "1580-141084-0032.flac",
+"sec": 1.013
+},
+{
+"key": "english/2277/0",
+"lang": "english",
+"speaker": "2277",
+"spk_idx": 18,
+"pos": 0,
+"file": "2277-149896-0023.flac",
+"sec": 1.768875
+},
+{
+"key": "english/2277/1",
+"lang": "english",
+"speaker": "2277",
+"spk_idx": 18,
+"pos": 1,
+"file": "2277-149896-0028.flac",
+"sec": 1.7766875
+},
+{
+"key": "english/2277/2",
+"lang": "english",
+"speaker": "2277",
+"spk_idx": 18,
+"pos": 2,
+"file": "2277-149896-0032.flac",
+"sec": 1.4955
+},
+{
+"key": "english/2277/3",
+"lang": "english",
+"speaker": "2277",
+"spk_idx": 18,
+"pos": 3,
+"file": "2277-149896-0012.flac",
+"sec": 1.246375
+},
+{
+"key": "english/2277/4",
+"lang": "english",
+"speaker": "2277",
+"spk_idx": 18,
+"pos": 4,
+"file": "2277-149896-0014.flac",
+"sec": 1.3258125
+},
+{
+"key": "english/2277/5",
+"lang": "english",
+"speaker": "2277",
+"spk_idx": 18,
+"pos": 5,
+"file": "2277-149897-0024.flac",
+"sec": 1.1644375
+},
+{
+"key": "english/2277/6",
+"lang": "english",
+"speaker": "2277",
+"spk_idx": 18,
+"pos": 6,
+"file": "2277-149896-0017.flac",
+"sec": 1.0803125
+},
+{
+"key": "english/2277/7",
+"lang": "english",
+"speaker": "2277",
+"spk_idx": 18,
+"pos": 7,
+"file": "2277-149896-0027.flac",
+"sec": 1.59175
+},
+{
+"key": "english/6319/0",
+"lang": "english",
+"speaker": "6319",
+"spk_idx": 19,
+"pos": 0,
+"file": "6319-57405-0007.flac",
+"sec": 1.9166875
+},
+{
+"key": "english/6319/1",
+"lang": "english",
+"speaker": "6319",
+"spk_idx": 19,
+"pos": 1,
+"file": "6319-57405-0011.flac",
+"sec": 1.6021875
+},
+{
+"key": "english/6319/2",
+"lang": "english",
+"speaker": "6319",
+"spk_idx": 19,
+"pos": 2,
+"file": "6319-275224-0010.flac",
+"sec": 1.631375
+},
+{
+"key": "english/6319/3",
+"lang": "english",
+"speaker": "6319",
+"spk_idx": 19,
+"pos": 3,
+"file": "6319-275224-0020.flac",
+"sec": 1.0434375
+},
+{
+"key": "english/6319/4",
+"lang": "english",
+"speaker": "6319",
+"spk_idx": 19,
+"pos": 4,
+"file": "6319-64726-0016.flac",
+"sec": 1.777625
+},
+{
+"key": "english/6319/5",
+"lang": "english",
+"speaker": "6319",
+"spk_idx": 19,
+"pos": 5,
+"file": "6319-275224-0014.flac",
+"sec": 1.999
+},
+{
+"key": "english/6319/6",
+"lang": "english",
+"speaker": "6319",
+"spk_idx": 19,
+"pos": 6,
+"file": "6319-275224-0003.flac",
+"sec": 1.947125
+},
+{
+"key": "english/6319/7",
+"lang": "english",
+"speaker": "6319",
+"spk_idx": 19,
+"pos": 7,
+"file": "6319-57405-0002.flac",
+"sec": 1.2595625
+},
+{
+"key": "english/5694/0",
+"lang": "english",
+"speaker": "5694",
+"spk_idx": 20,
+"pos": 0,
+"file": "5694-64038-0025.flac",
+"sec": 1.6999375
+},
+{
+"key": "english/5694/1",
+"lang": "english",
+"speaker": "5694",
+"spk_idx": 20,
+"pos": 1,
+"file": "5694-64029-0014.flac",
+"sec": 1.1181875
+},
+{
+"key": "english/5694/2",
+"lang": "english",
+"speaker": "5694",
+"spk_idx": 20,
+"pos": 2,
+"file": "5694-64038-0000.flac",
+"sec": 1.29075
+},
+{
+"key": "english/5694/3",
+"lang": "english",
+"speaker": "5694",
+"spk_idx": 20,
+"pos": 3,
+"file": "5694-64025-0007.flac",
+"sec": 1.45675
+},
+{
+"key": "english/5694/4",
+"lang": "english",
+"speaker": "5694",
+"spk_idx": 20,
+"pos": 4,
+"file": "5694-64029-0028.flac",
+"sec": 1.5551875
+},
+{
+"key": "english/5694/5",
+"lang": "english",
+"speaker": "5694",
+"spk_idx": 20,
+"pos": 5,
+"file": "5694-64038-0019.flac",
+"sec": 1.4216875
+},
+{
+"key": "english/5694/6",
+"lang": "english",
+"speaker": "5694",
+"spk_idx": 20,
+"pos": 6,
+"file": "5694-64038-0022.flac",
+"sec": 1.28175
+},
+{
+"key": "english/5694/7",
+"lang": "english",
+"speaker": "5694",
+"spk_idx": 20,
+"pos": 7,
+"file": "5694-64029-0016.flac",
+"sec": 1.8349375
+},
+{
+"key": "english/174/0",
+"lang": "english",
+"speaker": "174",
+"spk_idx": 21,
+"pos": 0,
+"file": "174-168635-0004.flac",
+"sec": 1.6143125
+},
+{
+"key": "english/174/1",
+"lang": "english",
+"speaker": "174",
+"spk_idx": 21,
+"pos": 1,
+"file": "174-84280-0009.flac",
+"sec": 1.223875
+},
+{
+"key": "english/174/2",
+"lang": "english",
+"speaker": "174",
+"spk_idx": 21,
+"pos": 2,
+"file": "174-50561-0001.flac",
+"sec": 1.738625
+},
+{
+"key": "english/174/3",
+"lang": "english",
+"speaker": "174",
+"spk_idx": 21,
+"pos": 3,
+"file": "174-168635-0014.flac",
+"sec": 1.48025
+},
+{
+"key": "english/174/4",
+"lang": "english",
+"speaker": "174",
+"spk_idx": 21,
+"pos": 4,
+"file": "174-168635-0008.flac",
+"sec": 1.4410625
+},
+{
+"key": "english/174/5",
+"lang": "english",
+"speaker": "174",
+"spk_idx": 21,
+"pos": 5,
+"file": "174-50561-0005.flac",
+"sec": 1.0235625
+},
+{
+"key": "english/174/6",
+"lang": "english",
+"speaker": "174",
+"spk_idx": 21,
+"pos": 6,
+"file": "174-168635-0019.flac",
+"sec": 1.1910625
+},
+{
+"key": "english/174/7",
+"lang": "english",
+"speaker": "174",
+"spk_idx": 21,
+"pos": 7,
+"file": "174-168635-0010.flac",
+"sec": 1.7460625
+},
+{
+"key": "english/260/0",
+"lang": "english",
+"speaker": "260",
+"spk_idx": 22,
+"pos": 0,
+"file": "260-123286-0002.flac",
+"sec": 1.3663125
+},
+{
+"key": "english/260/1",
+"lang": "english",
+"speaker": "260",
+"spk_idx": 22,
+"pos": 1,
+"file": "260-123440-0003.flac",
+"sec": 1.6024375
+},
+{
+"key": "english/260/2",
+"lang": "english",
+"speaker": "260",
+"spk_idx": 22,
+"pos": 2,
+"file": "260-123288-0010.flac",
+"sec": 1.67475
+},
+{
+"key": "english/260/3",
+"lang": "english",
+"speaker": "260",
+"spk_idx": 22,
+"pos": 3,
+"file": "260-123286-0028.flac",
+"sec": 1.5341875
+},
+{
+"key": "english/260/4",
+"lang": "english",
+"speaker": "260",
+"spk_idx": 22,
+"pos": 4,
+"file": "260-123288-0005.flac",
+"sec": 1.2515625
+},
+{
+"key": "english/260/5",
+"lang": "english",
+"speaker": "260",
+"spk_idx": 22,
+"pos": 5,
+"file": "260-123288-0004.flac",
+"sec": 1.1594375
+},
+{
+"key": "english/260/6",
+"lang": "english",
+"speaker": "260",
+"spk_idx": 22,
+"pos": 6,
+"file": "260-123288-0021.flac",
+"sec": 1.680125
+},
+{
+"key": "english/260/7",
+"lang": "english",
+"speaker": "260",
+"spk_idx": 22,
+"pos": 7,
+"file": "260-123286-0011.flac",
+"sec": 1.1869375
+},
+{
+"key": "english/2428/0",
+"lang": "english",
+"speaker": "2428",
+"spk_idx": 23,
+"pos": 0,
+"file": "2428-83705-0040.flac",
+"sec": 1.9174375
+},
+{
+"key": "english/2428/1",
+"lang": "english",
+"speaker": "2428",
+"spk_idx": 23,
+"pos": 1,
+"file": "2428-83699-0021.flac",
+"sec": 1.4138125
+},
+{
+"key": "english/2428/2",
+"lang": "english",
+"speaker": "2428",
+"spk_idx": 23,
+"pos": 2,
+"file": "2428-83705-0038.flac",
+"sec": 1.3211875
+},
+{
+"key": "english/2428/3",
+"lang": "english",
+"speaker": "2428",
+"spk_idx": 23,
+"pos": 3,
+"file": "2428-83699-0007.flac",
+"sec": 1.7981875
+},
+{
+"key": "english/2428/4",
+"lang": "english",
+"speaker": "2428",
+"spk_idx": 23,
+"pos": 4,
+"file": "2428-83705-0022.flac",
+"sec": 1.144625
+},
+{
+"key": "english/2428/5",
+"lang": "english",
+"speaker": "2428",
+"spk_idx": 23,
+"pos": 5,
+"file": "2428-83705-0010.flac",
+"sec": 1.5290625
+},
+{
+"key": "english/2428/6",
+"lang": "english",
+"speaker": "2428",
+"spk_idx": 23,
+"pos": 6,
+"file": "2428-83699-0014.flac",
+"sec": 1.332125
+},
+{
+"key": "english/2428/7",
+"lang": "english",
+"speaker": "2428",
+"spk_idx": 23,
+"pos": 7,
+"file": "2428-83705-0014.flac",
+"sec": 1.2685
+},
+{
+"key": "english/6241/0",
+"lang": "english",
+"speaker": "6241",
+"spk_idx": 24,
+"pos": 0,
+"file": "6241-61943-0021.flac",
+"sec": 1.048125
+},
+{
+"key": "english/6241/1",
+"lang": "english",
+"speaker": "6241",
+"spk_idx": 24,
+"pos": 1,
+"file": "6241-66616-0003.flac",
+"sec": 1.963
+},
+{
+"key": "english/6241/2",
+"lang": "english",
+"speaker": "6241",
+"spk_idx": 24,
+"pos": 2,
+"file": "6241-61946-0002.flac",
+"sec": 1.0965
+},
+{
+"key": "english/6241/3",
+"lang": "english",
+"speaker": "6241",
+"spk_idx": 24,
+"pos": 3,
+"file": "6241-61943-0018.flac",
+"sec": 1.8859375
+},
+{
+"key": "english/6241/4",
+"lang": "english",
+"speaker": "6241",
+"spk_idx": 24,
+"pos": 4,
+"file": "6241-61946-0001.flac",
+"sec": 1.3759375
+},
+{
+"key": "english/6241/5",
+"lang": "english",
+"speaker": "6241",
+"spk_idx": 24,
+"pos": 5,
+"file": "6241-61943-0010.flac",
+"sec": 1.91525
+},
+{
+"key": "english/6241/6",
+"lang": "english",
+"speaker": "6241",
+"spk_idx": 24,
+"pos": 6,
+"file": "6241-61946-0013.flac",
+"sec": 1.1313125
+},
+{
+"key": "english/6241/7",
+"lang": "english",
+"speaker": "6241",
+"spk_idx": 24,
+"pos": 7,
+"file": "6241-61946-0009.flac",
+"sec": 1.2044375
+},
+{
+"key": "english/8297/0",
+"lang": "english",
+"speaker": "8297",
+"spk_idx": 25,
+"pos": 0,
+"file": "8297-275154-0001.flac",
+"sec": 1.762875
+},
+{
+"key": "english/8297/1",
+"lang": "english",
+"speaker": "8297",
+"spk_idx": 25,
+"pos": 1,
+"file": "8297-275154-0020.flac",
+"sec": 1.0195
+},
+{
+"key": "english/8297/2",
+"lang": "english",
+"speaker": "8297",
+"spk_idx": 25,
+"pos": 2,
+"file": "8297-275155-0006.flac",
+"sec": 1.3681875
+},
+{
+"key": "english/8297/3",
+"lang": "english",
+"speaker": "8297",
+"spk_idx": 25,
+"pos": 3,
+"file": "8297-275154-0004.flac",
+"sec": 1.272
+},
+{
+"key": "english/8297/4",
+"lang": "english",
+"speaker": "8297",
+"spk_idx": 25,
+"pos": 4,
+"file": "8297-275154-0019.flac",
+"sec": 1.7989375
+},
+{
+"key": "english/8297/5",
+"lang": "english",
+"speaker": "8297",
+"spk_idx": 25,
+"pos": 5,
+"file": "8297-275156-0001.flac",
+"sec": 1.172125
+},
+{
+"key": "english/8297/6",
+"lang": "english",
+"speaker": "8297",
+"spk_idx": 25,
+"pos": 6,
+"file": "8297-275154-0026.flac",
+"sec": 1.6719375
+},
+{
+"key": "english/8297/7",
+"lang": "english",
+"speaker": "8297",
+"spk_idx": 25,
+"pos": 7,
+"file": "8297-275156-0005.flac",
+"sec": 1.426125
+},
+{
+"key": "english/5105/0",
+"lang": "english",
+"speaker": "5105",
+"spk_idx": 26,
+"pos": 0,
+"file": "5105-28233-0004.flac",
+"sec": 1.6384375
+},
+{
+"key": "english/5105/1",
+"lang": "english",
+"speaker": "5105",
+"spk_idx": 26,
+"pos": 1,
+"file": "5105-28241-0003.flac",
+"sec": 1.3036875
+},
+{
+"key": "english/5105/2",
+"lang": "english",
+"speaker": "5105",
+"spk_idx": 26,
+"pos": 2,
+"file": "5105-28240-0008.flac",
+"sec": 1.8125625
+},
+{
+"key": "english/5105/3",
+"lang": "english",
+"speaker": "5105",
+"spk_idx": 26,
+"pos": 3,
+"file": "5105-28241-0012.flac",
+"sec": 1.7793125
+},
+{
+"key": "english/5105/4",
+"lang": "english",
+"speaker": "5105",
+"spk_idx": 26,
+"pos": 4,
+"file": "5105-28240-0010.flac",
+"sec": 1.97275
+},
+{
+"key": "english/5105/5",
+"lang": "english",
+"speaker": "5105",
+"spk_idx": 26,
+"pos": 5,
+"file": "5105-28240-0009.flac",
+"sec": 1.69625
+},
+{
+"key": "english/5105/6",
+"lang": "english",
+"speaker": "5105",
+"spk_idx": 26,
+"pos": 6,
+"file": "5105-28233-0007.flac",
+"sec": 1.7611875
+},
+{
+"key": "english/5105/7",
+"lang": "english",
+"speaker": "5105",
+"spk_idx": 26,
+"pos": 7,
+"file": "5105-28241-0000.flac",
+"sec": 1.511625
+},
+{
+"key": "english/251/0",
+"lang": "english",
+"speaker": "251",
+"spk_idx": 27,
+"pos": 0,
+"file": "251-137823-0025.flac",
+"sec": 1.013875
+},
+{
+"key": "english/251/1",
+"lang": "english",
+"speaker": "251",
+"spk_idx": 27,
+"pos": 1,
+"file": "251-118436-0003.flac",
+"sec": 1.8265625
+},
+{
+"key": "english/251/2",
+"lang": "english",
+"speaker": "251",
+"spk_idx": 27,
+"pos": 2,
+"file": "251-137823-0008.flac",
+"sec": 1.0773125
+},
+{
+"key": "english/251/3",
+"lang": "english",
+"speaker": "251",
+"spk_idx": 27,
+"pos": 3,
+"file": "251-118436-0022.flac",
+"sec": 1.8071875
+},
+{
+"key": "english/251/4",
+"lang": "english",
+"speaker": "251",
+"spk_idx": 27,
+"pos": 4,
+"file": "251-136532-0004.flac",
+"sec": 1.3151875
+},
+{
+"key": "english/251/5",
+"lang": "english",
+"speaker": "251",
+"spk_idx": 27,
+"pos": 5,
+"file": "251-118436-0013.flac",
+"sec": 1.941625
+},
+{
+"key": "english/251/6",
+"lang": "english",
+"speaker": "251",
+"spk_idx": 27,
+"pos": 6,
+"file": "251-118436-0005.flac",
+"sec": 1.0445625
+},
+{
+"key": "english/251/7",
+"lang": "english",
+"speaker": "251",
+"spk_idx": 27,
+"pos": 7,
+"file": "251-118436-0019.flac",
+"sec": 1.854625
+},
+{
+"key": "english/3170/0",
+"lang": "english",
+"speaker": "3170",
+"spk_idx": 28,
+"pos": 0,
+"file": "3170-137482-0034.flac",
+"sec": 1.925375
+},
+{
+"key": "english/3170/1",
+"lang": "english",
+"speaker": "3170",
+"spk_idx": 28,
+"pos": 1,
+"file": "3170-137482-0036.flac",
+"sec": 1.9225
+},
+{
+"key": "english/3170/2",
+"lang": "english",
+"speaker": "3170",
+"spk_idx": 28,
+"pos": 2,
+"file": "3170-137482-0026.flac",
+"sec": 1.96475
+},
+{
+"key": "english/3170/3",
+"lang": "english",
+"speaker": "3170",
+"spk_idx": 28,
+"pos": 3,
+"file": "3170-137482-0008.flac",
+"sec": 1.2266875
+},
+{
+"key": "english/3170/4",
+"lang": "english",
+"speaker": "3170",
+"spk_idx": 28,
+"pos": 4,
+"file": "3170-137482-0018.flac",
+"sec": 1.4783125
+},
+{
+"key": "english/3170/5",
+"lang": "english",
+"speaker": "3170",
+"spk_idx": 28,
+"pos": 5,
+"file": "3170-137482-0025.flac",
+"sec": 1.911125
+},
+{
+"key": "english/3170/6",
+"lang": "english",
+"speaker": "3170",
+"spk_idx": 28,
+"pos": 6,
+"file": "3170-137482-0045.flac",
+"sec": 1.8234375
+},
+{
+"key": "english/3170/7",
+"lang": "english",
+"speaker": "3170",
+"spk_idx": 28,
+"pos": 7,
+"file": "3170-137482-0041.flac",
+"sec": 1.7785
+},
+{
+"key": "english/2086/0",
+"lang": "english",
+"speaker": "2086",
+"spk_idx": 29,
+"pos": 0,
+"file": "2086-149220-0021.flac",
+"sec": 1.89925
+},
+{
+"key": "english/2086/1",
+"lang": "english",
+"speaker": "2086",
+"spk_idx": 29,
+"pos": 1,
+"file": "2086-149220-0042.flac",
+"sec": 1.0458125
+},
+{
+"key": "english/2086/2",
+"lang": "english",
+"speaker": "2086",
+"spk_idx": 29,
+"pos": 2,
+"file": "2086-149220-0003.flac",
+"sec": 1.8138125
+},
+{
+"key": "english/2086/3",
+"lang": "english",
+"speaker": "2086",
+"spk_idx": 29,
+"pos": 3,
+"file": "2086-149220-0030.flac",
+"sec": 1.85725
+},
+{
+"key": "english/2086/4",
+"lang": "english",
+"speaker": "2086",
+"spk_idx": 29,
+"pos": 4,
+"file": "2086-149220-0046.flac",
+"sec": 1.877875
+},
+{
+"key": "english/2086/5",
+"lang": "english",
+"speaker": "2086",
+"spk_idx": 29,
+"pos": 5,
+"file": "2086-149220-0049.flac",
+"sec": 1.4450625
+},
+{
+"key": "english/2086/6",
+"lang": "english",
+"speaker": "2086",
+"spk_idx": 29,
+"pos": 6,
+"file": "2086-149220-0037.flac",
+"sec": 1.0141875
+},
+{
+"key": "english/2086/7",
+"lang": "english",
+"speaker": "2086",
+"spk_idx": 29,
+"pos": 7,
+"file": "2086-149220-0014.flac",
+"sec": 1.5828125
+},
+{
+"key": "english/7021/0",
+"lang": "english",
+"speaker": "7021",
+"spk_idx": 30,
+"pos": 0,
+"file": "7021-85628-0016.flac",
+"sec": 1.685875
+},
+{
+"key": "english/7021/1",
+"lang": "english",
+"speaker": "7021",
+"spk_idx": 30,
+"pos": 1,
+"file": "7021-79730-0007.flac",
+"sec": 1.462
+},
+{
+"key": "english/7021/2",
+"lang": "english",
+"speaker": "7021",
+"spk_idx": 30,
+"pos": 2,
+"file": "7021-79740-0000.flac",
+"sec": 1.7995625
+},
+{
+"key": "english/7021/3",
+"lang": "english",
+"speaker": "7021",
+"spk_idx": 30,
+"pos": 3,
+"file": "7021-79730-0008.flac",
+"sec": 1.5515625
+},
+{
+"key": "english/7021/4",
+"lang": "english",
+"speaker": "7021",
+"spk_idx": 30,
+"pos": 4,
+"file": "7021-85628-0000.flac",
+"sec": 1.1711875
+},
+{
+"key": "english/7021/5",
+"lang": "english",
+"speaker": "7021",
+"spk_idx": 30,
+"pos": 5,
+"file": "7021-85628-0022.flac",
+"sec": 1.6375
+},
+{
+"key": "english/7021/6",
+"lang": "english",
+"speaker": "7021",
+"spk_idx": 30,
+"pos": 6,
+"file": "7021-79740-0006.flac",
+"sec": 1.999125
+},
+{
+"key": "english/7021/7",
+"lang": "english",
+"speaker": "7021",
+"spk_idx": 30,
+"pos": 7,
+"file": "7021-85628-0024.flac",
+"sec": 1.5070625
+},
+{
+"key": "english/2078/0",
+"lang": "english",
+"speaker": "2078",
+"spk_idx": 31,
+"pos": 0,
+"file": "2078-142845-0049.flac",
+"sec": 1.419125
+},
+{
+"key": "english/2078/1",
+"lang": "english",
+"speaker": "2078",
+"spk_idx": 31,
+"pos": 1,
+"file": "2078-142845-0001.flac",
+"sec": 1.417875
+},
+{
+"key": "english/2078/2",
+"lang": "english",
+"speaker": "2078",
+"spk_idx": 31,
+"pos": 2,
+"file": "2078-142845-0046.flac",
+"sec": 1.795
+},
+{
+"key": "english/2078/3",
+"lang": "english",
+"speaker": "2078",
+"spk_idx": 31,
+"pos": 3,
+"file": "2078-142845-0016.flac",
+"sec": 1.9299375
+},
+{
+"key": "english/2078/4",
+"lang": "english",
+"speaker": "2078",
+"spk_idx": 31,
+"pos": 4,
+"file": "2078-142845-0043.flac",
+"sec": 1.187125
+},
+{
+"key": "english/2078/5",
+"lang": "english",
+"speaker": "2078",
+"spk_idx": 31,
+"pos": 5,
+"file": "2078-142845-0041.flac",
+"sec": 1.6453125
+},
+{
+"key": "english/2078/6",
+"lang": "english",
+"speaker": "2078",
+"spk_idx": 31,
+"pos": 6,
+"file": "2078-142845-0020.flac",
+"sec": 1.60275
+},
+{
+"key": "english/2078/7",
+"lang": "english",
+"speaker": "2078",
+"spk_idx": 31,
+"pos": 7,
+"file": "2078-142845-0002.flac",
+"sec": 1.33975
+},
+{
+"key": "english/4859/0",
+"lang": "english",
+"speaker": "4859",
+"spk_idx": 32,
+"pos": 0,
+"file": "4859-22176-0017.flac",
+"sec": 1.6628125
+},
+{
+"key": "english/4859/1",
+"lang": "english",
+"speaker": "4859",
+"spk_idx": 32,
+"pos": 1,
+"file": "4859-26870-0014.flac",
+"sec": 1.531125
+},
+{
+"key": "english/4859/2",
+"lang": "english",
+"speaker": "4859",
+"spk_idx": 32,
+"pos": 2,
+"file": "4859-29340-0005.flac",
+"sec": 1.7899375
+},
+{
+"key": "english/4859/3",
+"lang": "english",
+"speaker": "4859",
+"spk_idx": 32,
+"pos": 3,
+"file": "4859-26870-0012.flac",
+"sec": 1.3884375
+},
+{
+"key": "english/4859/4",
+"lang": "english",
+"speaker": "4859",
+"spk_idx": 32,
+"pos": 4,
+"file": "4859-29340-0010.flac",
+"sec": 1.0504375
+},
+{
+"key": "english/4859/5",
+"lang": "english",
+"speaker": "4859",
+"spk_idx": 32,
+"pos": 5,
+"file": "4859-29340-0003.flac",
+"sec": 1.28025
+},
+{
+"key": "english/4859/6",
+"lang": "english",
+"speaker": "4859",
+"spk_idx": 32,
+"pos": 6,
+"file": "4859-22176-0010.flac",
+"sec": 1.675125
+},
+{
+"key": "english/4859/7",
+"lang": "english",
+"speaker": "4859",
+"spk_idx": 32,
+"pos": 7,
+"file": "4859-29340-0028.flac",
+"sec": 1.7263125
+},
+{
+"key": "english/5639/0",
+"lang": "english",
+"speaker": "5639",
+"spk_idx": 33,
+"pos": 0,
+"file": "5639-40744-0039.flac",
+"sec": 1.60575
+},
+{
+"key": "english/5639/1",
+"lang": "english",
+"speaker": "5639",
+"spk_idx": 33,
+"pos": 1,
+"file": "5639-40744-0015.flac",
+"sec": 1.7751875
+},
+{
+"key": "english/5639/2",
+"lang": "english",
+"speaker": "5639",
+"spk_idx": 33,
+"pos": 2,
+"file": "5639-40744-0008.flac",
+"sec": 1.8
+},
+{
+"key": "english/5639/3",
+"lang": "english",
+"speaker": "5639",
+"spk_idx": 33,
+"pos": 3,
+"file": "5639-40744-0025.flac",
+"sec": 1.7936875
+},
+{
+"key": "english/5639/4",
+"lang": "english",
+"speaker": "5639",
+"spk_idx": 33,
+"pos": 4,
+"file": "5639-40744-0037.flac",
+"sec": 1.897125
+},
+{
+"key": "english/5639/5",
+"lang": "english",
+"speaker": "5639",
+"spk_idx": 33,
+"pos": 5,
+"file": "5639-40744-0016.flac",
+"sec": 1.140625
+},
+{
+"key": "english/5639/6",
+"lang": "english",
+"speaker": "5639",
+"spk_idx": 33,
+"pos": 6,
+"file": "5639-40744-0006.flac",
+"sec": 1.506
+},
+{
+"key": "english/5639/7",
+"lang": "english",
+"speaker": "5639",
+"spk_idx": 33,
+"pos": 7,
+"file": "5639-40744-0013.flac",
+"sec": 1.3040625
+},
+{
+"key": "english/6181/0",
+"lang": "english",
+"speaker": "6181",
+"spk_idx": 34,
+"pos": 0,
+"file": "6181-216552-0071.flac",
+"sec": 1.4924375
+},
+{
+"key": "english/6181/1",
+"lang": "english",
+"speaker": "6181",
+"spk_idx": 34,
+"pos": 1,
+"file": "6181-216552-0042.flac",
+"sec": 1.6448125
+},
+{
+"key": "english/6181/2",
+"lang": "english",
+"speaker": "6181",
+"spk_idx": 34,
+"pos": 2,
+"file": "6181-216552-0054.flac",
+"sec": 1.113375
+},
+{
+"key": "english/6181/3",
+"lang": "english",
+"speaker": "6181",
+"spk_idx": 34,
+"pos": 3,
+"file": "6181-216552-0069.flac",
+"sec": 1.69625
+},
+{
+"key": "english/6181/4",
+"lang": "english",
+"speaker": "6181",
+"spk_idx": 34,
+"pos": 4,
+"file": "6181-216552-0109.flac",
+"sec": 1.0076875
+},
+{
+"key": "english/6181/5",
+"lang": "english",
+"speaker": "6181",
+"spk_idx": 34,
+"pos": 5,
+"file": "6181-216552-0038.flac",
+"sec": 1.6498125
+},
+{
+"key": "english/6181/6",
+"lang": "english",
+"speaker": "6181",
+"spk_idx": 34,
+"pos": 6,
+"file": "6181-216552-0090.flac",
+"sec": 1.7308125
+},
+{
+"key": "english/6181/7",
+"lang": "english",
+"speaker": "6181",
+"spk_idx": 34,
+"pos": 7,
+"file": "6181-216552-0000.flac",
+"sec": 1.4471875
+},
+{
+"key": "english/909/0",
+"lang": "english",
+"speaker": "909",
+"spk_idx": 35,
+"pos": 0,
+"file": "909-131045-0011.flac",
+"sec": 1.5751875
+},
+{
+"key": "english/909/1",
+"lang": "english",
+"speaker": "909",
+"spk_idx": 35,
+"pos": 1,
+"file": "909-131045-0003.flac",
+"sec": 1.466375
+},
+{
+"key": "english/909/2",
+"lang": "english",
+"speaker": "909",
+"spk_idx": 35,
+"pos": 2,
+"file": "909-131045-0010.flac",
+"sec": 1.657
+},
+{
+"key": "english/909/3",
+"lang": "english",
+"speaker": "909",
+"spk_idx": 35,
+"pos": 3,
+"file": "909-131045-0033.flac",
+"sec": 1.44875
+},
+{
+"key": "english/909/4",
+"lang": "english",
+"speaker": "909",
+"spk_idx": 35,
+"pos": 4,
+"file": "909-131044-0029.flac",
+"sec": 1.1605
+},
+{
+"key": "english/909/5",
+"lang": "english",
+"speaker": "909",
+"spk_idx": 35,
+"pos": 5,
+"file": "909-131044-0018.flac",
+"sec": 1.1705625
+},
+{
+"key": "english/909/6",
+"lang": "english",
+"speaker": "909",
+"spk_idx": 35,
+"pos": 6,
+"file": "909-131041-0000.flac",
+"sec": 1.3961875
+},
+{
+"key": "english/909/7",
+"lang": "english",
+"speaker": "909",
+"spk_idx": 35,
+"pos": 7,
+"file": "909-131044-0020.flac",
+"sec": 1.8163125
+},
+{
+"key": "english/1034/0",
+"lang": "english",
+"speaker": "1034",
+"spk_idx": 36,
+"pos": 0,
+"file": "1034-121119-0070.flac",
+"sec": 1.4628125
+},
+{
+"key": "english/1034/1",
+"lang": "english",
+"speaker": "1034",
+"spk_idx": 36,
+"pos": 1,
+"file": "1034-121119-0000.flac",
+"sec": 1.79775
+},
+{
+"key": "english/1034/2",
+"lang": "english",
+"speaker": "1034",
+"spk_idx": 36,
+"pos": 2,
+"file": "1034-121119-0093.flac",
+"sec": 1.1435
+},
+{
+"key": "english/1034/3",
+"lang": "english",
+"speaker": "1034",
+"spk_idx": 36,
+"pos": 3,
+"file": "1034-121119-0015.flac",
+"sec": 1.02225
+},
+{
+"key": "english/1034/4",
+"lang": "english",
+"speaker": "1034",
+"spk_idx": 36,
+"pos": 4,
+"file": "1034-121119-0049.flac",
+"sec": 1.4754375
+},
+{
+"key": "english/1034/5",
+"lang": "english",
+"speaker": "1034",
+"spk_idx": 36,
+"pos": 5,
+"file": "1034-121119-0040.flac",
+"sec": 1.565125
+},
+{
+"key": "english/1034/6",
+"lang": "english",
+"speaker": "1034",
+"spk_idx": 36,
+"pos": 6,
+"file": "1034-121119-0003.flac",
+"sec": 1.805625
+},
+{
+"key": "english/1034/7",
+"lang": "english",
+"speaker": "1034",
+"spk_idx": 36,
+"pos": 7,
+"file": "1034-121119-0051.flac",
+"sec": 1.8964375
+},
+{
+"key": "english/5750/0",
+"lang": "english",
+"speaker": "5750",
+"spk_idx": 37,
+"pos": 0,
+"file": "5750-100289-0030.flac",
+"sec": 1.4360625
+},
+{
+"key": "english/5750/1",
+"lang": "english",
+"speaker": "5750",
+"spk_idx": 37,
+"pos": 1,
+"file": "5750-100289-0044.flac",
+"sec": 1.3569375
+},
+{
+"key": "english/5750/2",
+"lang": "english",
+"speaker": "5750",
+"spk_idx": 37,
+"pos": 2,
+"file": "5750-100289-0086.flac",
+"sec": 1.1148125
+},
+{
+"key": "english/5750/3",
+"lang": "english",
+"speaker": "5750",
+"spk_idx": 37,
+"pos": 3,
+"file": "5750-35690-0032.flac",
+"sec": 1.717875
+},
+{
+"key": "english/5750/4",
+"lang": "english",
+"speaker": "5750",
+"spk_idx": 37,
+"pos": 4,
+"file": "5750-100289-0042.flac",
+"sec": 1.500125
+},
+{
+"key": "english/5750/5",
+"lang": "english",
+"speaker": "5750",
+"spk_idx": 37,
+"pos": 5,
+"file": "5750-100289-0010.flac",
+"sec": 1.5905625
+},
+{
+"key": "english/5750/6",
+"lang": "english",
+"speaker": "5750",
+"spk_idx": 37,
+"pos": 6,
+"file": "5750-35690-0018.flac",
+"sec": 1.8899375
+},
+{
+"key": "english/5750/7",
+"lang": "english",
+"speaker": "5750",
+"spk_idx": 37,
+"pos": 7,
+"file": "5750-100289-0047.flac",
+"sec": 1.4500625
+},
+{
+"key": "english/405/0",
+"lang": "english",
+"speaker": "405",
+"spk_idx": 38,
+"pos": 0,
+"file": "405-130895-0014.flac",
+"sec": 1.33775
+},
+{
+"key": "english/405/1",
+"lang": "english",
+"speaker": "405",
+"spk_idx": 38,
+"pos": 1,
+"file": "405-130894-0004.flac",
+"sec": 1.63275
+},
+{
+"key": "english/405/2",
+"lang": "english",
+"speaker": "405",
+"spk_idx": 38,
+"pos": 2,
+"file": "405-130895-0018.flac",
+"sec": 1.5301875
+},
+{
+"key": "english/405/3",
+"lang": "english",
+"speaker": "405",
+"spk_idx": 38,
+"pos": 3,
+"file": "405-130894-0016.flac",
+"sec": 1.7136875
+},
+{
+"key": "english/405/4",
+"lang": "english",
+"speaker": "405",
+"spk_idx": 38,
+"pos": 4,
+"file": "405-130895-0010.flac",
+"sec": 1.20125
+},
+{
+"key": "english/405/5",
+"lang": "english",
+"speaker": "405",
+"spk_idx": 38,
+"pos": 5,
+"file": "405-130895-0001.flac",
+"sec": 1.81975
+},
+{
+"key": "english/405/6",
+"lang": "english",
+"speaker": "405",
+"spk_idx": 38,
+"pos": 6,
+"file": "405-130894-0063.flac",
+"sec": 1.0859375
+},
+{
+"key": "english/405/7",
+"lang": "english",
+"speaker": "405",
+"spk_idx": 38,
+"pos": 7,
+"file": "405-130894-0024.flac",
+"sec": 1.9884375
+},
+{
+"key": "english/1272/0",
+"lang": "english",
+"speaker": "1272",
+"spk_idx": 39,
+"pos": 0,
+"file": "1272-141231-0006.flac",
+"sec": 1.813625
+},
+{
+"key": "english/1272/1",
+"lang": "english",
+"speaker": "1272",
+"spk_idx": 39,
+"pos": 1,
+"file": "1272-135031-0017.flac",
+"sec": 1.659875
+},
+{
+"key": "english/1272/2",
+"lang": "english",
+"speaker": "1272",
+"spk_idx": 39,
+"pos": 2,
+"file": "1272-135031-0015.flac",
+"sec": 1.329875
+},
+{
+"key": "english/1272/3",
+"lang": "english",
+"speaker": "1272",
+"spk_idx": 39,
+"pos": 3,
+"file": "1272-141231-0014.flac",
+"sec": 1.8676875
+},
+{
+"key": "english/1272/4",
+"lang": "english",
+"speaker": "1272",
+"spk_idx": 39,
+"pos": 4,
+"file": "1272-141231-0015.flac",
+"sec": 1.9220625
+},
+{
+"key": "english/1272/5",
+"lang": "english",
+"speaker": "1272",
+"spk_idx": 39,
+"pos": 5,
+"file": "1272-141231-0021.flac",
+"sec": 1.58375
+},
+{
+"key": "english/1272/6",
+"lang": "english",
+"speaker": "1272",
+"spk_idx": 39,
+"pos": 6,
+"file": "1272-128104-0005.flac",
+"sec": 1.9405625
+},
+{
+"key": "english/1272/7",
+"lang": "english",
+"speaker": "1272",
+"spk_idx": 39,
+"pos": 7,
+"file": "1272-135031-0020.flac",
+"sec": 1.30125
+}
+]

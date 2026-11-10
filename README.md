@@ -37,7 +37,7 @@ DER, no collar, lower is better.
 
 ## Citation
 
-The paper is under review and uses version 1.0.1 of this repo, archived at
+The revised paper uses version 1.0.2 of this repo. Version 1.0.1, the one first submitted, is archived at
 https://doi.org/10.5281/zenodo.23412673. The concept DOI https://doi.org/10.5281/zenodo.23412010
 always points to the latest version. To cite the code and data, use `CITATION.cff`.
 
@@ -91,25 +91,35 @@ Edinburgh mirror, checked against `ref/ami/audio.sha256`:
 ```
 
 Indic DiarBench, Nepali: download `Nepali/test-00000-of-00001.parquet` from
-https://huggingface.co/datasets/sarvamai/indic-diarbench as
-`data/nepali_real/diarbench/Nepali_test-00000-of-00001.parquet` and convert it (`git diff` checks
-the references it writes):
+https://huggingface.co/datasets/sarvamai/indic-diarbench at revision
+`92877bad8aab6e598167d91c6ee02aa8ca6ede09`, the one the paper used, as
+`data/nepali_real/diarbench/Nepali_test-00000-of-00001.parquet`, then check and convert it (`git diff`
+checks the references it writes):
 
 ```
+R=92877bad8aab6e598167d91c6ee02aa8ca6ede09
+curl -L -o data/nepali_real/diarbench/Nepali_test-00000-of-00001.parquet \
+  https://huggingface.co/datasets/sarvamai/indic-diarbench/resolve/$R/Nepali/test-00000-of-00001.parquet
+echo "14c4a2acc50c52119012418280193abe650ba0ab0cd5d3ab1ef04e3f95a93b3a  data/nepali_real/diarbench/Nepali_test-00000-of-00001.parquet" | shasum -a 256 -c
 uv run --no-project --with pyarrow --with numpy --with soundfile python -I scripts/real_nepali/prep_diarbench.py
 ```
 
 IndicVoices, Nepali (https://huggingface.co/datasets/ai4bharat/IndicVoices): only the
 "Conversation" files are streamed out of the release archives. The v1 train archive is 23.7 GB. The
-92 calls are in `data/nepali_real/indicvoices/calls.txt` (91 from v1 train, 1 from v2 valid). The
-cleaned references also ship on their own in `data/indicvoices_ne_calls/`, with how the calls were
-picked.
+92 scored calls are in `data/nepali_real/indicvoices/calls.txt` (91 from v1 train, 1 from v2 valid).
+The cleaned references also ship on their own in `data/indicvoices_ne_calls/`, with how the calls were
+picked. The archives have no published checksums, and we did not record ours.
+
+The prep step converts all 201 paired calls and lists them in `calls_all.txt`. It does not touch
+`calls.txt`, so every later step still scores the 92. The last line below redoes the pick from the
+full list, and `git diff data/nepali_real/indicvoices/calls.txt` should then show no change.
 
 ```
 U=https://iv-release.objectstore.e2enetworks.net/dmu_release
 .venv/bin/python scripts/real_nepali/stream_indicvoices.py $U/v1_Nepali_train.tgz data/nepali_real/indicvoices/raw_v1_train
 .venv/bin/python scripts/real_nepali/stream_indicvoices.py $U/v2_Nepali_valid.tgz data/nepali_real/indicvoices/raw_v2_valid
 .venv/bin/python -I scripts/real_nepali/prep_indicvoices.py data/nepali_real/indicvoices/raw_v1_train data/nepali_real/indicvoices/raw_v2_valid
+.venv/bin/python -I scripts/real_nepali/select_calls_iv.py
 ```
 
 ## Rebuild NepDiar-Sim
@@ -225,10 +235,12 @@ scripts/score_english_sim.sh                # results/summary_english_sim.csv, r
 .venv/bin/python scripts/sim_twin_stats.py  # results/sim_twin_stats.csv, how close the two sets are
 ```
 
-Every table at once, from the released per-file scores and RTTMs, with no audio:
-`scripts/rebuild_tables.sh` (add `--rescore` to rescore every set from the RTTMs first). It also runs
-`scripts/posthoc_twin_clustered.py`, the exploratory twin check that allows for reused English speakers,
-and `scripts/real_nepali/sync_from_rttm.py`, which rebuilds the call sync numbers into `results/iv_sync.csv`.
+Most tables at once, from the released per-file scores and RTTMs, with no audio: `scripts/rebuild_tables.sh`.
+It took 21 seconds in our run and ends by checking every table against `paper/tables/SHA256SUMS`. It reruns
+the statistics behind the twin, subset, reuse, IndicVoices paired, miss location and true-count tables, and
+`scripts/real_nepali/sync_from_rttm.py` for `results/iv_sync.csv`. The chars, pausediag, simref and sexmix
+tables come from their result files as shipped, because their scripts need the source audio. `--rescore`
+first rescores every set from the RTTMs; for the IndicVoices calls it needs the prep output above.
 
 ## Layout
 

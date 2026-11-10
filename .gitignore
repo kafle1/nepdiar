@@ -20,6 +20,7 @@ data/nepali_real/*/raw_*/
 data/nepali_real/indicvoices/rttm/
 data/nepali_real/indicvoices/uem/
 data/nepali_real/indicvoices/stats.csv
+data/nepali_real/indicvoices/calls_all.txt
 *.wav
 *.flac
 *.mp3
@@ -50,6 +51,8 @@ __pycache__/
 *.pyc
 logs/
 *.log
+# first_ami_run.py reads this one
+!results/raw/ami/_broken_2026-09-26/ami_pipeline.log
 *.pid
 .DS_Store
 .env

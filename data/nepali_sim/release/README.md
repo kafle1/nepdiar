@@ -5,7 +5,7 @@
 - **clean**: dry read speech, level balanced, with no noise and no reverb.
 - **reverb_noise**: each speaker is convolved with a room impulse response from a random shoebox room. The measured RT60 is 0.23 to 0.67 s, with a median of 0.44 s. DEMAND indoor noise is then added at an SNR of 5.5 to 19.8 dB.
 
-No audio is shipped here. You rebuild the audio from OpenSLR 54 and DEMAND using the manifests, and the rebuild is bit-exact (see `wav_sha256/`).
+No audio is shipped here. You rebuild the audio from OpenSLR 54 and DEMAND using the manifests and compare with `wav_sha256/`. The library versions were pinned at release, not logged when the audio was rendered. On one machine we rebuilt both conditions from a fresh copy of the released files, and all 60 files listed in `wav_sha256/` matched their checksums. Other processors or library builds may change the floating-point output and so the checksums.
 
 ## Sources and licences
 
@@ -16,7 +16,7 @@ No audio is shipped here. You rebuild the audio from OpenSLR 54 and DEMAND using
 | AMI Meeting Corpus, dev set "only_words" reference RTTMs | CC BY 4.0 | Pause and overlap length statistics only (`turn_stats.json`) |
 | Landini et al., Interspeech 2022, doi 10.21437/Interspeech.2022-10451; code at github.com/BUTSpeechFIT/EEND_dataprep | Apache 2.0 | Method. It is reimplemented here, not copied. |
 
-The files in this folder (manifests, RTTMs, UEMs, room responses and scripts) follow OpenSLR 54 and are released under CC BY-SA 4.0.
+The data files in this folder (manifests, RTTMs, UEMs and room responses) follow OpenSLR 54 and are released under CC BY-SA 4.0. The scripts are AGPL-3.0, like all code in the repository (see `LICENSE` at the repo root).
 
 ## Files
 
@@ -34,7 +34,8 @@ The files in this folder (manifests, RTTMs, UEMs, room responses and scripts) fo
 ## Rebuild
 
 1. Download `asr_nepali_0.zip` to `asr_nepali_3.zip` from https://www.openslr.org/54/ into one folder. Download `DKITCHEN_16k.zip`, `DLIVING_16k.zip`, `DWASHING_16k.zip`, `OOFFICE_16k.zip` and `OHALLWAY_16k.zip` from https://zenodo.org/records/1227121 into another. Do not unzip them.
-2. Install Python 3.12 with numpy, scipy and soundfile.
+2. Install Python 3.12 with the versions pinned in `requirements-sim.txt` at the repo root: numpy 2.5.4, scipy 1.18.1 and soundfile 0.14.0.
+   The published checksums were made on an Apple M3 Pro under macOS. The library versions were not logged when the audio was rendered; these pins are the environment the repo was released with. Other versions or another machine may differ in the last bits of some files, so a checksum mismatch alone does not mean a wrong rebuild.
 3. From this folder, run:
 
 ```

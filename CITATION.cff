@@ -7,13 +7,24 @@ authors:
     orcid: "https://orcid.org/0009-0009-4412-3874"
     affiliation: "Independent researcher, Kathmandu, Nepal"
 repository-code: "https://github.com/kafle1/nepdiar"
-license: AGPL-3.0-only
+license:
+  - AGPL-3.0-only
+  - CC-BY-SA-4.0
+  - CC-BY-4.0
+  - Apache-2.0
 keywords:
   - speaker diarization
   - Nepali
   - less-resourced languages
   - benchmark
   - simulated conversations
-version: "1.0.1"
+version: "1.0.2"
 doi: "10.5281/zenodo.23412010"
-date-released: "2026-10-16"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.23412673"
+    description: "Version 1.0.1"
+  - type: doi
+    value: "10.5281/zenodo.23412010"
+    description: "Concept DOI, always the latest version"
+date-released: "2026-11-10"

@@ -29,8 +29,8 @@ DER, no collar, lower is better.
   the scoring chain (`results/corpus_der_ami_test.txt`).
 - Clean simulated audio: four configurations do worse on Nepali than on the English twin, S1 by
   6.92 points, S5 by 9.75, S3 by 11.91 and S4 by 13.79 (mean paired
-  difference over 30 pairs, Holm-corrected, `results/sim_pair_test.csv`). S2a and S2b show no
-  clear difference.
+  difference over 30 pairs, Holm-corrected, `results/sim_pair_test.csv`). S2a and S2b are
+  inconclusive: their intervals cross the 2-point margin.
 - Post hoc, most of that gap is missed speech near the edges of the simulated reference's speech,
   and its size depends on how those edges are drawn (`results/sim_reference_sensitivity.csv`). It
   does not show that Nepali speech is harder to diarize.
@@ -216,7 +216,7 @@ scripts/score_ami_test.sh                                   # results/summary.cs
 .venv/bin/python paper/make_tables.py                        # paper/tables/*.tex
 ```
 
-Speed (one thread, idle machine, 3 AMI test meetings): `scripts/run_timing_idle.sh` and
+Speed (one thread, no other benchmark job running, 3 AMI test meetings): `scripts/run_timing_idle.sh` and
 `scripts/run_timing_community1.sh`. Each checks its RTTMs against the test run.
 
 Real Nepali. DATASET is `indic_diarbench_ne` or `indicvoices_ne_calls`. GROUP is `sherpa`,

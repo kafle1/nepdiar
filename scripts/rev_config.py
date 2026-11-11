@@ -56,5 +56,5 @@ cfg["hf_snapshots"] = sorted(str(p.relative_to(Path.home())) for base in (Path.h
                              for p in base.glob("models--pyannote--*/snapshots/*"))
 cfg["machine"] = {"platform": platform.platform(), "cpu": subprocess.run(["sysctl", "-n", "machdep.cpu.brand_string"], capture_output=True, text=True).stdout.strip(),
                   "cores": subprocess.run(["sysctl", "-n", "hw.ncpu"], capture_output=True, text=True).stdout.strip()}
-Path(ROOT / a.out).write_text(json.dumps(cfg, indent=1))
+(ROOT / a.out).write_text(json.dumps(cfg, indent=1))
 print(f"wrote {a.out}")

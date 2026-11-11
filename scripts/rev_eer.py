@@ -32,11 +32,11 @@ def nep_fids():
     return fids
 
 
-def select(out, e1):
+def select(out, twin_tsv):
     rng = np.random.default_rng([SEED, 2])
     f0 = [r for r in csv.DictReader(open(ROOT / "results/sim_sex_f0_speakers.csv")) if r["set"] == "nepsim" and r["uncertain"] == "0"]
     sex_e = {}
-    for r in csv.DictReader(open(e1), delimiter="\t"):  # the twin's conversations.tsv
+    for r in csv.DictReader(open(twin_tsv), delimiter="\t"):
         sex_e.update(zip(r["speakers"].split(), r["sexes"]))
     pick = {}
     for lang, sex in (("nepali", {r["speaker"]: r["call"] for r in f0}), ("english", sex_e)):
@@ -73,6 +73,8 @@ def crops(out, nep_audio, libri, lo, hi):
                 if got == K:
                     break
                 x, sr = sf.read(p, dtype="float32")
+                if sr != 16000:
+                    sys.exit(f"{p}: {sr} Hz, the trim and the models need 16 kHz")
                 speech = np.concatenate([x[a * 16:b * 16] for a, b in trim(x)] or [np.zeros(0, np.float32)])
                 n = int(lengths[si * K + got] * sr)
                 if len(speech) < n:
@@ -110,7 +112,7 @@ def embed(out, model):
         torch.set_num_threads(2)
         from run_pyannote_gated import REVISIONS, find_token
         tok = find_token()
-        if model == "pyannote31":  # the embedding 3.1's config names, at the revision the run read from the cache
+        if model == "pyannote31":  # the embedding model 3.1's config names, at the commit the runs read from the cache
             m = Model.from_pretrained("pyannote/wespeaker-voxceleb-resnet34-LM@837717ddb9ff5507820346191109dc79c958d614", use_auth_token=tok)
         else:
             m = Model.from_pretrained("pyannote/speaker-diarization-community-1", subfolder="embedding",

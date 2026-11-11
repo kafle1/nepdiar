@@ -15,6 +15,7 @@ import zlib
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+
 def get_range(url, a, b):
     req = urllib.request.Request(url, headers={"Range": f"bytes={a}-{b - 1}"})
     for _ in range(5):
@@ -63,20 +64,20 @@ def fetch_zip(url, dest, names):
     if missing:
         sys.exit(f"not in {url}: {missing[:5]}")
 
-    def one(n):
-        i = infos[n]
-        n = i.filename
+    def one(stem):
+        i = infos[stem]
+        name = i.filename
         # local header is 30 bytes plus name and extra field; read it and the data in one request
-        raw = get_range(rf.url, i.header_offset, min(rf.size, i.header_offset + 30 + 1024 + len(n.encode()) + i.compress_size))
+        raw = get_range(rf.url, i.header_offset, min(rf.size, i.header_offset + 30 + 1024 + len(name.encode()) + i.compress_size))
         nl, el = struct.unpack("<HH", raw[26:30])
         body = raw[30 + nl + el:30 + nl + el + i.compress_size]
         data = body if i.compress_type == 0 else zlib.decompressobj(-15).decompress(body)
         if zlib.crc32(data) != i.CRC:
-            sys.exit(f"crc mismatch {n}")
-        p = dest / n
+            sys.exit(f"crc mismatch {name}")
+        p = dest / name
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_bytes(data)
-        return f"{hashlib.sha256(data).hexdigest()}  {n}\n"
+        return f"{hashlib.sha256(data).hexdigest()}  {name}\n"
     with ThreadPoolExecutor(8) as ex:
         sums = list(ex.map(one, names))
     with open(dest / "SHA256SUMS", "a") as f:

@@ -1,7 +1,7 @@
 #!/bin/bash
-# rebuild the paper tables from the released files, no audio needed.
+# rebuild the paper tables from the released files, no audio needed. needs .venv (see README).
 #   scripts/rebuild_tables.sh            stats from the per-file scores in results/raw, then paper/tables/*.tex
-#   scripts/rebuild_tables.sh --rescore  first rescore every set from the released RTTMs (needs .venv, see README)
+#   scripts/rebuild_tables.sh --rescore  first rescore every set from the released RTTMs
 # then checks every table against paper/tables/SHA256SUMS.
 cd "$(dirname "$0")/.." || exit 1
 PY=.venv/bin/python
@@ -22,7 +22,7 @@ $PY scripts/real_nepali/sync_from_rttm.py  # the call sync numbers in the append
 $PY scripts/posthoc_iv_paired.py         # tab:ivpaired
 $PY scripts/posthoc_sim_miss_location.py  # tab:missloc
 $PY paper/analysis/oracle_k_reached.py  # tab:oraclek
-# tab:revtwin and tab:reveer, the exploratory checks added at revision
+# tab:revtwin and tab:reveer, the exploratory checks
 N='results/raw/scores_{sys}_nepali_sim{rn}.csv' E='results/raw/rev_exp/scores_{sys}_eng%s_sim{rn}.csv' D=data/english_sim_rev
 $PY scripts/rev_pair_test.py results/rev_e1_pair_test.csv "$N" "$(printf "$E" distinct)" $D/distinct/conversations.tsv
 $PY scripts/rev_pair_test.py results/rev_e3_nepali_vs_other_pair_test.csv "$N" "$(printf "$E" other)" $D/other/conversations.tsv

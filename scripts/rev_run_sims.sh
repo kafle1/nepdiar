@@ -27,3 +27,4 @@ case $G in
 esac
 rc=$?
 echo "=== $ds $G finished $(date), exit=$rc ==="
+exit $rc

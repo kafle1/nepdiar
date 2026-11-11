@@ -206,6 +206,8 @@ READING = {"outside": "difference", "inside": "no difference", "crosses": "incon
 def pair_cells(t):
     return [neg(f"{pct(t['mean_diff'])} [{pct(t['ci_lo'])}, {pct(t['ci_hi'])}]"), neg(f"[{pct(t['ci99.17_lo'])}, {pct(t['ci99.17_hi'])}]"),
             pval(t["p_holm"]), READING[t["reading_2pt"]]]
+
+
 CONDS = (("clean", "Clean", "nepali_sim", "english_sim"), ("reverb_noise", "Reverb + noise", "nepali_sim_rn", "english_sim_rn"))
 pair = {(r["condition"], r["system"]): r for r in read_csv(RES / "sim_pair_test.csv")}
 if pair and {c for c, _ in pair} != {c for c, *_ in CONDS}:
@@ -224,7 +226,7 @@ for c, title, _, _ in CONDS:
 lines[-1] = r"\botrule"
 (OUT / "twin.tex").write_text("\n".join(lines) + "\n")
 
-# exploratory checks added at revision: the twin rebuilt with no speaker reused (E1) and from LibriSpeech-other (E3)
+# exploratory: the twin rebuilt with no speaker reused (E1) and from LibriSpeech-other (E3)
 lines = []
 for f, what in (("rev_e1_pair_test.csv", "Nepali minus distinct-speaker twin"), ("rev_e3_nepali_vs_other_pair_test.csv", "Nepali minus LibriSpeech-other twin"),
                 ("rev_e3_pair_test.csv", "LibriSpeech-other twin minus distinct-speaker twin")):
@@ -236,7 +238,7 @@ for f, what in (("rev_e1_pair_test.csv", "Nepali minus distinct-speaker twin"), 
 lines[-1] = r"\botrule"
 (OUT / "revtwin.tex").write_text("\n".join(lines) + "\n")
 
-# exploratory, added at revision: speaker verification EER per embedding model, from rev_eer.py
+# exploratory: speaker verification EER per embedding model, from rev_eer.py
 EMB = (("onnx", "ONNX (S2a, S2b, S3)"), ("sherpa", "sherpa-onnx (S1)"), ("pyannote31", "pyannote 3.1 (S4)"), ("community1", "community-1 (S5)"))
 eer = {(r["model"], r["lang"]): r for r in read_csv(RES / "rev_e2_eer.csv")}
 cell = lambda r: neg(f"{pct(r['eer'])} [{pct(r['ci_lo'])}, {pct(r['ci_hi'])}]")

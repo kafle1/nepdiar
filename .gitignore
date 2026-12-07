@@ -58,3 +58,10 @@ logs/
 .DS_Store
 .env
 .env.*
+
+# other-language calls: only call lists and references ship, never speaker metadata or audio
+data/iv_other/*/raw_*/
+data/iv_other/*/wav/
+data/iv_other/*/wav8k/
+data/iv_other/*/stats.csv
+data/iv_other/*/calls_all.txt

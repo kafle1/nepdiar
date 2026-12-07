@@ -88,3 +88,9 @@ descriptive check, never as a planned test.
 - Reading: descriptive only, no tests between languages. Each language comes with its own
   speakers, region, recording batch and transcribers, so a difference between languages is not
   a language effect and the paper will not call it one.
+- Change of the same day, before any of these calls was prepared or scored: the download runs at
+  about 0.5 MB/s per archive here, so a full pass over the three archives (63 GB) would take more
+  than a day. Each archive is therefore read from its start for its first 1.0 GB of compressed
+  bytes only (`stream_indicvoices.py --max-gb 1.0`), and the call rule above is applied to the
+  Conversation files found there. A call whose second side lies past that point is not complete
+  and is not used. Position in the archive has nothing to do with how a system scores on a call.

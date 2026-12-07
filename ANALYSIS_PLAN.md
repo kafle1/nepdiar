@@ -56,3 +56,35 @@ These do not change the tests above. They decide how the tests are read and add 
   observed statistic included).
 - Both sensitivity results are reported next to the primary ones. If they disagree with the
   primary reading, the paper says so.
+
+## Addendum, 2026-12-07: IndicVoices calls in three other languages (added after the plan)
+
+This check was not in the plan above. It was written after every Nepali result was known, and
+before any call in these three languages was downloaded or scored. It is reported as an added,
+descriptive check, never as a planned test.
+
+- Question: on the same corpus and the same telephone channel, where do the Nepali call results
+  sit among other languages, and does the tighter reference cut missed speech in every language
+  the way it does in Nepali?
+- Languages: Hindi, Bengali and Maithili, three Indo-Aryan languages close to Nepali. They were
+  named in a note written on 2026-12-07 before any of their data was fetched. Source: only
+  `v1_<Language>_train.tgz`, the release that gave 91 of the 92 Nepali calls.
+- Calls: the "Conversation" files of that archive, prepared and filtered exactly as the Nepali
+  calls (`prep_indicvoices.py`, then the speaker-disjoint walk of `select_calls_iv.py` in call-id
+  order). Keep the first 30 calls of that walk, or all of them if there are fewer. The cap is for
+  compute: the six configurations run at about 0.85 times real time one after another on this
+  machine, so 90 calls of about three minutes is about four hours of work. If the first language
+  takes more than 75 minutes of wall time, the other two are cut to the first 20 calls of the same
+  walk. A language whose calls are not two 8 kHz sides of one call is dropped and reported.
+- Systems: S1, S2a, S2b, S3, S4 and S5 with their final AMI settings and an estimated speaker
+  count. No oracle-count runs.
+- References: the transcript-segment reference and the tight reference of `sync_tight_iv.py`,
+  same rules as for Nepali.
+- Measures: pooled DER with no collar (sum of errors over sum of reference speech) and its miss,
+  false alarm and confusion parts, per language, configuration and reference, with a 95%
+  percentile CI from 10,000 bootstrap resamples of calls (numpy `default_rng(0)`). Also the
+  share of transcript-reference speech that the energy rule of `ref_quality_iv.py` calls silent.
+  Nepali is shown with all 92 calls and with the first 30 calls of its own walk.
+- Reading: descriptive only, no tests between languages. Each language comes with its own
+  speakers, region, recording batch and transcribers, so a difference between languages is not
+  a language effect and the paper will not call it one.

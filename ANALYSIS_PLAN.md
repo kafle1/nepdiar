@@ -94,3 +94,30 @@ descriptive check, never as a planned test.
   bytes only (`stream_indicvoices.py --max-gb 1.0`), and the call rule above is applied to the
   Conversation files found there. A call whose second side lies past that point is not complete
   and is not used. Position in the archive has nothing to do with how a system scores on a call.
+
+## Addendum, 2026-12-24: word-aligned references for the twin (added after the plan)
+
+This check was not in the plan above. It was written after every result on the twin was known, and
+before any word alignment was computed. It is reported as an added check, never as a planned test.
+
+- Question: the twin gap changes sign with the energy rule that marks speech edges. What does it look
+  like when both references come from word alignments, as the AMI reference does?
+- Aligner: one model for both languages, torchaudio 2.5.1's `MMS_FA` (Pratap et al., 2024), on the
+  corpora's own transcripts, romanized with uroman 1.3.1.1 (`npi` and `eng`), lower case, letters and
+  apostrophe only. A word with no letter left, such as a number in digits, becomes the model's
+  wildcard token. Each whole source recording is aligned, before any trim, gain, room or noise.
+- Reference: a word runs from the start of its first token to the end of its last. Gaps under 300 ms
+  between words are bridged, the bridge length the energy trim uses. Nothing is padded. The result is
+  cut to the region the manifest placed and shifted to its place, as the +10 dB reference was. A
+  recording that cannot be aligned leaves its placed regions out of scoring, and the count is reported.
+- Scoring: the same system outputs, measure, 30 pairs, bootstrap and 2.0-point reading as the planned
+  test, for DER and for its miss, false alarm and confusion parts, clean and reverb + noise, with the
+  linked-speaker group bootstrap beside it. No p values and no change to the planned result.
+- Sensitivity, all reported: bridges of 100 and 500 ms, and 50 ms added at both ends of every piece,
+  because a CTC aligner tends to end words early.
+- Quality of the aligner: mean token score per language, the share of aligned speech under the energy
+  trim's threshold per language, and, for English, the distance of word edges from the published Montreal
+  Forced Aligner alignments of the same LibriSpeech recordings. No such check exists for Nepali, and
+  the paper will say so.
+- Reading: the paper reports what this shows whichever way it falls. The two corpora still differ in
+  speakers, devices and text, so a gap that remains is not a language effect.

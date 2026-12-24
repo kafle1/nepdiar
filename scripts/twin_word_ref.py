@@ -183,7 +183,7 @@ def gaps(key, c, keys, groups):
 
 
 def main_stats():
-    conv = {r["uri"].split("_", 1)[1]: set(r["speakers"].split()) for r in nep.read_tsv(ROOT / "data/english_sim/conversations.tsv")}
+    conv = {r["uri"].split("_", 1)[1]: r["speakers"].split() for r in nep.read_tsv(ROOT / "data/english_sim/conversations.tsv")}
     keys = sorted(conv)
     groups, got = groups_of([conv[k] for k in keys]), {}
     with open(CONV, newline="") as f:

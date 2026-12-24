@@ -514,6 +514,17 @@ for key, name in LANGS:
     lines.append(f"{name} & " + " & ".join(map(str, c)) + " \\\\")
 lines.append(r"\botrule")
 (OUT / "langs_sets.tex").write_text("\n".join(lines) + "\n")
+pr = {(r["set"], r["reference"], r["against"]): r for r in read_csv(RES / "posthoc_iv_languages_paired.csv")}
+lines = []
+for ref, title in (("transcript", "Transcript reference"), ("tight", "Tighter reference")):
+    lines.append(rf"\multicolumn{{5}}{{@{{}}l}}{{\emph{{{title}}}}} \\")
+    for key, name in LANGS:
+        rs = [pr[(key, ref, s)] for s in ("S3", "S4", "S5")]
+        c = [f"{r['diff']} [{r['lo']}, {r['hi']}]".replace("-", "$-$") for r in rs]
+        lines.append(f"{name} & {rs[0]['n_calls']} & " + " & ".join(c) + " \\\\")
+    lines.append(r"\addlinespace")
+lines[-1] = r"\botrule"
+(OUT / "langs_paired.tex").write_text("\n".join(lines) + "\n")
 
 # added check: the twin gap against word-aligned references, results/twin_word_ref.csv (scripts/twin_word_ref.py)
 wr = {(r["condition"], r["system"], r["view"]): r for r in read_csv(RES / "twin_word_ref.csv")}

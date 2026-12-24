@@ -32,6 +32,7 @@ $PY scripts/rev_eer.py score results/raw/rev_exp/e2/trials.csv
 $PY scripts/twin_word_ref.py stats
 $PY scripts/posthoc_confusion_twins.py > /dev/null
 $PY scripts/iv_languages.py > /dev/null  # the calls in other languages
+$PY scripts/posthoc_iv_languages_paired.py > /dev/null
 # tab:chars, tab:pausediag, tab:simref and tab:sexmix use their result files as shipped: their scripts need source audio
 $PY paper/make_tables.py
 shasum -a 256 -c paper/tables/SHA256SUMS

@@ -1,0 +1,11 @@
+conversation files with a wav: 92, calls 65, both sides 27, one side only 38
+kept calls 27, hours 1.659, by source {'raw_v1_train': 27}
+sample rates {8000: 27}
+side length difference: max |diff| 0.000 s
+speech 1.411 h (0.851 of audio), overlap 5.19 min, overlap ratio 0.0613
+energy check, median over sides: in-vs-out 61.3 dB, best lag -0.01 s, other-side leak -62.0 dB (own solo speech = 0)
+exact-zero samples, median over sides: inside segments 0.054, outside 0.643
+lag histogram: {-0.01: 13, 0.0: 11, -0.02: 8, 0.01: 6, -0.03: 5, 0.02: 5, -0.04: 3, -0.05: 2}
+verification decisions: {'excellent': 54}
+distinct speaker ids 48 over 54 sides
+problems (0):

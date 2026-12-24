@@ -8,12 +8,13 @@ masks; turn-taking talk should overlap least near the true offset. (3) floor-tra
 Tight reference: each side's reference segments intersected with its energy mask, gaps under 0.25 s
 bridged, pieces under 0.1 s dropped. Writes rttm_tight/, sync.csv and tight.csv next to calls.txt."""
 import csv
+import os
 from pathlib import Path
 
 import numpy as np
 import soundfile as sf
 
-D = Path(__file__).resolve().parents[2] / "data/nepali_real/indicvoices"
+D = Path(os.environ.get("IV_DIR") or Path(__file__).resolve().parents[2] / "data/nepali_real/indicvoices")  # IV_DIR: another language's calls
 HOP, WIN, MAXLAG = 0.010, 0.025, 200
 
 

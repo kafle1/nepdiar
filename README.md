@@ -13,6 +13,8 @@ test set, then run unchanged on:
 - English twin: the same 30 conversation plans (turn order, pauses, overlaps, rooms, noise, SNR) with
   LibriSpeech voices instead of Nepali ones. Comparing each Nepali conversation with its twin holds
   the recording setup fixed.
+- IndicVoices calls in three other languages: 30 Hindi, 20 Bengali and 20 Maithili, for a check added
+  after the plan (`data/iv_other/`).
 - Two more English twins, added at revision for exploratory checks: one with no LibriSpeech speaker
   used twice, and one built from LibriSpeech's "other" partitions (`data/english_sim_rev/`).
 
@@ -44,7 +46,7 @@ DER, no collar, lower is better.
 
 ## Citation
 
-The revised paper uses version 1.0.2 of this repo. Version 1.0.1, the one first submitted, is archived at
+The paper uses version 1.1.0 of this repo. Version 1.0.1 is archived at
 https://doi.org/10.5281/zenodo.23412673. The concept DOI https://doi.org/10.5281/zenodo.23412010
 always points to the latest version. To cite the code and data, use `CITATION.cff`.
 
@@ -177,6 +179,21 @@ the design.
 `data/english_sim_rev/README.md` fetches only the LibriSpeech speakers they use and renders both conditions
 with `scripts/rev_twin.py`, which runs `make_english_sim.py` unchanged on another speaker pool.
 
+## Word-aligned references for the twin
+
+A check added on 2026-12-24, after the plan and before any word was aligned (`ANALYSIS_PLAN.md`, last
+addendum). It needs OpenSLR 54's `utt_spk_text.tsv` in `data/slr54/`, the LibriSpeech folders above and, for
+the last line, `librispeech_alignments.zip` from https://zenodo.org/records/2619474 in `data/mfa/`.
+
+```
+.venv-pyannote3/bin/python scripts/align_words.py nepali    # results/word_align/nepali.tsv, hours on a laptop CPU
+.venv-pyannote3/bin/python scripts/align_words.py english
+.venv/bin/python scripts/twin_word_ref.py                   # results/twin_word_ref.csv and twin_word_ref_quality.csv
+.venv/bin/python scripts/word_align_vs_mfa.py               # results/word_align_vs_mfa.csv
+```
+
+The aligned word times ship in `results/word_align/`, with no transcript text.
+
 ## Rerun and score
 
 Runners skip any recording whose RTTM already exists, so delete the matching
@@ -229,6 +246,15 @@ scripts/real_nepali/score_real.sh          # results/summary_nepali_real.csv, re
 .venv/bin/python scripts/real_nepali/report_real.py
 ```
 
+Calls in the other languages. LANG is `hindi`, `bengali` or `maithili`:
+
+```
+U=https://iv-release.objectstore.e2enetworks.net/dmu_release
+.venv/bin/python scripts/real_nepali/stream_indicvoices.py $U/v1_Hindi_train.tgz data/iv_other/hindi/raw_v1_train --max-gb 1.0
+scripts/real_nepali/run_iv_other.sh LANG prep     # then cpu, pyannote31, community1, score
+.venv/bin/python scripts/iv_languages.py          # results/iv_languages.csv
+```
+
 NepDiar-Sim. DATASET is `nepali_sim` (clean) or `nepali_sim_rn` (reverb + noise).
 
 ```
@@ -272,7 +298,7 @@ with citations in `DATA-LICENSES.txt`:
 - AMI references and UEMs: CC BY 4.0 (the BUT repo is Apache 2.0,
   `ref/ami/LICENSE-AMI-diarization-setup`).
 - Indic DiarBench references: CC BY 4.0.
-- IndicVoices call references (`data/indicvoices_ne_calls/`): CC BY 4.0.
+- IndicVoices call references (`data/indicvoices_ne_calls/`, `data/iv_other/`): CC BY 4.0.
 - NepDiar-Sim manifests, references and checksums: CC BY-SA 4.0 (derived from OpenSLR 54).
 - English twin manifests, references and checksums, including the two revision twins in
   `data/english_sim_rev/`: CC BY-SA 4.0 (LibriSpeech is CC BY 4.0, the rooms, noise plan and timing

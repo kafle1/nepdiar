@@ -162,6 +162,17 @@ for ds, title, unit, *rest in BLOCKS:
 lines[-1] = r"\botrule"
 (OUT / "realres.tex").write_text("\n".join(lines) + "\n")
 
+# main-text view of the calls: estimated count only, both references, no collar column
+lines = []
+for ds, title in (("indicvoices_ne_calls", "Transcript reference"), ("indicvoices_ne_calls_tight", "Tighter reference")):
+    lines.append(rf"\multicolumn{{7}}{{@{{}}l}}{{\emph{{{title}}}}} \\")
+    for key, _, short in ORDER:
+        c = real_cells(ds, key)
+        lines.append(f"{short} & " + " & ".join(c[:4] + c[5:]) + " \\\\")
+    lines.append(r"\addlinespace")
+lines[-1] = r"\botrule"
+(OUT / "realmain.tex").write_text("\n".join(lines) + "\n")
+
 # NepDiar-Sim pooled DER by speaker count: results/summary_nepali_sim_by_count.csv, which
 # scripts/nepali_sim_report.py writes next to results/summary_nepali_sim.csv
 sim = {(r["dataset"], r["group"], r["system"]): r for r in read_csv(RES / "summary_nepali_sim_by_count.csv")}
@@ -462,3 +473,45 @@ lines = [f"{short} & " + " & ".join(f"{ok[(ds, short)]['reached_k']}/{ok[(ds, sh
          for _, _, short in ORDER]
 lines.append(r"\botrule")
 (OUT / "oraclek.tex").write_text("\n".join(lines) + "\n")
+
+# added check: IndicVoices calls in other languages beside the Nepali ones, results/iv_languages.csv
+# (scripts/iv_languages.py). the csv already holds percentages to 2 places, printed as they are.
+iv = {(r["set"], r["reference"], r["system"]): r for r in read_csv(RES / "iv_languages.csv")}
+LANGS = [("nepali", "Nepali, all"), ("nepali_first30", "Nepali, first 30"), ("hindi", "Hindi"),
+         ("bengali", "Bengali"), ("maithili", "Maithili")]
+SYS6 = ["sherpa_onnx", "wespeaker_spectral", "wespeaker_spectral_silero", "pyannote_style", "pyannote31", "community1"]
+lines = []
+for ref, title in (("transcript", "Transcript reference"), ("tight", "Tighter reference")):
+    lines.append(rf"\multicolumn{{9}}{{@{{}}l}}{{\emph{{{title}}}}} \\")
+    for key, name in LANGS:
+        r0 = iv.get((key, ref, "community1"))
+        head = [str(r0["n_calls"]), f"{Decimal(r0['tight_removes_share']) * 100:.1f}"] if r0 else [TODO, TODO]
+        cells = [iv[(key, ref, s)]["pooled_der"] if (key, ref, s) in iv else TODO for s in SYS6]
+        lines.append(f"{name} & " + " & ".join(head + cells) + " \\\\")
+    lines.append(r"\addlinespace")
+lines[-1] = r"\botrule"
+(OUT / "langs.tex").write_text("\n".join(lines) + "\n")
+lines = []
+for key, name in LANGS:
+    r0 = iv.get((key, "transcript", "community1"))
+    n = r0["n_calls"] if r0 else TODO
+    lines.append(rf"\multicolumn{{8}}{{@{{}}l}}{{\emph{{{name} ({n} calls)}}}} \\")
+    for ref in ("transcript", "tight"):
+        for s in SYS6:
+            short = {k: sh for k, _, sh in ORDER}[s]
+            r = iv.get((key, ref, s))
+            c = ([r["pooled_der"], r["pooled_miss"], r["pooled_fa"], r["pooled_conf"],
+                  f"[{r['der_ci95_lo']}, {r['der_ci95_hi']}]", f"{r['k_right']}/{r['n_calls']}"] if r else [TODO] * 6)
+            lines.append(f"{short} & {'transcript' if ref == 'transcript' else 'tighter'} & " + " & ".join(c) + " \\\\")
+    lines.append(r"\addlinespace")
+lines[-1] = r"\botrule"
+(OUT / "langs_full.tex").write_text("\n".join(lines) + "\n")
+lines = []
+for key, name in LANGS:
+    r0, r1 = iv.get((key, "transcript", "community1")), iv.get((key, "tight", "community1"))
+    c = ([r0["n_calls"], r0["hours"], r0["speech_h"], f"{Decimal(r0['overlap_share']) * 100:.2f}",
+          f"{Decimal(r1['overlap_share']) * 100:.2f}", f"{Decimal(r0['tight_removes_share']) * 100:.1f}"] if r0 and r1 else [TODO] * 6)
+    lines.append(f"{name} & " + " & ".join(map(str, c)) + " \\\\")
+lines.append(r"\botrule")
+(OUT / "langs_sets.tex").write_text("\n".join(lines) + "\n")
+print("ok")

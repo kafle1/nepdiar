@@ -63,6 +63,7 @@ def main():
     ap.add_argument("url")
     ap.add_argument("out_dir", type=Path)
     ap.add_argument("--only", default=None, help="keep only files whose name starts with this")
+    ap.add_argument("--max-gb", type=float, default=None, help="stop after this many GB of the compressed archive")
     a = ap.parse_args()
     a.out_dir.mkdir(parents=True, exist_ok=True)
     src = ResumingReader(a.url)
@@ -71,6 +72,9 @@ def main():
     t0 = last = time.time()
     with tarfile.open(fileobj=src, mode="r|gz") as tf:
         for m in tf:
+            if a.max_gb and src.pos >= a.max_gb * 1e9:
+                print(f"STOP at {src.pos / 1e9:.3f} GB, the --max-gb limit", flush=True)
+                break
             if not m.isfile():
                 continue
             name = m.name.rsplit("/", 1)[-1]

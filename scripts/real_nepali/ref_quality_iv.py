@@ -7,12 +7,13 @@ A frame counts as reference speech when its centre falls inside the side's merge
 Writes data/nepali_real/indicvoices/ref_quality.csv and prints a summary."""
 import csv
 import sys
+import os
 from pathlib import Path
 
 import numpy as np
 import soundfile as sf
 
-D = Path(__file__).resolve().parents[2] / "data/nepali_real/indicvoices"
+D = Path(os.environ.get("IV_DIR") or Path(__file__).resolve().parents[2] / "data/nepali_real/indicvoices")  # IV_DIR: another language's calls
 ABS = (-40.0, -50.0, -60.0)
 REL = 30.0
 

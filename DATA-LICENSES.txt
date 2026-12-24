@@ -43,9 +43,9 @@ ours and keep their source's licence. No audio from any corpus is redistributed 
    A Multilingual Joint Diarization and ASR Benchmark for Indian Languages," in Proc. Interspeech
    2026. arXiv:2607.23808
 
-5. IndicVoices (Nepali)
+5. IndicVoices (Nepali, Hindi, Bengali, Maithili)
    Used for: data/nepali_real/indicvoices/calls.txt (call ids), data/indicvoices_ne_calls/,
-   results/raw/indicvoices_ne_calls/
+   results/raw/indicvoices_ne_calls/, data/iv_other/, results/raw/rev_exp/iv_*/
    Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
    Source: https://huggingface.co/datasets/ai4bharat/IndicVoices
    data/indicvoices_ne_calls/ holds two-party references we derived from the transcription

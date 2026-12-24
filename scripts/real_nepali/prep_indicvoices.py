@@ -26,7 +26,7 @@ import numpy as np
 import soundfile as sf
 
 ROOT = Path(__file__).resolve().parents[2]
-D = ROOT / "data/nepali_real/indicvoices"
+D = Path(os.environ.get("IV_DIR") or ROOT / "data/nepali_real/indicvoices")  # IV_DIR: another language's calls
 FFMPEG = os.environ.get("FFMPEG", "ffmpeg")  # results were made with ffmpeg 4, ffprobe must sit beside it
 HOP = 0.01
 

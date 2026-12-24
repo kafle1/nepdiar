@@ -3,10 +3,11 @@
 Walk all paired calls in call-id order (the validation call first) and keep a call only when neither
 side's speaker id was used by a call already kept. Drops calls prep flagged with two speaker ids
 on one side. Keeps the full list as calls_all.txt and writes the pick to calls.txt."""
+import os
 from pathlib import Path
 import csv
 
-D = Path(__file__).resolve().parents[2] / "data/nepali_real/indicvoices"
+D = Path(os.environ.get("IV_DIR") or Path(__file__).resolve().parents[2] / "data/nepali_real/indicvoices")  # IV_DIR: another language's calls
 VALID = "3e9b98be-4e10-415a-9020-3b62bd21cd56"
 
 

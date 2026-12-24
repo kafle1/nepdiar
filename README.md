@@ -46,12 +46,16 @@ DER, no collar, lower is better.
   configurations (`results/rev_e1_pair_test.csv`, `results/rev_e3_*.csv`). With no reuse, S1 under reverb
   + noise moves from inconclusive to a difference. A speaker verification test puts each embedder's EER
   1.6 to 2.0 points higher on Nepali, but every interval includes zero (`results/rev_e2_eer.csv`).
+- Real phone calls: transcript segments count pauses as speech. Cut to the speech on each speaker's own
+  channel, they bring the miss of S3, S4 and S5 on the 92 Nepali calls from 13-14% to 3-4%, and S2b drops from
+  level with them to well behind. The Hindi, Bengali and Maithili calls show the same
+  (`results/iv_languages.csv`, `results/posthoc_iv_languages_paired.csv`).
 - Real Nepali sets (descriptive only): every configuration confuses speakers more on Indic
   DiarBench than on AMI test (`results/corpus_der_nepali_real.txt`).
 
 ## Citation
 
-The paper uses version 1.1.0 of this repo. Version 1.0.1 is archived at
+The paper is in [`paper/main.pdf`](paper/main.pdf) and uses version 1.1.0 of this repo. Version 1.0.1 is archived at
 https://doi.org/10.5281/zenodo.23412673. The concept DOI https://doi.org/10.5281/zenodo.23412010
 always points to the latest version. To cite the code and data, use `CITATION.cff`.
 

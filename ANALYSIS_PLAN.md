@@ -104,8 +104,8 @@ before any word alignment was computed. It is reported as an added check, never 
   like when both references come from word alignments, as the AMI reference does?
 - Aligner: one model for both languages, torchaudio 2.5.1's `MMS_FA` (Pratap et al., 2024), on the
   corpora's own transcripts, romanized with uroman 1.3.1.1 (`npi` and `eng`), lower case, letters and
-  apostrophe only. A word with no letter left, such as a number in digits, becomes the model's
-  wildcard token. Each whole source recording is aligned, before any trim, gain, room or noise.
+  apostrophe only. A word that holds a digit, or has no letter left, becomes the model's wildcard
+  token (2.2% of the Nepali words, none of the English). Each whole source recording is aligned, before any trim, gain, room or noise.
 - Reference: a word runs from the start of its first token to the end of its last. Gaps under 300 ms
   between words are bridged, the bridge length the energy trim uses. Nothing is padded. The result is
   cut to the region the manifest placed and shifted to its place, as the +10 dB reference was. A
@@ -114,7 +114,8 @@ before any word alignment was computed. It is reported as an added check, never 
   test, for DER and for its miss, false alarm and confusion parts, clean and reverb + noise, with the
   linked-speaker group bootstrap beside it. No p values and no change to the planned result.
 - Sensitivity, all reported: bridges of 100 and 500 ms, and 50 ms added at both ends of every piece,
-  because a CTC aligner tends to end words early.
+  because a CTC aligner tends to end words early. Also with the placed regions of recordings that hold
+  a wildcard word left out of scoring, because a wildcard can take in the silence beside it.
 - Quality of the aligner: mean token score per language, the share of aligned speech under the energy
   trim's threshold per language, and, for English, the distance of word edges from the published Montreal
   Forced Aligner alignments of the same LibriSpeech recordings. No such check exists for Nepali, and

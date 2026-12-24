@@ -1,0 +1,2 @@
+recordings,word_count_differs,not_in_mfa,words,start_median_ms,start_median_abs_ms,start_p90_abs_ms,end_median_ms,end_median_abs_ms,end_p90_abs_ms,speech_here_over_mfa,mfa_speech_missed_here,here_not_in_mfa
+2443,27,0,50774,43.0,43.0,91.0,-22.0,25.0,91.0,0.8944,0.1059,0.0003

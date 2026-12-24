@@ -36,6 +36,11 @@ DER, no collar, lower is better.
 - Post hoc, most of that gap is missed speech near the edges of the simulated reference's speech,
   and its size depends on how those edges are drawn (`results/sim_reference_sensitivity.csv`). It
   does not show that Nepali speech is harder to diarize.
+- References cut from word alignments, a check added after the plan (`results/twin_word_ref.csv`), give all
+  six configurations a gap of 6.55 to 14.37 points on clean audio, made of other errors. In seconds of error,
+  missed speech and false alarm are then nearly level between the languages for S1, S3, S4 and S5, and what
+  remains is speaker confusion, mostly in S3 and S4. Part of that follows the mix of women and men
+  (`results/posthoc_confusion_twins.csv`).
 - Exploratory checks added at revision, not in the analysis plan: a twin with no English speaker used
   twice and a twin from LibriSpeech's "other" partitions give the same clean-audio readings for all six
   configurations (`results/rev_e1_pair_test.csv`, `results/rev_e3_*.csv`). With no reuse, S1 under reverb
@@ -188,7 +193,9 @@ the last line, `librispeech_alignments.zip` from https://zenodo.org/records/2619
 ```
 .venv-pyannote3/bin/python scripts/align_words.py nepali    # results/word_align/nepali.tsv, hours on a laptop CPU
 .venv-pyannote3/bin/python scripts/align_words.py english
-.venv/bin/python scripts/twin_word_ref.py                   # results/twin_word_ref.csv and twin_word_ref_quality.csv
+.venv/bin/python scripts/twin_word_ref.py score             # references, per-conversation errors, aligner quality
+.venv/bin/python scripts/twin_word_ref.py stats             # results/twin_word_ref.csv, no audio needed
+.venv/bin/python scripts/word_align_vs_vad.py               # a speech detector's view of the same recordings
 .venv/bin/python scripts/word_align_vs_mfa.py               # results/word_align_vs_mfa.csv
 ```
 

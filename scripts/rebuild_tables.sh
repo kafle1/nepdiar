@@ -28,6 +28,10 @@ $PY scripts/rev_pair_test.py results/rev_e1_pair_test.csv "$N" "$(printf "$E" di
 $PY scripts/rev_pair_test.py results/rev_e3_nepali_vs_other_pair_test.csv "$N" "$(printf "$E" other)" $D/other/conversations.tsv
 $PY scripts/rev_pair_test.py results/rev_e3_pair_test.csv "$(printf "$E" other)" "$(printf "$E" distinct)" $D/distinct/conversations.tsv
 $PY scripts/rev_eer.py score results/raw/rev_exp/e2/trials.csv
+# the word-aligned references and the confusion gap, from the per-conversation errors
+$PY scripts/twin_word_ref.py stats
+$PY scripts/posthoc_confusion_twins.py > /dev/null
+$PY scripts/iv_languages.py > /dev/null  # the calls in other languages
 # tab:chars, tab:pausediag, tab:simref and tab:sexmix use their result files as shipped: their scripts need source audio
 $PY paper/make_tables.py
 shasum -a 256 -c paper/tables/SHA256SUMS

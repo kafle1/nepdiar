@@ -102,30 +102,30 @@ axs[-1].set_xlabel("Time in the source recording (s)")
 fig.subplots_adjust(left=0.24, right=0.985, top=0.99, bottom=0.12, hspace=0.12)
 fig.savefig(OUT / "edges.pdf", dpi=400)
 
-# ---- figure 2: the twin gap under four rules, clean audio
+# ---- figure 2: the clean twin gap under three rules, in DER points and in seconds of error a minute
 S = ("S1", "S3", "S4", "S5", "S2a", "S2b")
-sens = {(r["view"], r["system"]): (r["mean_d"], r["d_ci_lo"], r["d_ci_hi"]) for r in tsv("results/sim_reference_sensitivity.csv", ",") if r["condition"] == "clean"}
-word = {r["system"]: (r["d_der"], r["d_der_lo"], r["d_der_hi"]) for r in tsv("results/twin_word_ref.csv", ",")
-        if r["condition"] == "clean" and r["view"] == "word_300"}
-cols = [("Energy trim\n(as scored)", {s: sens["as_scored", s] for s in S}), ("Quiet frames\nleft out", {s: sens["quiet_removed", s] for s in S}),
-        ("Word\nalignment", word), ("Trim, 10 dB\nstricter", {s: sens["strict_+10", s] for s in S})]
-fig, axs = plt.subplots(1, 4, figsize=(5.4, 2.35), sharey=True, sharex=True)
-for ax, (name, v) in zip(axs, cols):
-    ax.axvspan(-2, 2, color="#eeeeee", lw=0, zorder=0)
-    ax.axvline(0, color=MUTED, lw=0.6, zorder=1)
-    for y, s in enumerate(S):
-        d, lo, hi = map(float, v[s])
-        ax.plot([lo, hi], [y, y], color=MARK, lw=1.6, solid_capstyle="round", zorder=2)
-        ax.plot(d, y, "o", ms=5, color=MARK, mec="white", mew=0.8, zorder=3)
-    ax.set_title(name, fontsize=8.5, pad=5)
-    ax.set_ylim(len(S) - 0.4, -0.6)
-    ax.set_yticks(range(len(S)), S)
-    ax.tick_params(axis="x", labelsize=8, length=2.5)
-    ax.grid(axis="x", color=RULE, lw=0.4)
-    ax.set_axisbelow(True)
-    for s in ("top", "left", "right"):
-        ax.spines[s].set_visible(False)
-fig.supxlabel("DER, Nepali minus English (points)", fontsize=9, y=0.02)
-fig.subplots_adjust(left=0.07, right=0.985, top=0.84, bottom=0.2, wspace=0.12)
+R = {(r["view"], r["system"]): r for r in tsv("results/twin_word_ref.csv", ",") if r["condition"] == "clean"}
+cols = [("as_scored", "Energy trim (as scored)"), ("strict_10", "Trim, 10 dB stricter"), ("word_300", "Word alignment")]
+fig, axs = plt.subplots(2, 3, figsize=(5.4, 4.0), sharey=True, sharex="row")
+for row, (key, label) in zip(axs, (("d_der", "DER gap, Nepali minus English (points)"), ("d_min_der", "Gap in error time (seconds per minute of conversation)"))):
+    for ax, (view, name) in zip(row, cols):
+        if key == "d_der":
+            ax.axvspan(-2, 2, color="#eeeeee", lw=0, zorder=0)
+            ax.set_title(name, fontsize=8.5, pad=5)
+        ax.axvline(0, color=MUTED, lw=0.6, zorder=1)
+        for y, s in enumerate(S):
+            d, lo, hi = (float(R[view, s][key + e]) for e in ("", "_lo", "_hi"))
+            ax.plot([lo, hi], [y, y], color=MARK, lw=1.6, solid_capstyle="round", zorder=2)
+            ax.plot(d, y, "o", ms=5, color=MARK, mec="white", mew=0.8, zorder=3)
+        ax.set_ylim(len(S) - 0.4, -0.6)
+        ax.set_yticks(range(len(S)), S)
+        ax.tick_params(axis="x", labelsize=8, length=2.5)
+        ax.tick_params(axis="y", length=0)
+        ax.grid(axis="x", color=RULE, lw=0.4)
+        ax.set_axisbelow(True)
+        for e in ("top", "left", "right"):
+            ax.spines[e].set_visible(False)
+    row[1].set_xlabel(label, fontsize=8.5)
+fig.subplots_adjust(left=0.07, right=0.985, top=0.93, bottom=0.11, wspace=0.12, hspace=0.38)
 fig.savefig(OUT / "gap.pdf")
 print("figures written to", OUT)

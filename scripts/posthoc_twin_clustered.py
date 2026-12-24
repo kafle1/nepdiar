@@ -21,7 +21,7 @@ import numpy as np
 from scipy.optimize import minimize_scalar
 from scipy.stats import norm
 
-from common import group_ci, groups_of, holm
+from common import group_ci, groups_of, holm, twoway_boot
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "data"
@@ -30,7 +30,6 @@ LABEL = {"sherpa_onnx": "S1", "wespeaker_spectral": "S2a", "wespeaker_spectral_s
          "pyannote_style": "S3", "pyannote31": "S4", "community1": "S5"}
 CONDITIONS = {"clean": ("nepali_sim", "english_sim"), "reverb_noise": ("nepali_sim_rn", "english_sim_rn")}
 COMPONENTS = ("der", "conf")
-N_BOOT = 10000
 BOUND = 2.0
 
 
@@ -40,24 +39,6 @@ def reading(lo, hi):
     if hi <= -BOUND or lo >= BOUND:
         return "outside"
     return "crosses"
-
-
-def twoway_boot(d, ge, gn):
-    rng = np.random.default_rng(0)
-    means, redrawn = np.empty(N_BOOT), 0
-    b = 0
-    while b < N_BOOT:
-        ce = np.bincount(rng.integers(0, ge.max() + 1, ge.max() + 1), minlength=ge.max() + 1)
-        cn = np.bincount(rng.integers(0, gn.max() + 1, gn.max() + 1), minlength=gn.max() + 1)
-        w = ce[ge] * cn[gn]
-        if w.sum() == 0:  # every drawn English group lost all its conversations in the Nepali draw
-            redrawn += 1
-            continue
-        means[b] = (w * d).sum() / w.sum()
-        b += 1
-    lo, hi = np.percentile(means, [2.5, 97.5])
-    p = min(1.0, 2 * min(np.mean(means <= 0), np.mean(means >= 0)))
-    return lo, hi, p, redrawn
 
 
 def mixed(d, eng_lists):

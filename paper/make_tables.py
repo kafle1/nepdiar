@@ -514,4 +514,58 @@ for key, name in LANGS:
     lines.append(f"{name} & " + " & ".join(map(str, c)) + " \\\\")
 lines.append(r"\botrule")
 (OUT / "langs_sets.tex").write_text("\n".join(lines) + "\n")
+
+# added check: the twin gap against word-aligned references, results/twin_word_ref.csv (scripts/twin_word_ref.py)
+wr = {(r["condition"], r["system"], r["view"]): r for r in read_csv(RES / "twin_word_ref.csv")}
+VIEWS = ("word_300", "word_100", "word_500", "word_300_pad50", "word_300_no_wildcard")
+
+
+def gap(r, k, end=""):
+    return f"[{r[f'd_{k}_{end}lo']}, {r[f'd_{k}_{end}hi']}]"
+
+
+main, full, rules, cis = [], [], [], []
+for c, cname in (("clean", "Clean"), ("reverb_noise", "Reverb + noise")):
+    main.append(rf"\multicolumn{{8}}{{@{{}}l}}{{\emph{{{cname}}}}} \\")
+    full.append(rf"\multicolumn{{6}}{{@{{}}l}}{{\emph{{{cname}}}}} \\")
+    for t in (rules, cis):
+        t.append(rf"\multicolumn{{7}}{{@{{}}l}}{{\emph{{{cname}}}}} \\")
+    for _, _, short in ORDER:
+        r = wr[(c, short, "word_300")]
+        main.append(f"{short} & " + " & ".join(map(neg, [
+            r["nepali_der"], r["english_der"], f"{r['d_der']} {gap(r, 'der')}", f"{r['d_min_der']} {gap(r, 'min_der')}",
+            r["d_min_miss"], r["d_min_fa"], f"{r['d_min_conf']} {gap(r, 'min_conf')}"])) + " \\\\")
+        vs = [wr[(c, short, v)] for v in VIEWS]
+        for k in ("der", "min_der"):
+            full.append(f"{short if k == 'der' else ''} & " + " & ".join(neg(v[f"d_{k}"]) for v in vs) + " \\\\")
+            full.append(" & " + " & ".join(neg(gap(v, k)) for v in vs) + " \\\\")
+        rs = [wr[(c, short, v)] for v in ("as_scored", "strict_10", "word_300")]
+        for name, cell in ((short, lambda v, k: v[f"d_{k}"]), ("", gap), ("", lambda v, k: gap(v, k, "t"))):
+            rules.append(f"{name} & " + " & ".join(neg(cell(v, k)) for k in ("min_der", "min_conf") for v in rs) + " \\\\")
+        cis.append(f"{short} & " + " & ".join(neg(x) for k in ("der", "conf") for x in (
+            f"{r[f'd_{k}']} {gap(r, k)}", gap(r, k, "g"), gap(r, k, "t"))) + " \\\\")
+    for t in (main, full, rules, cis):
+        t.append(r"\addlinespace")
+for t, name in ((main, "wordref"), (full, "wordref_full"), (rules, "errtime"), (cis, "wordci")):
+    t[-1] = r"\botrule"
+    (OUT / f"{name}.tex").write_text("\n".join(t) + "\n")
+
+# exploratory: the confusion gap against three English sides, results/posthoc_confusion_twins.csv
+ct = {(r["condition"], r["system"], r["subset"]): r for r in read_csv(RES / "posthoc_confusion_twins.csv")}
+lines = []
+for c, cname in (("clean", "Clean"), ("reverb_noise", "Reverb + noise")):
+    lines.append(rf"\multicolumn{{7}}{{@{{}}l}}{{\emph{{{cname}}}}} \\")
+    for short in [x[2] for x in ORDER] + ["S4-S5"]:
+        for k, name in (("all", "30"), ("same sex mix", "17")):
+            r = ct[(c, short, k)]
+            lines.append(f"{short.replace('-', ' $-$ ') if k == 'all' else ''} & {name} & " + " & ".join(
+                neg(f"{r[t + '_d']} [{r[t + '_lo']}, {r[t + '_hi']}]") for t in ("original", "distinct", "other", "mean of three", "word")) + " \\\\")
+    lines.append(r"\addlinespace")
+lines[-1] = r"\botrule"
+(OUT / "conftwins.tex").write_text("\n".join(lines) + "\n")
+lines = []
+for _, _, short in ORDER:
+    lines.append(f"{short} & " + " & ".join(ct[(c, short, "all")][f"too_few_{t}"] for c in ("clean", "reverb_noise")
+                                           for t in ("nepali", "original", "distinct", "other")) + " \\\\")
+(OUT / "toofew.tex").write_text("\n".join(lines + [r"\botrule"]) + "\n")
 print("ok")

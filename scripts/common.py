@@ -89,6 +89,25 @@ def group_ci(d, groups, n_boot=10000):
     return np.percentile(means, [2.5, 97.5])
 
 
+def twoway_boot(d, ge, gn, n_boot=10000):
+    """pigeonhole bootstrap of mean d over crossed English speaker groups ge and Nepali speaker sets gn"""
+    rng = np.random.default_rng(0)
+    means, redrawn = np.empty(n_boot), 0
+    b = 0
+    while b < n_boot:
+        ce = np.bincount(rng.integers(0, ge.max() + 1, ge.max() + 1), minlength=ge.max() + 1)
+        cn = np.bincount(rng.integers(0, gn.max() + 1, gn.max() + 1), minlength=gn.max() + 1)
+        w = ce[ge] * cn[gn]
+        if w.sum() == 0:  # every drawn English group lost all its conversations in the Nepali draw
+            redrawn += 1
+            continue
+        means[b] = (w * d).sum() / w.sum()
+        b += 1
+    lo, hi = np.percentile(means, [2.5, 97.5])
+    p = min(1.0, 2 * min(np.mean(means <= 0), np.mean(means >= 0)))
+    return lo, hi, p, redrawn
+
+
 def groups_of(spk_lists):
     """union-find: conversations linked by any shared speaker get one group index"""
     parent = list(range(len(spk_lists)))
